@@ -36,7 +36,7 @@ def figS1():
     finish(fig, "FigureS1")
 
 # Methods:
-# 1. Athletes who competed within 120 days of 1 August 2026, grouped in deciles of the frozen prediction of each outcome (selected model).
+# 1. Athletes who competed within 120 days of 1 August 2026, grouped in deciles of the saved prediction of each outcome (selected model).
 # 2. Observed share against mean predicted probability in each decile; bars are 95% binomial intervals; the diagonal marks perfect calibration.
 def figS2():
     v2 = T("v2_calibration.csv"); v1 = T("v1_metrics.csv"); TL = {"down": "Moved down", "loss2": "Lost 2% or more", "at_lo": "Within 1 kg under the limit below", "up_class": "Moved up (over the limit above)", "gain2": "Gained 2% or more", "at_up": "Within 1 kg under the limit above"}
@@ -44,7 +44,7 @@ def figS2():
     for ax, (t, ttl), let in zip(axs.ravel(), TL.items(), "abcdef"):
         d = v2[(v2.target == t) & (v2.model == "selected")]; dn = v2[(v2.target == t) & (v2.model == "no response")]; top = 100 * max(d.pred.max(), d.obs.max(), dn.pred.max(), dn.obs.max()) * 1.15
         ax.plot([0, top], [0, top], color=LGREY, lw=0.8, zorder=0); ax.errorbar(100 * dn.pred, 100 * dn.obs, yerr=196 * dn.se, color=GREY, marker="s", ms=2.8, lw=0, elinewidth=0.8, label="no-response benchmark")
-        ax.errorbar(100 * d.pred, 100 * d.obs, yerr=196 * d.se, color=C26, marker="o", ms=3.4, lw=0, elinewidth=0.9, label="frozen prediction"); m = v1[(v1.target == t) & (v1.scope == "all federations") & (v1.model == "selected")].iloc[0]
+        ax.errorbar(100 * d.pred, 100 * d.obs, yerr=196 * d.se, color=C26, marker="o", ms=3.4, lw=0, elinewidth=0.9, label="prediction"); m = v1[(v1.target == t) & (v1.scope == "all federations") & (v1.model == "selected")].iloc[0]
         ax.text(0.97, 0.04, f"AUC {m.auc:.2f}\nslope {m.cal_slope:.2f}", transform=ax.transAxes, ha="right", va="bottom"); ax.set_xlim(-top * 0.03, top); ax.set_ylim(-top * 0.03, top); ax.set_title(ttl, loc="left"); panel_letter(ax, let, dx=-0.2, dy=1.06)
         if let in "def": ax.set_xlabel("Mean predicted probability (%)")
         if let in "ad": ax.set_ylabel("Observed share (%)")
@@ -53,12 +53,12 @@ def figS2():
 
 # Methods:
 # 1. Athletes who competed within 120 days of 1 August 2026, by class of the 2026 scale that holds the baseline mass and sex.
-# 2. Observed share competing at or under the limit below (95% binomial intervals), frozen prediction with its 95% prediction interval,
+# 2. Observed share competing at or under the limit below (95% binomial intervals), saved prediction with its 95% prediction interval,
 #    and the no-response benchmark. Filled class labels mark classes whose lower limit moved in 2026.
 def figS3():
     v3 = T("v3_aggregates.csv"); d = v3[(v3.target == "down") & (v3.kind == "class")].reset_index(drop=True); x = np.arange(len(d)); se = np.sqrt(d.observed * (100 - d.observed) / d.n)
     fig, ax = plt.subplots(figsize=(7.2, 3.0)); fig.subplots_adjust(left=0.085, right=0.985, top=0.88, bottom=0.2)
-    ax.bar(x, d.predicted, width=0.55, color=C26, alpha=0.3, lw=0, label="frozen prediction"); ax.vlines(x, d.pi_lo, d.pi_hi, color=C26, lw=5, alpha=0.3)
+    ax.bar(x, d.predicted, width=0.55, color=C26, alpha=0.3, lw=0, label="prediction"); ax.vlines(x, d.pi_lo, d.pi_hi, color=C26, lw=5, alpha=0.3)
     ax.errorbar(x, d.observed, yerr=1.96 * se, color=INK, marker="o", ms=4, lw=0, elinewidth=1.0, label="observed"); ax.plot(x, d.no_response, "_", color=GREY, ms=14, mew=1.6, label="no-response benchmark")
     lab = [g.replace("F ", "women\n").replace("M ", "men\n").replace("-", "–") + f" kg\n{int(n):,}" for g, n in zip(d.group, d.n)]
     ax.set_xticks(x); ax.set_xticklabels(lab); ax.set_ylabel("Athletes competing at or under\nthe limit below (%)"); ax.set_ylim(0, 48); ax.legend(loc="upper right", ncol=3); ax.set_title("2026: predicted and observed moves down by class (number of returners under each class)", loc="left")

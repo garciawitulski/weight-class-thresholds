@@ -2,7 +2,7 @@
 
 Dates were taken from federation documents where one exists and checked against the category labels of the results database (first competition whose labels fit the new scale, last competition whose labels fit the old one). Sources were consulted on 11 December 2026. The analysis uses the switch date of the last column; within each federation, a competition counts as run under the scale that most of its labels fit, and ties are resolved by date.
 
-## Weightlifting (OpenWeightlifting, commit 46bff62, 6 December 2026)
+## Weightlifting (OpenWeightlifting, version of 6 December 2026)
 
 | Reform | Federation | Announced | Official implementation | Evidence in the labels | Switch date used |
 |---|---|---|---|---|---|

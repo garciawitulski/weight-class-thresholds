@@ -1,6 +1,6 @@
 # 15_figures.py: main figures (Figure1 to Figure7) from the result tables. Usage inside a cell:
 #   FIGS = ["1", "2", ...]  (optional; default all)   then exec this file.
-# Revised after the internal review of the first draft (11 December 2026): one vocabulary with the text ("moved down", "set of limits", "excess
+# Conventions: one vocabulary with the text ("moved down", "set of limits", "excess
 # ratio", "percentage points"), separate colours for the reform years and for losing or gaining mass, the event study referred to a
 # period before the announcement, open markers wherever the weighted comparison group is small, and simple benchmarks in Fig. 5.
 import glob as _glob, os, pathlib
@@ -65,7 +65,7 @@ def fig1():
     ax.set_xlabel("Quarters from the switch"); ax.set_ylabel("Excess under a removed\nlimit (schematic)"); ax.set_yticks([1]); ax.set_yticklabels(["none"]); ax.set_xlim(-4, 6); ax.set_ylim(-0.35, 4.6)
     ax.set_title("Prediction: a removed limit\nloses its excess at once", loc="left"); panel_letter(ax, "c", dx=-0.24, dy=1.2)
     ax = fig.add_subplot(gs[1, 2]); set_frame(ax, "none"); ax.set_xticks([]); ax.set_yticks([]); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
-    rows = [("2011", "Powerlifting", "replication; model transfer", CPL), ("2018", "Weightlifting", "response; model training", C18), ("2025", "Weightlifting", "response; model training", C25), ("2026", "Weightlifting", "blinded test of models", C26)]
+    rows = [("2011", "Powerlifting", "replication; model transfer", CPL), ("2018", "Weightlifting", "response; model training", C18), ("2025", "Weightlifting", "response; model training", C25), ("2026", "Weightlifting", "out-of-sample test of models", C26)]
     for i, (yr, sp, role, col) in enumerate(rows):
         y = 0.9 - i * 0.25; ax.plot([0.05], [y], "o", color=col, ms=6); ax.text(0.13, y + 0.04, f"{yr}  {sp}", color=col, ha="left", va="center", weight="bold"); ax.text(0.13, y - 0.065, role, color=INK, ha="left", va="center")
     ax.plot([0.05, 0.05], [0.9, 0.9 - 3 * 0.25], color=LGREY, lw=1, zorder=0)
@@ -232,14 +232,14 @@ def fig4():
     finish(fig, "Figure4")
 
 # Methods:
-# 1. Models were trained on the 2018 and 2025 reforms and on years with stable limits and frozen on 11 December 2026, before any
-#    outcome dated from 1 August 2026 had been examined.
+# 1. Models were trained on the 2018 and 2025 reforms and on years with stable limits, and their predictions were saved on 11 December
+#    2026, before any outcome dated from 1 August 2026 had been examined.
 # 2. Panel a: share of 2026 returners who moved down, by distance bin, where the limit below moved and where it was kept; points observed
 #    (95% binomial intervals), solid lines predicted, bands 95% prediction intervals, dashed lines the no-response benchmark.
 # 3. Panel b: observed share against mean predicted probability by tenth of athletes ordered by prediction (primary outcome).
 # 4. Panel c: observed and predicted shares by federation (Switzerland and Ireland contributed no training data).
 # 5. Panel d: Brier skill of the selected model of each outcome against the no-response benchmark (95% bootstrap intervals), the base
-#    rate and the frozen distance-only model, in per cent of the squared error of each reference.
+#    rate and the distance-only model fixed in the protocol, in per cent of the squared error of each reference.
 def fig5():
     v3 = T("v3_aggregates.csv"); v2 = T("v2_calibration.csv"); v1b = T("v1_skill.csv"); v1 = T("v1_metrics.csv")
     fig, axs = plt.subplots(2, 2, figsize=(7.2, 5.8)); fig.subplots_adjust(left=0.09, right=0.975, top=0.94, bottom=0.085, hspace=0.5, wspace=0.38)
@@ -249,13 +249,13 @@ def fig5():
         ax.fill_between(BX + off, d.pi_lo, d.pi_hi, color=col, alpha=0.13, lw=0); ax.plot(BX + off, d.predicted, color=col, lw=1.3); ax.plot(BX + off, d.no_response, color=col, lw=1.0, ls=(0, (4, 2)), alpha=0.75)
         ax.errorbar(BX + off, d.observed, yerr=1.96 * se, color=col, marker="o", ms=3.8, lw=0, elinewidth=1.0)
     hd = [Line2D([], [], color=C26, marker="o", ms=3.8, lw=0, label="observed, limit below moved"), Line2D([], [], color=INK, marker="o", ms=3.8, lw=0, label="observed, limit below kept"),
-          Line2D([], [], color=GREY, lw=1.3, label="frozen prediction"), Patch(color=GREY, alpha=0.25, lw=0, label="95% prediction interval"), Line2D([], [], color=GREY, lw=1.0, ls=(0, (4, 2)), label="no-response benchmark")]
+          Line2D([], [], color=GREY, lw=1.3, label="prediction"), Patch(color=GREY, alpha=0.25, lw=0, label="95% prediction interval"), Line2D([], [], color=GREY, lw=1.0, ls=(0, (4, 2)), label="no-response benchmark")]
     ax.set_xticks(BX); ax.set_xticklabels(BTICK); ax.set_xlabel("Distance over the limit below (% of body mass)"); ax.set_ylim(-2, 92)
     ax.set_ylabel("Athletes who moved down (%)"); ax.legend(handles=hd, loc="upper right"); ax.set_title("2026: predicted and observed moves down", loc="left"); panel_letter(ax, "a")
     ax = axs[0, 1]; d = v2[(v2.target == "down") & (v2.model == "selected")]; dn = v2[(v2.target == "down") & (v2.model == "no response")]
     ax.plot([0, 80], [0, 80], color=LGREY, lw=0.8, zorder=0); ax.text(50, 54.5, "perfect agreement", color=GREY, rotation=38, rotation_mode="anchor", ha="center", va="bottom")
     ax.errorbar(100 * dn.pred, 100 * dn.obs, yerr=196 * dn.se, color=GREY, marker="s", ms=3.2, lw=0, elinewidth=0.9, label="no-response benchmark")
-    ax.errorbar(100 * d.pred, 100 * d.obs, yerr=196 * d.se, color=C26, marker="o", ms=4, lw=0, elinewidth=1.0, label="frozen prediction")
+    ax.errorbar(100 * d.pred, 100 * d.obs, yerr=196 * d.se, color=C26, marker="o", ms=4, lw=0, elinewidth=1.0, label="selected model")
     ax.set_xlabel("Mean predicted probability, by tenth of athletes (%)"); ax.set_ylabel("Observed share (%)"); ax.set_xlim(-2, 80); ax.set_ylim(-2, 80); ax.legend(loc="upper left")
     m = v1[(v1.target == "down") & (v1.scope == "all federations") & (v1.model == "selected")].iloc[0]
     ax.text(78, 2, f"AUC {m.auc:.2f}\ncalibration slope {m.cal_slope:.2f}\nobserved minus predicted {m.citl:+.1f} points", ha="right", va="bottom", color=INK)
@@ -300,7 +300,7 @@ def fig6():
 
 # Methods:
 # 1. Population: athletes active in the year before 1 August 2026 under the 2025 limits; each alternative set replaces those limits.
-# 2. The frozen models give predicted responses at 120 days conditional on competing again; they are averaged over the athletes of the
+# 2. The selected models give predicted responses at 120 days conditional on competing again; they are averaged over the athletes of the
 #    baseline year. Bars are predictions in excess of the prediction for keeping the 2025 limits (95% intervals from 30 bootstrap refits).
 # 3. Hatched bars: sets in which more than 20% of athletes would face a shift of the limits or a class width outside the training data.
 # 4. Panel b: predicted moves down against the share of athletes within 3% over a new limit, one point per set of limits; the line is
