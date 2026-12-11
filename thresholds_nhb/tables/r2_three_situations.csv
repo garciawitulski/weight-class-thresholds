@@ -1,0 +1,37 @@
+reform,situation,distance,n,down,se,episodes
+R18,new limit (reform cohort),0-1,395,56.20253164556962,2.4963409177605,3
+R18,new limit (reform cohort),1-2,536,47.94776119402985,2.1578511266667233,3
+R18,new limit (reform cohort),2-3,645,29.92248062015504,1.8030521993036908,3
+R18,new limit (reform cohort),within 3%,1576,42.63959390862944,1.245760430259497,3
+R18,new limit (reform cohort),3-5,1721,18.65194654270773,0.9389559720840722,3
+R18,new limit (reform cohort),5+,1756,6.378132118451026,0.5831404270859508,3
+R18,line with no force (cohort two years earlier),0-1,371,33.9622641509434,2.4587108080928455,3
+R18,line with no force (cohort two years earlier),1-2,513,19.68810916179337,1.7556310261070567,3
+R18,line with no force (cohort two years earlier),2-3,594,12.962962962962962,1.378195941460854,3
+R18,line with no force (cohort two years earlier),within 3%,1478,20.56833558863329,1.051378735881121,3
+R18,line with no force (cohort two years earlier),3-5,1599,7.879924953095685,0.6737735380042685,3
+R18,line with no force (cohort two years earlier),5+,1459,3.0843043180260454,0.45263488643993,3
+R18,limit in force (stable years under the outgoing limits),0-1,530,48.679245283018865,2.171103365684367,12
+R18,limit in force (stable years under the outgoing limits),1-2,710,39.718309859154935,1.8363646143858574,12
+R18,limit in force (stable years under the outgoing limits),2-3,809,33.00370828182942,1.6532270079949587,12
+R18,limit in force (stable years under the outgoing limits),within 3%,2049,39.38506588579795,1.0794055025890847,12
+R18,limit in force (stable years under the outgoing limits),3-5,1990,19.195979899497488,0.8828666037539525,12
+R18,limit in force (stable years under the outgoing limits),5+,12140,4.522240527182866,0.18858997156531823,12
+R25,new limit (reform cohort),0-1,647,59.65996908809892,1.9286680451713774,5
+R25,new limit (reform cohort),1-2,763,46.13368283093054,1.8047017345403353,5
+R25,new limit (reform cohort),2-3,637,34.065934065934066,1.8777828298442374,5
+R25,new limit (reform cohort),within 3%,2047,46.65363947239863,1.1026463418355488,5
+R25,new limit (reform cohort),3-5,708,14.971751412429379,1.340915131946775,5
+R25,new limit (reform cohort),5+,2050,5.073170731707317,0.4846824516881935,5
+R25,line with no force (cohort two years earlier),0-1,894,25.727069351230426,1.461980834913887,5
+R25,line with no force (cohort two years earlier),1-2,1042,11.99616122840691,1.0065563567203208,5
+R25,line with no force (cohort two years earlier),2-3,728,8.379120879120878,1.02690617529755,5
+R25,line with no force (cohort two years earlier),within 3%,2664,15.615615615615615,0.7033046486899953,5
+R25,line with no force (cohort two years earlier),3-5,757,7.001321003963012,0.9274285158662986,5
+R25,line with no force (cohort two years earlier),5+,2365,1.522198731501057,0.2517614765755348,5
+R25,limit in force (stable years under the outgoing limits),0-1,1114,41.20287253141831,1.474684808943416,19
+R25,limit in force (stable years under the outgoing limits),1-2,1290,36.04651162790697,1.3368075363869627,19
+R25,limit in force (stable years under the outgoing limits),2-3,1550,24.96774193548387,1.0993799003460167,19
+R25,limit in force (stable years under the outgoing limits),within 3%,3954,33.15629742033384,0.7486777559456315,19
+R25,limit in force (stable years under the outgoing limits),3-5,4336,13.67619926199262,0.521799129137114,19
+R25,limit in force (stable years under the outgoing limits),5+,14163,3.7845089317235048,0.16034286529244457,19

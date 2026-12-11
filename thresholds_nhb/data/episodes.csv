@@ -1,0 +1,116 @@
+id,fed,switch,old,new,mode,role,H,outcomes,cohort,interior,returners
+US_R18,US,2018-08-01,S98,S18,real,reform,120,1,12393,11265,4069
+IWF_R18,IWF,2018-11-01,S98,S18,real,reform,120,1,1770,1575,487
+AUS_R18,AUS,2018-09-01,S98,S18,real,reform,120,1,1417,1267,497
+UK_R18,UK,2018-10-01,S98,S18,real,reform,120,1,893,855,320
+US_R25,US,2025-06-01,S18,S25,real,reform,120,1,9217,8011,2248
+IWF_R25,IWF,2025-06-01,S18,S25,real,reform,120,1,1687,1391,207
+AUS_R25,AUS,2025-01-01,S18,S25,real,reform,120,1,765,659,209
+UK_R25,UK,2025-04-14,S18,S25,real,reform,120,1,2303,2091,652
+FFH_R25,FFH,2025-09-01,S18,S25,real,reform,120,1,3339,3152,1489
+US_P2013_S18,US,2013-08-01,S98pre,S18,pseudo,placebo year,120,1,4553,4188,1403
+US_P2014_S18,US,2014-08-01,S98pre,S18,pseudo,placebo year,120,1,6761,6216,2037
+US_P2015_S18,US,2015-08-01,S98pre,S18,pseudo,placebo year,120,1,9884,9089,3504
+US_P2016_S18,US,2016-08-01,S98pre,S18,pseudo,comparison (two years earlier),120,1,12005,11008,3849
+US_P2017_S18,US,2017-08-01,S98,S18,pseudo,placebo year,120,1,13067,11939,3908
+IWF_P2010_S18,IWF,2010-11-01,S98pre,S18,pseudo,placebo year,120,1,1817,1622,319
+IWF_P2011_S18,IWF,2011-11-01,S98pre,S18,pseudo,placebo year,120,1,1687,1516,431
+IWF_P2012_S18,IWF,2012-11-01,S98pre,S18,pseudo,placebo year,120,1,1688,1504,174
+IWF_P2013_S18,IWF,2013-11-01,S98pre,S18,pseudo,placebo year,120,1,1938,1747,218
+IWF_P2014_S18,IWF,2014-11-01,S98pre,S18,pseudo,placebo year,120,1,1525,1361,422
+IWF_P2015_S18,IWF,2015-11-01,S98pre,S18,pseudo,placebo year,120,1,2002,1808,485
+IWF_P2016_S18,IWF,2016-11-01,S98pre,S18,pseudo,comparison (two years earlier),120,1,1766,1582,198
+IWF_P2017_S18,IWF,2017-11-01,S98,S18,pseudo,placebo year,120,1,2171,1944,276
+AUS_P2013_S18,AUS,2013-09-01,S98pre,S18,pseudo,placebo year,120,1,942,847,314
+AUS_P2014_S18,AUS,2014-09-01,S98pre,S18,pseudo,placebo year,120,1,959,869,436
+AUS_P2015_S18,AUS,2015-09-01,S98pre,S18,pseudo,placebo year,120,1,1316,1201,446
+AUS_P2016_S18,AUS,2016-09-01,S98pre,S18,pseudo,comparison (two years earlier),120,1,1275,1140,489
+AUS_P2017_S18,AUS,2017-09-01,S98,S18,pseudo,placebo year,120,1,1796,1605,600
+US_P2019_S25,US,2019-06-01,S18,S25,pseudo,placebo year,120,1,13030,11666,3946
+US_P2022_S25,US,2022-06-01,S18,S25,pseudo,placebo year,120,1,10144,8959,2793
+US_P2023_S25,US,2023-06-01,S18,S25,pseudo,comparison (two years earlier),120,1,10316,9081,2665
+US_P2024_S25,US,2024-06-01,S18,S25,pseudo,placebo year,120,1,9803,8574,2749
+IWF_P2019_S25,IWF,2019-06-01,S18,S25,pseudo,placebo year,120,1,1822,1523,742
+IWF_P2022_S25,IWF,2022-06-01,S18,S25,pseudo,placebo year,120,1,1710,1440,434
+IWF_P2023_S25,IWF,2023-06-01,S18,S25,pseudo,comparison (two years earlier),120,1,2049,1694,621
+IWF_P2024_S25,IWF,2024-06-01,S18,S25,pseudo,placebo year,120,1,1859,1560,236
+AUS_P2022_S25,AUS,2022-01-01,S18,S25,pseudo,placebo year,120,1,1397,1237,414
+AUS_P2023_S25,AUS,2023-01-01,S18,S25,pseudo,comparison (two years earlier),120,1,1127,983,344
+AUS_P2024_S25,AUS,2024-01-01,S18,S25,pseudo,placebo year,120,1,1252,1085,270
+UK_P2022_S25,UK,2022-04-14,S18,S25,pseudo,placebo year,120,1,1415,1311,449
+UK_P2023_S25,UK,2023-04-14,S18,S25,pseudo,comparison (two years earlier),120,1,1869,1717,807
+UK_P2024_S25,UK,2024-04-14,S18,S25,pseudo,placebo year,120,1,2199,1987,857
+FFH_P2022_S25,FFH,2022-09-01,S18,S25,pseudo,placebo year,120,1,2633,2508,1121
+FFH_P2023_S25,FFH,2023-09-01,S18,S25,pseudo,comparison (two years earlier),120,1,3077,2941,1349
+FFH_P2024_S25,FFH,2024-09-01,S18,S25,pseudo,placebo year,120,1,3474,3299,1523
+US_P2024_S26,US,2024-08-01,S18,S26,pseudo,placebo year,120,1,9673,8391,3018
+IWF_P2024_S26,IWF,2024-08-01,S18,S26,pseudo,placebo year,120,1,1701,1342,214
+AUS_P2024_S26,AUS,2024-08-01,S18,S26,pseudo,placebo year,120,1,1116,930,0
+UK_P2024_S26,UK,2024-08-01,S18,S26,pseudo,placebo year,120,1,2161,1943,695
+US_C20250101_S25,US,2025-01-01,S18,S25,control,not-yet-treated control for AUS,120,1,9591,8345,2911
+US_P20230101_S25_h120,US,2023-01-01,S18,S25,pseudo,control two years earlier (AUS window),120,1,10270,9061,3408
+FFH_C20250101_S25,FFH,2025-01-01,S18,S25,control,not-yet-treated control for AUS,120,1,3806,3591,1982
+FFH_P20230101_S25_h120,FFH,2023-01-01,S18,S25,pseudo,control two years earlier (AUS window),120,1,3234,3076,1751
+FFH_C20250414_S25,FFH,2025-04-14,S18,S25,control,not-yet-treated control for UK,120,1,3505,3313,1144
+FFH_P20230414_S25_h120,FFH,2023-04-14,S18,S25,pseudo,control two years earlier (UK window),120,1,3150,3008,822
+FFH_C20250601_S25,FFH,2025-06-01,S18,S25,control,not-yet-treated control for US,92,1,3455,3266,485
+US_R25_h92,US,2025-06-01,S18,S25,real,"reform, 92-day follow-up",92,1,9217,8011,1941
+FFH_P20230601_S25_h92,FFH,2023-06-01,S18,S25,pseudo,control two years earlier (US window),92,1,3085,2948,383
+US_P2023_S25_h92,US,2023-06-01,S18,S25,pseudo,"comparison two years earlier, 92-day follow-up",92,1,10316,9081,2186
+FFH_C20250601_S25,FFH,2025-06-01,S18,S25,control,not-yet-treated control for IWF,92,1,3455,3266,485
+IWF_R25_h92,IWF,2025-06-01,S18,S25,real,"reform, 92-day follow-up",92,1,1687,1391,207
+FFH_P20230601_S25_h92,FFH,2023-06-01,S18,S25,pseudo,control two years earlier (IWF window),92,1,3085,2948,383
+IWF_P2023_S25_h92,IWF,2023-06-01,S18,S25,pseudo,"comparison two years earlier, 92-day follow-up",92,1,2049,1694,286
+US_R18_preann,US,2018-08-01,S98,S18,real,"reform, baseline before announcement",120,1,12534,11404,3965
+US_P2016_S18_preann,US,2016-08-01,S98pre,S18,pseudo,"comparison, baseline before announcement",120,1,11709,10740,3657
+IWF_R18_preann,IWF,2018-11-01,S98,S18,real,"reform, baseline before announcement",120,1,2100,1877,466
+IWF_P2016_S18_preann,IWF,2016-11-01,S98pre,S18,pseudo,"comparison, baseline before announcement",120,1,2126,1914,214
+AUS_R18_preann,AUS,2018-09-01,S98,S18,real,"reform, baseline before announcement",120,1,1404,1254,471
+AUS_P2016_S18_preann,AUS,2016-09-01,S98pre,S18,pseudo,"comparison, baseline before announcement",120,1,1300,1169,466
+US_R25_preann,US,2025-06-01,S18,S25,real,"reform, baseline before announcement",120,1,9520,8288,1945
+US_P2023_S25_preann,US,2023-06-01,S18,S25,pseudo,"comparison, baseline before announcement",120,1,10268,9058,2247
+IWF_R25_preann,IWF,2025-06-01,S18,S25,real,"reform, baseline before announcement",120,1,1840,1521,250
+IWF_P2023_S25_preann,IWF,2023-06-01,S18,S25,pseudo,"comparison, baseline before announcement",120,1,2134,1783,589
+AUS_R25_preann,AUS,2025-01-01,S18,S25,real,"reform, baseline before announcement",120,1,765,659,209
+AUS_P2023_S25_preann,AUS,2023-01-01,S18,S25,pseudo,"comparison, baseline before announcement",120,1,1127,983,344
+UK_R25_preann,UK,2025-04-14,S18,S25,real,"reform, baseline before announcement",120,1,2147,1959,580
+UK_P2023_S25_preann,UK,2023-04-14,S18,S25,pseudo,"comparison, baseline before announcement",120,1,1737,1594,688
+FFH_R25_preann,FFH,2025-09-01,S18,S25,real,"reform, baseline before announcement",120,1,3812,3597,1358
+FFH_P2023_S25_preann,FFH,2023-09-01,S18,S25,pseudo,"comparison, baseline before announcement",120,1,3234,3076,1190
+US_T2014_S98,US,2014-08-01,S98pre,S98pre,pseudo,stable scale,120,1,6761,5812,1904
+US_T2015_S98,US,2015-08-01,S98pre,S98pre,pseudo,stable scale,120,1,9884,8521,3293
+US_T2016_S98,US,2016-08-01,S98pre,S98pre,pseudo,stable scale,120,1,12005,10297,3598
+US_T2017_S98,US,2017-08-01,S98,S98,pseudo,stable scale,120,1,13067,11715,3824
+IWF_T2014_S98,IWF,2014-08-01,S98pre,S98pre,pseudo,stable scale,120,1,1701,1316,351
+IWF_T2015_S98,IWF,2015-08-01,S98pre,S98pre,pseudo,stable scale,120,1,1761,1379,482
+IWF_T2016_S98,IWF,2016-08-01,S98pre,S98pre,pseudo,stable scale,120,1,1974,1542,326
+IWF_T2017_S98,IWF,2017-08-01,S98,S98,pseudo,stable scale,120,1,1788,1415,609
+AUS_T2014_S98,AUS,2014-08-01,S98pre,S98pre,pseudo,stable scale,120,1,970,818,372
+AUS_T2015_S98,AUS,2015-08-01,S98pre,S98pre,pseudo,stable scale,120,1,1255,1049,435
+AUS_T2016_S98,AUS,2016-08-01,S98pre,S98pre,pseudo,stable scale,120,1,1310,1079,425
+AUS_T2017_S98,AUS,2017-08-01,S98,S98,pseudo,stable scale,120,1,1805,1562,560
+US_T2019_S18,US,2019-08-01,S18,S18,pseudo,stable scale,120,1,13113,11990,4194
+US_T2022_S18,US,2022-08-01,S18,S18,pseudo,stable scale,120,1,10138,9109,3140
+US_T2023_S18,US,2023-08-01,S18,S18,pseudo,stable scale,120,1,10246,9166,3154
+US_T2024_S18,US,2024-08-01,S18,S18,pseudo,stable scale,120,1,9673,8607,3104
+IWF_T2019_S18,IWF,2019-08-01,S18,S18,pseudo,stable scale,120,1,1968,1727,794
+IWF_T2022_S18,IWF,2022-08-01,S18,S18,pseudo,stable scale,120,1,1880,1610,336
+IWF_T2023_S18,IWF,2023-08-01,S18,S18,pseudo,stable scale,120,1,1908,1633,701
+IWF_T2024_S18,IWF,2024-08-01,S18,S18,pseudo,stable scale,120,1,1701,1471,245
+AUS_T2019_S18,AUS,2019-08-01,S18,S18,pseudo,stable scale,120,1,1511,1365,512
+AUS_T2022_S18,AUS,2022-08-01,S18,S18,pseudo,stable scale,120,1,1423,1274,11
+AUS_T2023_S18,AUS,2023-08-01,S18,S18,pseudo,stable scale,120,1,1005,898,233
+AUS_T2024_S18,AUS,2024-08-01,S18,S18,pseudo,stable scale,120,1,1116,969,0
+UK_T2019_S18,UK,2019-08-01,S18,S18,pseudo,stable scale,120,1,1338,1273,499
+UK_T2022_S18,UK,2022-08-01,S18,S18,pseudo,stable scale,120,1,1599,1490,572
+UK_T2023_S18,UK,2023-08-01,S18,S18,pseudo,stable scale,120,1,1985,1851,808
+UK_T2024_S18,UK,2024-08-01,S18,S18,pseudo,stable scale,120,1,2161,2005,720
+FFH_T2022_S18,FFH,2022-08-01,S18,S18,pseudo,stable scale,120,1,2651,2570,1035
+FFH_T2023_S18,FFH,2023-08-01,S18,S18,pseudo,stable scale,120,1,3078,2988,1134
+FFH_T2024_S18,FFH,2024-08-01,S18,S18,pseudo,stable scale,120,1,3481,3352,1261
+US_R26_features,US,2026-08-01,S25,S26,real,reform 2026 (features only),120,0,8605,7445,-1
+IWF_R26_features,IWF,2026-08-01,S25,S26,real,reform 2026 (features only),120,0,1661,1315,-1
+AUS_R26_features,AUS,2026-08-01,S25,S26,real,reform 2026 (features only),120,0,1667,1441,-1
+UK_R26_features,UK,2026-08-01,S25,S26,real,reform 2026 (features only),120,0,1918,1732,-1
+CH_R26_features,CH,2026-08-01,S25,S26,real,reform 2026 (features only),120,0,321,305,-1
+IRE_R26_features,IRE,2026-08-01,S25,S26,real,reform 2026 (features only),120,0,363,333,-1

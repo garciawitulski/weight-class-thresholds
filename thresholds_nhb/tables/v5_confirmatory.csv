@@ -1,0 +1,12 @@
+test,item,estimate,lo,hi,p,passed,note
+1 skill,Brier of the selected model below base rate,0.2558951975823405,0.2275487266011613,0.28534307866932473,0.0,True,
+1 skill,Brier of the selected model below no response,0.22319787692607118,0.19204181422212693,0.25334016287300276,0.0,True,
+2 calibration,"observed minus predicted, points (tolerance 5)",0.3186419259985307,-0.6227389622641509,1.3531360702033806,,True,
+2 calibration,calibration slope (tolerance 0.7 to 1.3),0.9254970008834005,0.8491345124388155,1.0069797339993733,,True,
+3 new against unchanged,"adjusted difference in moving down, within 3% (points)",5.646159787436508,-17.549637239204174,28.84195681407719,0.316649165270004,False,"new 47.8% (n=915), unchanged 37.8% (n=193); effective comparison n 21"
+3 new against unchanged,variant: unadjusted difference (points),9.935728644638864,2.350151627166645,17.521305662111082,0.005125520491034833,True,
+3 new against unchanged,variant: adjusted without body-mass terms (points),20.55150324265759,4.570545778939908,36.53246070637527,0.005858429490013401,True,effective comparison n 44
+3 new against unchanged,"unchanged limit, within 3%: observed rate against the prediction interval",37.82383419689119,31.606217616580313,45.59585492227979,,True,"predicted 38.4%, n=193"
+4 distance decay,logistic slope of moving down on distance (new lower limit),-0.45599312240935086,-0.49911928328688354,-0.4128669615318182,2.121292349084626e-95,True,
+5 relocation of bunching,share within 1 kg under limits only in the 2026 scale: follow-up minus baseline (points),10.953197745650575,9.534758634080976,12.371636857220174,9.498544868615944e-52,True,"baseline 9.1%, follow-up 20.1%"
+5 relocation of bunching,share within 1 kg under limits only in the outgoing scale: follow-up minus baseline (points),-11.712815486400393,-13.056043087155745,-10.36958788564504,1.7314436841278532e-65,True,"baseline 18.1%, follow-up 6.4%"

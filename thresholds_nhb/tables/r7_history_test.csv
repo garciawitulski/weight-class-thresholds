@@ -1,0 +1,27 @@
+limits,athletes,outcome,y1,y0,diff,se,n1,n0,lo,hi,p
+"women, restored limits (48, 53, 58, 63, 69)",first record after the 2018 switch,down,46.61458333333333,16.778523489932887,29.83605984340044,2.1913875490107366,768.0,894.0,,,
+"women, restored limits (48, 53, 58, 63, 69)",first record after the 2018 switch,at_new_limit,40.234375,14.988814317673377,25.245560682326623,2.134556279491617,768.0,894.0,,,
+"women, restored limits (48, 53, 58, 63, 69)",competed before the 2018 switch,down,53.78151260504202,14.925373134328357,38.85613947071366,5.0622313729500386,119.0,268.0,,,
+"women, restored limits (48, 53, 58, 63, 69)",competed before the 2018 switch,at_new_limit,50.42016806722689,8.582089552238806,41.838078514988084,4.892276583869964,119.0,268.0,,,
+"women, restored limits (48, 53, 58, 63, 69)",of whom never within 1 kg under this limit before 2018,down,54.794520547945204,19.58041958041958,35.21410096752562,6.703969826573777,73.0,143.0,,,
+"women, restored limits (48, 53, 58, 63, 69)",of whom never within 1 kg under this limit before 2018,at_new_limit,53.42465753424658,9.79020979020979,43.634447744036784,6.345230283356194,73.0,143.0,,,
+"women, restored limits (48, 53, 58, 63, 69)",of whom within 1 kg under this limit before 2018,down,52.17391304347826,9.6,42.573913043478264,7.822263686148596,46.0,125.0,,,
+"women, restored limits (48, 53, 58, 63, 69)",of whom within 1 kg under this limit before 2018,at_new_limit,45.65217391304348,7.199999999999999,38.452173913043474,7.699490791064467,46.0,125.0,,,
+"women, limits that are new (77, 86)",first record after the 2018 switch,down,52.56410256410257,25.675675675675674,26.888426888426892,7.5996840760272075,78.0,74.0,,,
+"women, limits that are new (77, 86)",first record after the 2018 switch,at_new_limit,21.794871794871796,9.45945945945946,12.335412335412336,5.781525282200169,78.0,74.0,,,
+"men, limits that are new (60, 65, 71, 79, 88)",first record after the 2018 switch,down,39.285714285714285,14.888010540184455,24.39770374552983,2.28449289787006,672.0,759.0,,,
+"men, limits that are new (60, 65, 71, 79, 88)",first record after the 2018 switch,at_new_limit,35.11904761904761,12.648221343873518,22.4708262751741,2.2014469056484147,672.0,759.0,,,
+"men, limits that are new (60, 65, 71, 79, 88)",competed before the 2018 switch,down,50.0,9.655172413793103,40.3448275862069,4.567828396593554,140.0,290.0,,,
+"men, limits that are new (60, 65, 71, 79, 88)",competed before the 2018 switch,at_new_limit,52.85714285714286,7.241379310344828,45.61576354679803,4.484979592579707,140.0,290.0,,,
+"men, limits that are new (60, 65, 71, 79, 88)",of whom never within 1 kg under this limit before 2018,down,51.181102362204726,8.880308880308881,42.300793481895845,4.77475313078384,127.0,259.0,,,
+"men, limits that are new (60, 65, 71, 79, 88)",of whom never within 1 kg under this limit before 2018,at_new_limit,54.330708661417326,6.177606177606178,48.15310248381115,4.666389530648303,127.0,259.0,,,
+"men, restored limit (94), federations that switched after 8 May 2025",first record after the 2018 switch,down,58.26771653543307,16.0,42.26771653543307,5.4679804267355605,127.0,125.0,,,
+"men, restored limit (94), federations that switched after 8 May 2025",first record after the 2018 switch,at_new_limit,32.28346456692913,6.4,25.88346456692913,4.691044418276391,127.0,125.0,,,
+"men, restored limit (94), federations that switched after 8 May 2025",competed before the 2018 switch,down,62.06896551724138,10.0,52.06896551724138,9.807351344331453,29.0,60.0,,,
+"men, restored limit (94), federations that switched after 8 May 2025",competed before the 2018 switch,at_new_limit,44.827586206896555,3.3333333333333335,41.49425287356322,9.521277218535072,29.0,60.0,,,
+contrast,"women, restored limits: earlier minus later entrants",down,,,9.020079627313216,5.516191246071778,,,-1.79165521498747,19.831814469613903,0.10200698753778006
+contrast,"women, restored limits: earlier minus later entrants",at_new_limit,,,16.59251783266146,5.337668094158671,,,6.130688368110466,27.054347297212455,0.0018799475765770173
+contrast,"men, new limits: earlier minus later entrants",down,,,15.947123840677065,5.107246230714276,,,5.936921228477084,25.957326452877048,0.0017935222769595977
+contrast,"men, new limits: earlier minus later entrants",at_new_limit,,,23.144937271623927,4.996139552118757,,,13.352503749471163,32.937370793776694,3.6116426840304374e-06
+contrast,"women, restored limits, earlier entrants: former occupants minus others",down,,,7.359812075952647,10.301991099357963,,,-12.83209047878896,27.551714630694253,0.47497569351112134
+contrast,"women, restored limits, earlier entrants: former occupants minus others",at_new_limit,,,-5.18227383099331,9.977179250194268,,,-24.737545161374076,14.372997499387456,0.6034729616352796

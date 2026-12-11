@@ -1,0 +1,62 @@
+{
+ "down": {
+  "selected": "spline logit",
+  "best": "gradient boosting",
+  "logloss": {
+   "behavioural logit": 0.44790639641983676,
+   "behavioural logit + federation": 0.454550282215442,
+   "spline logit": 0.43664961752619225,
+   "gradient boosting": 0.4349214171711678
+  }
+ },
+ "loss2": {
+  "selected": "gradient boosting",
+  "best": "gradient boosting",
+  "logloss": {
+   "behavioural logit": 0.5554503150720258,
+   "behavioural logit + federation": 0.5578906832803551,
+   "spline logit": 0.5483578657042996,
+   "gradient boosting": 0.5315717980465153
+  }
+ },
+ "at_lo": {
+  "selected": "gradient boosting",
+  "best": "gradient boosting",
+  "logloss": {
+   "behavioural logit": 0.37541664280598686,
+   "behavioural logit + federation": 0.38215459056379353,
+   "spline logit": 0.3714862820271554,
+   "gradient boosting": 0.36148482981187136
+  }
+ },
+ "up_class": {
+  "selected": "behavioural logit",
+  "best": "gradient boosting",
+  "logloss": {
+   "behavioural logit": 0.28904021340381036,
+   "behavioural logit + federation": 0.2917797464264775,
+   "spline logit": 0.2956488752423413,
+   "gradient boosting": 0.28738483092660605
+  }
+ },
+ "gain2": {
+  "selected": "spline logit",
+  "best": "gradient boosting",
+  "logloss": {
+   "behavioural logit": 0.6356948886082133,
+   "behavioural logit + federation": 0.6369766615982337,
+   "spline logit": 0.6304887611495363,
+   "gradient boosting": 0.6282211519426812
+  }
+ },
+ "at_up": {
+  "selected": "gradient boosting",
+  "best": "gradient boosting",
+  "logloss": {
+   "behavioural logit": 0.4295113633713422,
+   "behavioural logit + federation": 0.44170496471034915,
+   "spline logit": 0.41579551316005536,
+   "gradient boosting": 0.40645330311513717
+  }
+ }
+}

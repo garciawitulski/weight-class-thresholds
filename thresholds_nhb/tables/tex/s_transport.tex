@@ -1,0 +1,79 @@
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{4.4cm}lrrrrrrrr}
+\caption{Weightlifting models applied to the powerlifting reform of 2011 without refitting}\label{tab:s_transport}\\
+\toprule
+Target & Model & n & Observed (\%) & Predicted (\%) & Obs. $-$ pred. & Brier & AUC & Slope & Skill vs no response \\
+\midrule
+\endfirsthead
+\multicolumn{10}{l}{\emph{(continued)}}\\
+\toprule
+Target & Model & n & Observed (\%) & Predicted (\%) & Obs. $-$ pred. & Brier & AUC & Slope & Skill vs no response \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{10}{l}{\emph{Follow-up of 120 days}}\\
+At or under the lower limit & base rate & 2,078 & 17.8 & 22.9 & -5.2 & 0.1487 & 0.500 &  & -0.023 \\
+ & no response & 2,078 & 17.8 & 5.2 & 12.6 & 0.1453 & 0.796 & 0.78 & 0.000 \\
+ & distance only & 2,078 & 17.8 & 17.5 & 0.2 & 0.1134 & 0.827 & 0.94 & 0.220 \\
+ & gradient boosting & 2,078 & 17.8 & 19.4 & -1.7 & 0.1089 & 0.844 & 0.96 & 0.250 \\
+ & selected & 2,078 & 17.8 & 19.5 & -1.8 & 0.1112 & 0.838 & 0.94 & 0.235 \\
+Lost 2\% or more & base rate & 2,078 & 15.8 & 23.2 & -7.4 & 0.1385 & 0.500 &  & 0.009 \\
+ & no response & 2,078 & 15.8 & 15.1 & 0.6 & 0.1397 & 0.537 & 0.13 & 0.000 \\
+ & distance only & 2,078 & 15.8 & 20.8 & -5.0 & 0.1307 & 0.650 & 1.26 & 0.065 \\
+ & gradient boosting & 2,078 & 15.8 & 20.3 & -4.5 & 0.1291 & 0.664 & 0.90 & 0.076 \\
+ & selected & 2,078 & 15.8 & 20.3 & -4.5 & 0.1291 & 0.664 & 0.90 & 0.076 \\
+Within 1 kg under the lower limit & base rate & 2,078 & 12.8 & 14.9 & -2.2 & 0.1117 & 0.500 &  & 0.025 \\
+ & no response & 2,078 & 12.8 & 2.7 & 10.1 & 0.1146 & 0.766 & 0.54 & 0.000 \\
+ & distance only & 2,078 & 12.8 & 11.3 & 1.4 & 0.0929 & 0.827 & 1.13 & 0.189 \\
+ & gradient boosting & 2,078 & 12.8 & 13.9 & -1.1 & 0.0867 & 0.853 & 1.18 & 0.243 \\
+ & selected & 2,078 & 12.8 & 13.9 & -1.1 & 0.0867 & 0.853 & 1.18 & 0.243 \\
+Over the upper limit & base rate & 2,078 & 12.2 & 10.7 & 1.5 & 0.1072 & 0.500 &  & -0.004 \\
+ & no response & 2,078 & 12.2 & 19.5 & -7.3 & 0.1067 & 0.790 & 0.75 & 0.000 \\
+ & distance only & 2,078 & 12.2 & 9.9 & 2.3 & 0.0960 & 0.769 & 0.85 & 0.100 \\
+ & gradient boosting & 2,078 & 12.2 & 11.1 & 1.1 & 0.0914 & 0.807 & 0.99 & 0.143 \\
+ & selected & 2,078 & 12.2 & 11.4 & 0.8 & 0.0923 & 0.802 & 0.83 & 0.135 \\
+Gained 2\% or more & base rate & 2,078 & 43.2 & 33.7 & 9.4 & 0.2542 & 0.500 &  & 0.007 \\
+ & no response & 2,078 & 43.2 & 33.9 & 9.2 & 0.2560 & 0.545 & 0.35 & 0.000 \\
+ & distance only & 2,078 & 43.2 & 33.4 & 9.7 & 0.2466 & 0.603 & 1.26 & 0.037 \\
+ & gradient boosting & 2,078 & 43.2 & 37.8 & 5.4 & 0.2272 & 0.677 & 1.37 & 0.112 \\
+ & selected & 2,078 & 43.2 & 40.6 & 2.6 & 0.2271 & 0.663 & 1.10 & 0.113 \\
+Within 1 kg under the upper limit & base rate & 2,078 & 21.4 & 18.4 & 3.0 & 0.1689 & 0.500 &  & 0.003 \\
+ & no response & 2,078 & 21.4 & 9.5 & 11.9 & 0.1694 & 0.738 & 0.63 & 0.000 \\
+ & distance only & 2,078 & 21.4 & 16.6 & 4.8 & 0.1498 & 0.736 & 0.95 & 0.116 \\
+ & gradient boosting & 2,078 & 21.4 & 17.7 & 3.7 & 0.1422 & 0.778 & 0.77 & 0.160 \\
+ & selected & 2,078 & 21.4 & 17.7 & 3.7 & 0.1422 & 0.778 & 0.77 & 0.160 \\
+\multicolumn{10}{l}{\emph{Follow-up of 365 days}}\\
+At or under the lower limit & base rate & 3,718 & 17.4 & 22.9 & -5.6 & 0.1466 & 0.500 &  & -0.010 \\
+ & no response & 3,718 & 17.4 & 5.3 & 12.1 & 0.1451 & 0.768 & 0.66 & 0.000 \\
+ & distance only & 3,718 & 17.4 & 17.8 & -0.4 & 0.1169 & 0.804 & 0.85 & 0.194 \\
+ & gradient boosting & 3,718 & 17.4 & 20.1 & -2.7 & 0.1148 & 0.817 & 0.83 & 0.209 \\
+ & selected & 3,718 & 17.4 & 20.4 & -3.0 & 0.1167 & 0.813 & 0.81 & 0.196 \\
+Lost 2\% or more & base rate & 3,718 & 16.2 & 23.2 & -7.1 & 0.1405 & 0.500 &  & 0.005 \\
+ & no response & 3,718 & 16.2 & 15.3 & 0.9 & 0.1412 & 0.552 & 0.18 & 0.000 \\
+ & distance only & 3,718 & 16.2 & 20.8 & -4.7 & 0.1340 & 0.627 & 1.10 & 0.051 \\
+ & gradient boosting & 3,718 & 16.2 & 20.8 & -4.6 & 0.1327 & 0.652 & 0.82 & 0.060 \\
+ & selected & 3,718 & 16.2 & 20.8 & -4.6 & 0.1327 & 0.652 & 0.82 & 0.060 \\
+Within 1 kg under the lower limit & base rate & 3,718 & 12.1 & 14.9 & -2.8 & 0.1074 & 0.500 &  & 0.032 \\
+ & no response & 3,718 & 12.1 & 2.7 & 9.5 & 0.1109 & 0.739 & 0.46 & 0.000 \\
+ & distance only & 3,718 & 12.1 & 11.5 & 0.7 & 0.0911 & 0.813 & 1.06 & 0.179 \\
+ & gradient boosting & 3,718 & 12.1 & 14.1 & -2.0 & 0.0867 & 0.837 & 1.07 & 0.219 \\
+ & selected & 3,718 & 12.1 & 14.1 & -2.0 & 0.0867 & 0.837 & 1.07 & 0.219 \\
+Over the upper limit & base rate & 3,718 & 14.4 & 10.7 & 3.7 & 0.1246 & 0.500 &  & -0.088 \\
+ & no response & 3,718 & 14.4 & 18.7 & -4.3 & 0.1145 & 0.777 & 0.69 & 0.000 \\
+ & distance only & 3,718 & 14.4 & 9.7 & 4.7 & 0.1125 & 0.750 & 0.78 & 0.017 \\
+ & gradient boosting & 3,718 & 14.4 & 10.6 & 3.8 & 0.1059 & 0.798 & 0.95 & 0.075 \\
+ & selected & 3,718 & 14.4 & 10.9 & 3.5 & 0.1062 & 0.791 & 0.78 & 0.072 \\
+Gained 2\% or more & base rate & 3,718 & 46.3 & 33.7 & 12.6 & 0.2645 & 0.500 &  & 0.018 \\
+ & no response & 3,718 & 46.3 & 33.0 & 13.3 & 0.2695 & 0.540 & 0.30 & 0.000 \\
+ & distance only & 3,718 & 46.3 & 33.6 & 12.8 & 0.2565 & 0.607 & 1.27 & 0.048 \\
+ & gradient boosting & 3,718 & 46.3 & 37.4 & 8.9 & 0.2357 & 0.675 & 1.37 & 0.125 \\
+ & selected & 3,718 & 46.3 & 40.1 & 6.3 & 0.2325 & 0.667 & 1.12 & 0.137 \\
+Within 1 kg under the upper limit & base rate & 3,718 & 21.6 & 18.4 & 3.2 & 0.1702 & 0.500 &  & 0.027 \\
+ & no response & 3,718 & 21.6 & 9.2 & 12.3 & 0.1749 & 0.707 & 0.53 & 0.000 \\
+ & distance only & 3,718 & 21.6 & 16.4 & 5.2 & 0.1549 & 0.710 & 0.82 & 0.115 \\
+ & gradient boosting & 3,718 & 21.6 & 17.3 & 4.3 & 0.1471 & 0.757 & 0.69 & 0.159 \\
+ & selected & 3,718 & 21.6 & 17.3 & 4.3 & 0.1471 & 0.757 & 0.69 & 0.159 \\
+\end{longtable}
+}

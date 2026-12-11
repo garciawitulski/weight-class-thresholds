@@ -1,0 +1,31 @@
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{9.4cm}rrrrrr}
+\caption{How far predictions miss when a reform or a federation is unseen, and uncertainty by competition}\label{tab:s_devcal}\\
+\toprule
+Scheme or quantity & n & Observed (\%) & Predicted (\%) & Observed minus predicted & AUC & Slope \\
+\midrule
+\endfirsthead
+\multicolumn{7}{l}{\emph{(continued)}}\\
+\toprule
+Scheme or quantity & n & Observed (\%) & Predicted (\%) & Observed minus predicted & AUC & Slope \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{7}{l}{\emph{Calibration when one reform or one federation is left out of the training data (2018 and 2025 only)}}\\
+Reform out: train 2018, predict 2025 & 4,805 & 24.2 & 20.6 & 3.6 & 0.821 & 0.93 \\
+Reform out: train 2025, predict 2018 & 5,373 & 21.8 & 23.1 & -1.3 & 0.774 & 0.85 \\
+Federation out: united states & 6,317 & 23.8 & 19.3 & 4.5 & 0.799 & 0.90 \\
+Federation out: international events & 694 & 32.4 & 39.0 & -6.6 & 0.796 & 0.97 \\
+Federation out: australia & 706 & 17.1 & 24.1 & -7.0 & 0.754 & 0.74 \\
+Federation out: united kingdom & 972 & 26.0 & 23.6 & 2.5 & 0.803 & 0.92 \\
+Federation out: france & 1,489 & 15.7 & 22.2 & -6.4 & 0.817 & 0.99 \\
+\multicolumn{7}{l}{\emph{Resampling the 113 competitions of the 2026 follow-up instead of athletes (2,000 draws): 95\% intervals}}\\
+Observed minus predicted (points) &  &  &  & [-1.40, 1.83] &  &  \\
+Skill against no response &  &  &  & [0.16, 0.27] &  &  \\
+Skill against distance only &  &  &  & [0.03, 0.08] &  &  \\
+Skill against the base rate &  &  &  & [0.22, 0.28] &  &  \\
+\end{longtable}
+\vspace{-6pt}\noindent\parbox{\linewidth}{\scriptsize \emph{Note.} Added after unblinding; exploratory. The upper block uses only the 2018 and 2025 reforms and shows the error in the predicted rate that arises when the reform or the federation being predicted contributed no training data: root mean square 5.6 points across federations. The prediction intervals of the frozen protocol do not include this component, which is why they are too narrow for single federations. The lower block resamples whole competitions, which allows for dependence between athletes who meet at the same event; skill is the Brier skill score of the selected model.}
+}

@@ -1,0 +1,19 @@
+reform,estimator,est,se,note,n1,n0,ess0
+R18,difference in means,22.071258319996154,1.6306593906650924,,,,
+R18,odds-weighted regression adjustment (earlier versions),22.445833792884205,,augmentation term 2.30e-12,,,
+R18,"AIPW, cross-fitted, parametric nuisance models",22.14541544971019,1.601122429932613,,1576.0,1478.0,1330.380270905922
+R18,"AIPW, cross-fitted, gradient boosting (double machine learning)",21.958648163364415,1.6372594311889852,,1576.0,1478.0,1191.810829447829
+R18,"AIPW parametric, fold seed 0",22.189319127000243,1.6029093435304564,,,,
+R18,"AIPW parametric, fold seed 1",22.38789201934989,1.6016115358378171,,,,
+R18,"AIPW parametric, fold seed 2",22.422621406327615,1.6032038949754566,,,,
+R18,"AIPW parametric, fold seed 3",22.019645506681872,1.60408187003638,,,,
+R18,"AIPW parametric, fold seed 4",22.178069332902773,1.601253726370708,,,,
+R25,difference in means,31.038023856783013,1.308146159749687,,,,
+R25,odds-weighted regression adjustment (earlier versions),30.91804673006125,,augmentation term 1.87e-11,,,
+R25,"AIPW, cross-fitted, parametric nuisance models",31.15440618906836,1.3167994958512321,,2047.0,2664.0,2340.7397231768427
+R25,"AIPW, cross-fitted, gradient boosting (double machine learning)",31.223973857330783,1.3310446955534991,,2047.0,2664.0,2248.5065888130816
+R25,"AIPW parametric, fold seed 0",31.076406254711365,1.3158395465420363,,,,
+R25,"AIPW parametric, fold seed 1",30.964289483356506,1.316058728263333,,,,
+R25,"AIPW parametric, fold seed 2",31.024431649868223,1.3163478675169946,,,,
+R25,"AIPW parametric, fold seed 3",30.86955327732837,1.317361939684458,,,,
+R25,"AIPW parametric, fold seed 4",31.090903495844458,1.315471672179013,,,,

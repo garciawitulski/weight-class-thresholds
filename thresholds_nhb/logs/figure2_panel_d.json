@@ -1,0 +1,34 @@
+{
+ "R18_lost 2% or more": {
+  "reform": 22.877498515733222,
+  "comparison": 16.534391534391535,
+  "n_reform": 5053,
+  "n_comparison": 4536
+ },
+ "R25_lost 2% or more": {
+  "reform": 23.72528616024974,
+  "comparison": 14.949879018320084,
+  "n_reform": 4805,
+  "n_comparison": 5786
+ },
+ "R18_gained 2% or more": {
+  "reform": 36.414011478329705,
+  "comparison": 29.60758377425044,
+  "n_reform": 5053,
+  "n_comparison": 4536
+ },
+ "R25_gained 2% or more": {
+  "reform": 30.84287200832466,
+  "comparison": 28.55167646042171,
+  "n_reform": 4805,
+  "n_comparison": 5786
+ },
+ "R18_mean_change": {
+  "reform": 0.7906029935026375,
+  "comparison": 0.8988193415566611
+ },
+ "R25_mean_change": {
+  "reform": 0.4730212577474139,
+  "comparison": 0.8268627664668449
+ }
+}

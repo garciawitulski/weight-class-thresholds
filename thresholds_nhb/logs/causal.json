@@ -1,0 +1,16 @@
+{
+ "covariates": [
+  "female",
+  "lw0",
+  "lw0_f",
+  "lvl",
+  "lvl2",
+  "lvl_miss",
+  "lnb",
+  "masters",
+  "junior",
+  "dL",
+  "dU"
+ ],
+ "note": "AIPW-ATT, five-fold cross-fitting by athlete, propensity clipped to [0.01, 0.99], influence-function standard errors clustered by athlete"
+}
