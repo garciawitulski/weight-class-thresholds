@@ -18,7 +18,7 @@ LOSE <- "#7B4A12"; GAIN <- "#C9A66B"; RCOL <- c(R18 = C18, R25 = C25); RLAB <- c
 BL <- c("0-1", "1-2", "2-3", "3-4", "4-5", "5-6", "6-8", "8+"); BX <- 0:7; BTICK <- c("0–1", "1–2", "2–3", "3–4", "4–5", "5–6", "6–8", "8+")
 PP <- "percentage points"; TICK <- 7 / 8; SMALL <- 7.5 / 8
 LW <- function(pt) pt / 0.75                   # matplotlib line widths (points) in R units (1/96 inch)
-MS <- function(pt) (pt + 1) / 6                # matplotlib marker diameters (points, plus the 1-point edge) as cex at 8-point text
+MS <- function(pt) (pt + 1) / 3.6              # matplotlib marker diameters (points, plus the 1-point edge) as cex: at 8-point text, pch 16 at cex 1 is 3.6 points wide
 alpha <- function(col, a) adjustcolor(col, alpha.f = a)
 
 # ---------------------------------------------------------------- drawing helpers
@@ -56,7 +56,7 @@ arrow_f <- function(x0, y0, x1, y1, col, lw, head = 6) {
   segments(x0, y0, x1 - sign(x1 - x0) * pt_x(head * 0.8), y1, col = col, lwd = LW(lw))
   polygon(c(x1, x1 - sign(x1 - x0) * pt_x(head), x1 - sign(x1 - x0) * pt_x(head)), c(y1, y1 + pt_y(head * 0.3), y1 - pt_y(head * 0.3)), col = col, border = NA)
 }
-legend_at <- function(x, y, ..., xjust = 0, yjust = 1) legend(x, y, ..., bty = "n", cex = SMALL, xjust = xjust, yjust = yjust, seg.len = 1.8, x.intersp = 0.6, y.intersp = 1.05)
+legend_at <- function(x, y, ..., xjust = 0, yjust = 1, x.intersp = 0.6) legend(x, y, ..., bty = "n", cex = SMALL, xjust = xjust, yjust = yjust, seg.len = 1.8, x.intersp = x.intersp, y.intersp = 1.05)
 lims <- function(v, pad = 0.05) { r <- range(v, na.rm = TRUE); r + c(-1, 1) * pad * diff(r) }
 num0 <- function(x) sprintf("%.0f", x)
 
@@ -135,7 +135,7 @@ fig2 <- function() {
       yt <- c(yt, y); yl <- c(yl, substr(RLAB[[R]], 1, 4)); y <- y - 1 }
     y <- y - 0.9 }
   frame_open(); ticks(1, seq(10, 40, 5)); axis(2, yt, yl, lwd = 0, tcl = 0, mgp = c(0, 0.3, 0), cex.axis = TICK, las = 1); xlab("Athletes (%)")
-  legend_at(fx(0.99), fy(0.99), legend = c("comparison cohort (two years earlier)", "reform cohort"), pch = c(21, 16), pt.bg = "white", col = INK, pt.cex = MS(5), xjust = 1)
+  legend_at(fx(0.99), fy(0.99), legend = c("comparison cohort (two years earlier)", "reform cohort"), pch = c(21, 16), pt.bg = "white", col = INK, pt.cex = MS(5), xjust = 1, x.intersp = 1.1)
   title_left("Athletes who changed mass by 2% or more"); letter("d", -0.16)
   dev.off()
 }
