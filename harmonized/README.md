@@ -57,6 +57,7 @@ main analysis (Python 3.13, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels
 | h13 | `h13_rr_preannouncement.py` | Relative-magnitudes bounds with the reference period before the announcement | `results/h13_rr_preannouncement.csv` |
 | h14 | `h14_samemonths_dependence.py` | Bootstrap standard errors of pooled same-month designs that share a federation | `results/h14_samemonths_dependence.csv` |
 | h15 | `h15_windows_2026announcement.py` | 2025 follow-up windows ended the day before the announcement of the 2026 limits | `results/h15_windows_2026announcement.csv` |
+| h16 | `h16_counts.py` | Counts of performances, athletes within federations and persons after linkage, in weightlifting and powerlifting | `results/h16_counts.json` |
 | tables | `descriptives.py`, `tables_main.py`, `tables_supplement.py` | Summary statistics and the LaTeX tables, every number read from a result file | `tables/` |
 | figures | `figure3.py`, `figures.py` (with `figure_lib.py`) | Figure 3 (bunching) and the other figures, drawn from the result tables of the harmonised run | `figures/` |
 
@@ -69,6 +70,7 @@ main analysis (Python 3.13, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels
 | `work/h_main/tables/` | The result tables of the frozen scripts run on the harmonised records (CSV, and LaTeX tables in `tex/`). |
 | `tables/` | Tables 1 to 8 of the manuscript (`tab*.tex`), the summary statistics (`t2_descriptives.csv`), the sources of each table (`sources.json`) and the supplementary tables of the harmonised analyses (`supplement/`). |
 | `figures/` | Figures 1 to 5 of the manuscript and the supplementary figures (`supplement/`). |
+| `CORRESPONDENCE.md` | The file behind each numbered table and figure of the paper and of its Online Appendix. |
 
 The derived data of the harmonised run (`work/h_main/data/`) are not distributed, because the competition records in them carry
 athletes' names; `h01_harmonize.py` and the later steps rebuild them from the public sources through the main analysis.

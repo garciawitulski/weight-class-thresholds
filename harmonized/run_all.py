@@ -28,6 +28,7 @@ STEPS = [
     ("h13", "h13_rr_preannouncement.py", None),
     ("h14", "h14_samemonths_dependence.py", None),
     ("h15", "h15_windows_2026announcement.py", None),
+    ("h16", "h16_counts.py", None),                                       # counts of performances, athletes and persons
     ("tables", "descriptives.py", None),
     ("tables", "tables_main.py", None),
     ("tables", "tables_supplement.py", None),

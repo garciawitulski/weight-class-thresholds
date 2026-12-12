@@ -36,7 +36,7 @@ The frozen extension scripts `23_lifts.py`, `24_heterogeneity.py`, `25_performan
 python3 harmonized/run_all.py                    # frozen extensions, harmonised analysis, tables and figures
 ```
 
-Each step runs in its own Python process. The results were produced with Python 3.13, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, scikit-learn 1.9.1, matplotlib 3.11.2 and Pillow. The bootstrap refits of `07b_freeze_boot.py` take the longest.
+Each step runs in its own Python process. The results were produced with Python 3.13, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, scikit-learn 1.9.1, matplotlib 3.11.2 and Pillow, which `requirements.txt` lists for `pip install -r requirements.txt`. `harmonized/CORRESPONDENCE.md` gives the file behind each numbered table and figure of the paper and of its Online Appendix. The bootstrap refits of `07b_freeze_boot.py` take the longest.
 
 ## Reproducibility check
 
