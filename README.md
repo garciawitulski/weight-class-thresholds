@@ -43,7 +43,7 @@ The scripts write estimates to `results/`. Keep the intermediate files in `cache
 
 ## Replication notes
 
-The R scripts cover the main estimates and part of the supplementary analysis. The [original analysis](https://github.com/garciawitulski/weight-class-thresholds/tree/b4444b95fe77) includes the event studies, mechanism analyses, simulations, gradient boosting, bootstrap intervals and figures.
+The R scripts cover the main estimates and part of the supplementary analysis. The [original analysis](https://github.com/garciawitulski/weight-class-thresholds/tree/b4444b95fe77) includes the event studies, mechanism analyses, simulations, gradient boosting, bootstrap intervals and figures. The [harmonized analysis](https://github.com/garciawitulski/weight-class-thresholds/tree/fc455ca65192), kept in the `harmonized-analysis` branch, adds the Python scripts of the lift, subgroup, performance and weigh-in extensions with their outputs. It repeats the analyses of the 2025 reform with weigh-ins measured as body mass without the competition costume and rebuilds the corresponding tables and figures.
 
 `verify` compares the results with the archived tables. It writes a summary to `comparison.csv` and lists individual discrepancies in `differences.csv`. A table marked `pending` has not been checked. The archive predates the performance, weigh-in and subgroup extensions.
 
