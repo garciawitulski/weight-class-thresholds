@@ -1,0 +1,39 @@
+\begin{table}[!htbp]\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{threeparttable}
+\caption{Competitive performance after the reforms: reduced form, first stage and two-stage least squares}\label{tab:performance}
+\begin{tabular}{lccccc}
+\toprule
+& (1) & (2) & (3) & (4) & (5) \\
+& \multicolumn{3}{c}{Doubly robust effect of facing a new limit} & \multicolumn{2}{c}{Least squares} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+& Near & Far & Near minus far & Reduced form & 2SLS per athlete \\
+& ($<3\%$) & ($\geq 5\%$) & (reduced form) & near minus far & who moved down \\
+\midrule
+Total (\%) & $-0.65^{***}$ & $-0.56^{***}$ & $-0.09$ & $-0.12$ & $-0.50$ \\
+ & $(0.19)$ & $(0.18)$ & $(0.26)$ & $(0.25)$ & $(1.11)$ \\
+Best snatch (\%) & $-0.60^{***}$ & $-0.59^{***}$ & $-0.10$ & $0.02$ & $0.08$ \\
+ & $(0.19)$ & $(0.17)$ & $(0.27)$ & $(0.23)$ & $(1.04)$ \\
+Best clean and jerk (\%) & $-0.56^{***}$ & $-0.64^{***}$ & $0.04$ & $0.17$ & $0.72$ \\
+ & $(0.18)$ & $(0.16)$ & $(0.25)$ & $(0.21)$ & $(0.96)$ \\
+Sinclair total (\%) & $-0.64^{***}$ & $-0.45^{**}$ & $-0.19$ & $-0.24$ & $-1.04$ \\
+ & $(0.18)$ & $(0.18)$ & $(0.26)$ & $(0.25)$ & $(1.10)$ \\
+Successful attempts (pp) & $1.03^{*}$ & $0.65$ & $0.18$ & $-0.09$ & $-0.58$ \\
+ & $(0.54)$ & $(0.63)$ & $(0.89)$ & $(0.74)$ & $(3.36)$ \\
+Competitions without a total (pp) & $-0.39$ & $-0.54$ & $0.06$ & $0.16$ & $0.81$ \\
+ & $(0.42)$ & $(0.44)$ & $(0.61)$ & $(0.56)$ & $(2.67)$ \\
+Total, first competition (\%) & $-0.34^{*}$ & $-0.50^{***}$ & $0.15$ & $0.16$ & $0.70$ \\
+ & $(0.19)$ & $(0.19)$ & $(0.27)$ & $(0.26)$ & $(1.13)$ \\
+\addlinespace
+\multicolumn{6}{l}{\textit{First stage: moved down (percentage points)}} \\
+Near minus far & $24.35^{***}$ & $2.66^{***}$ & $21.85^{***}$ & $21.93^{***}$ & \\
+ & $(1.05)$ & $(0.46)$ & $(1.16)$ & $(1.13)$ & \\
+$F$ statistic of the first stage & & & & 377 & \\
+Athletes, total & & & & 14,807 & 14,807 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} Pooled over the 2018 and 2025 reforms by inverse-variance weights; 2025 on the harmonized body mass. Columns (1) and (2): doubly robust effects of the reform on athletes up to 3\% and 5\% or more above a new lower limit who competed again within 120 days, the median over five cross-fitting splits; column (3) is their difference, the reduced form, which removes changes shared by all athletes of a reform. Column (4): the same contrast by unweighted least squares, regressing the change in performance on the reform cohort interacted with being near, a cohort effect for each federation, being near, the covariates and federation effects. Column (5): two-stage least squares of the change in performance on moving down, instrumented by the reform cohort interacted with being near, with the controls of column (4); it assumes that the reform changed the performance of near athletes, relative to far athletes, only through moving down, and is exploratory (Section~\ref{sec:performance}). The doubly robust contrasts weight the comparison cohort to the covariates of the reform cohort within each distance group, whereas least squares weights athletes equally and imposes linearity, so columns (3) and (4) differ. Performance is the median over the competitions of the baseline year and of the 120 days after the switch; changes in percent are winsorized at the 1st and 99th percentiles of each reform. The Sinclair total uses the coefficients of 2021--2024 in every year. pp: percentage points. Standard errors clustered by person in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

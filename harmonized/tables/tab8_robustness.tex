@@ -1,0 +1,66 @@
+\begin{table}[!htbp]\centering\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{threeparttable}
+\caption{Identification, inference and measurement}\label{tab:robustness}
+\begin{tabular}{p{9.2cm}cc}
+\toprule
+& (1) & (2) \\
+& 2018 reform & 2025 reform \\
+\midrule
+\multicolumn{3}{l}{\textit{A. Comparison cohorts and the change of the tie-break rule in 2017}} \\
+(1) Main estimate (Table~\ref{tab:main}, column 4) & $22.15^{***}$ & $25.91^{***}$ \\
+ & $(1.60)$ & $(1.38)$ \\
+(2) Comparison cohort of 2017, followed under the same tie-break rule & $23.28^{***}$ & \\
+ & $(1.58)$ & \\
+(3) As (2), both baselines from 1 January & $23.61^{***}$ & \\
+ & $(1.68)$ & \\
+(4) 2017 cohort against 2016 cohort, no reform & $-1.27$ & \\
+ & $(1.39)$ & \\
+\addlinespace
+\multicolumn{3}{l}{\textit{B. Same calendar months: federations that had switched against federations that had not}} \\
+(5) Switched against not yet switched & -- & $28.34^{***}$ \\
+ &  & $(3.38)$ \\
+(6) Difference in differences & $16.17^{***}$ & $31.98^{***}$ \\
+ & $(4.11)$ & $(3.26)$ \\
+(7) Triple difference, near minus far & $16.53^{***}$ & $26.37^{***}$ \\
+ & $(4.63)$ & $(3.47)$ \\
+\addlinespace
+\multicolumn{3}{l}{\textit{C. Estimators and samples}} \\
+(8) Gradient-boosted nuisance models & $21.96^{***}$ & $26.31^{***}$ \\
+ & $(1.64)$ & $(1.40)$ \\
+(9) Range over five cross-fitting splits & $22.02$ to $22.42$ & $25.94$ to $26.26$ \\
+(10) Near minus far, cohort effect by federation & $19.02^{***}$ & $22.80^{***}$ \\
+ & $(1.73)$ & $(1.43)$ \\
+(11) National federations only & $19.33^{***}$ & $23.73^{***}$ \\
+ & $(1.70)$ & $(1.43)$ \\
+(12) Cohort, baseline mass and covariates fixed before the announcement & $20.69^{***}$ & $23.15^{***}$ \\
+ & $(1.64)$ & $(1.41)$ \\
+(13) Without athletes whose weigh-ins 30 days apart differ by over 8\% & $22.31^{***}$ & $26.01^{***}$ \\
+ & $(1.62)$ & $(1.41)$ \\
+(14) Without athletes linked across federations & $21.67^{***}$ & $24.14^{***}$ \\
+ & $(1.69)$ & $(1.46)$ \\
+\addlinespace
+\multicolumn{3}{l}{\textit{D. Timing}} \\
+(15) Pre-announcement coefficients, joint test $p$: near & $0.518$ & $0.035$ \\
+(16) Pre-announcement coefficients, joint test $p$: near minus far & $0.431$ & $0.402$ \\
+(17) Breakdown value $\bar M$, near minus far: identified set; 95\% CI & $2.16$; $0.63$ & $3.97$; $1.18$ \\
+\addlinespace
+\multicolumn{3}{l}{\textit{E. Inference with few reforms and federations (95\% intervals)}} \\
+(18) Federations as draws: random effects, Hartung--Knapp & $27.03$ $[-19.3,\ 73.3]$ & $32.19$ $[11.8,\ 52.5]$ \\
+(19) Reform year against years without a reform & $23.79$ $[20.4,\ 27.1]$ & $26.40$ $[23.5,\ 29.3]$ \\
+(20) Clustered by federation and cohort, $t(G-1)$ & $21.47$ $[16.5,\ 26.4]$ & $27.15$ $[17.4,\ 36.9]$ \\
+(21) Leaving out one federation, range & $19.33$ to $30.35$ & $22.21$ to $33.76$ \\
+\addlinespace
+\multicolumn{3}{l}{\textit{F. Measurement of body mass in 2025}} \\
+(22) Masses as recorded & & $31.15^{***}$ \\
+ & & $(1.32)$ \\
+(23) Range over alternative costumes, adoption dates and censoring & & $24.38$ to $27.10$ \\
+(24) Rules applied at IWF events only & & $30.81^{***}$ \\
+ & & $(1.32)$ \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\scriptsize
+\item \textit{Notes:} Effects on moving down, in percentage points, among athletes up to 3\% above a new lower limit (near) who competed again within 120 days; 2025 on the harmonized body mass except in Panel F. (2)--(4): the 2017 cohort was followed under the tie-break rule of the reform cohort (order of lifting) and the 2016 cohort under the old rule (body mass); in (3) neither cohort has a baseline record under the old rule; (4) compares the 2017 and 2016 cohorts, both assigned the future 2018 limits. (5)--(7): inverse-variance-weighted average of the designs of Supplementary Table {{S:tab:s_samemonths}}, with standard errors from a bootstrap over persons that keeps the dependence between designs that share a federation (every 2025 design uses France, both 2018 designs use IWF events); (6) nets out the same contrast two years earlier and (7) also nets out athletes 5\% or more above the new limit; the 2018 contrast in (5) is not pooled, because one of its two designs has 43 comparison athletes and its bootstrap is unstable. (8) gradient-boosted nuisance models. (10) linear probability model on near and far athletes with a cohort effect for each federation, new-class fixed effects and the covariates. (11) without the international events of the IWF. (12) the baseline year ends at the announcement, so cohort membership, baseline mass and covariates come from weigh-ins before it, and the comparison cohort uses the same lag. (13) and (14): median over five cross-fitting splits, which gives 22.1 and 26.0 on all near returners, because removing athletes changes the folds. (15) and (16): Wald tests of the pre-announcement event-study coefficients. (17) relative-magnitudes restriction of \citet{rambachan2023} with the reference period before the announcement: largest $\bar M$, the ratio of the change in the violation of parallel trends after the reference to the largest change before it, at which the identified set, or a conservative 95\% projection confidence interval, excludes zero (Supplementary Table {{S:tab:s_rr}}). (18) federation-level effects as draws; (19) the reform year as one draw of the year-to-year shocks of years without a reform \citep{conley2011}; (20) 6 and 10 clusters, unreliable with few treated clusters \citep{mackinnon2018}. (22)--(24): treatments of the costume weigh-in and the 250 g deduction (Supplementary Table {{S:tab:s_harmonization}}); (24) assumes that national federations never weighed athletes in the costume, which the records contradict. Standard errors clustered by person in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

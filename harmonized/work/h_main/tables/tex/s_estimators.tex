@@ -1,0 +1,27 @@
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{9cm}rr}
+\caption{Estimators of the effect on moving down, athletes within 3\% over the new lower limit (percentage points)}\label{tab:s_estimators}\\
+\toprule
+Estimator & 2018 & 2025 \\
+\midrule
+\endfirsthead
+\multicolumn{3}{l}{\emph{(continued)}}\\
+\toprule
+Estimator & 2018 & 2025 \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+difference in means & 22.07 (1.63) & 27.05 (1.33) \\
+odds-weighted regression adjustment & 22.45 & 25.80 \\
+AIPW, cross-fitted, parametric nuisance models & 22.15 (1.60) & 25.91 (1.38) \\
+AIPW, cross-fitted, gradient boosting (double machine learning) & 21.96 (1.64) & 26.31 (1.40) \\
+AIPW parametric, fold seed 0 & 22.19 (1.60) & 25.94 (1.38) \\
+AIPW parametric, fold seed 1 & 22.39 (1.60) & 26.17 (1.38) \\
+AIPW parametric, fold seed 2 & 22.42 (1.60) & 26.02 (1.38) \\
+AIPW parametric, fold seed 3 & 22.02 (1.60) & 26.26 (1.38) \\
+AIPW parametric, fold seed 4 & 22.18 (1.60) & 26.04 (1.38) \\
+\end{longtable}
+\vspace{-6pt}\noindent\parbox{\linewidth}{\scriptsize \emph{Note.} The odds-weighted regression adjustment fits the outcome model in the comparison cohort with weights equal to the odds of belonging to the reform cohort. Its augmentation term is zero to numerical precision (2.30e-12 in 2018 and -1.46e-11 in 2025), so it is an AIPW estimator; no standard error is given for it because the conventional one ignores the estimation of the weights. Fold seeds show the variation of the cross-fitted estimate across fold assignments.}
+}

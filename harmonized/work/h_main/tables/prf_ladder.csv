@@ -1,0 +1,21 @@
+reform,outcome,model,est,se,n
+R18,dtot,(1) unadjusted,-0.5470457916724322,0.6129917230585651,2999
+R18,dtot,(2) with covariates,-0.22974759101705067,0.598401578803198,2999
+R18,dtot,(3) with federation-by-class fixed effects,-0.40455792976216454,0.617395583331881,2999
+R18,dtot,(4) near-far contrast with a cohort effect for each federation,-0.5953102580174937,0.8206381546697179,6161
+R18,dtot,AIPW (estimator of the main analysis),-0.05486069490307409,0.5828847561896594,2999
+R18,dsin,(1) unadjusted,-0.4392144909351494,0.6026925708233005,2999
+R18,dsin,(2) with covariates,-0.14141838042202548,0.5881461921226203,2999
+R18,dsin,(3) with federation-by-class fixed effects,-0.3103197979481002,0.606048895038722,2999
+R18,dsin,(4) near-far contrast with a cohort effect for each federation,-0.41960834479309017,0.8077799994105097,6161
+R18,dsin,AIPW (estimator of the main analysis),0.04384716671615847,0.5742487030692484,2999
+R25,dtot,(1) unadjusted,-0.7670760666061162,0.19983439735538752,4337
+R25,dtot,(2) with covariates,-0.7757744581997029,0.18796232268206065,4337
+R25,dtot,(3) with federation-by-class fixed effects,-0.7854143639948801,0.19036732855874516,4337
+R25,dtot,(4) near-far contrast with a cohort effect for each federation,-0.06862325082196274,0.2673535531535708,8646
+R25,dtot,AIPW (estimator of the main analysis),-0.71836439722909,0.19509598265790984,4337
+R25,dsin,(1) unadjusted,-0.7745407800226148,0.19685847525072767,4337
+R25,dsin,(2) with covariates,-0.7669622511870138,0.18515314888611933,4337
+R25,dsin,(3) with federation-by-class fixed effects,-0.7849964200173853,0.1881389000718676,4337
+R25,dsin,(4) near-far contrast with a cohort effect for each federation,-0.22205899222515474,0.2633894985960444,8646
+R25,dsin,AIPW (estimator of the main analysis),-0.7147600443398376,0.19213144175408325,4337

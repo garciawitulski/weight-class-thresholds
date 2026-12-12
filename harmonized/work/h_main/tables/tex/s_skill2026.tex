@@ -1,0 +1,54 @@
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{4.6cm}lrrrr}
+\caption{Brier skill of the selected model of each target against other models, 2026}\label{tab:s_skill2026}\\
+\toprule
+Target & Reference model & Brier, selected & Brier, reference & Skill [95\% interval] & $p$ (one-sided) \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\emph{(continued)}}\\
+\toprule
+Target & Reference model & Brier, selected & Brier, reference & Skill [95\% interval] & $p$ (one-sided) \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+At or under the lower limit & base rate & 0.1173 & 0.1576 & 0.256 [0.228, 0.285] & 0.0000 \\
+At or under the lower limit & no response & 0.1173 & 0.1510 & 0.223 [0.192, 0.253] & 0.0000 \\
+At or under the lower limit & distance only & 0.1173 & 0.1244 & 0.057 [0.040, 0.074] & 0.0000 \\
+At or under the lower limit & gradient boosting & 0.1173 & 0.1167 & -0.005 [-0.016, 0.005] & 0.8525 \\
+At or under the lower limit & behavioural logit & 0.1173 & 0.1179 & 0.005 [-0.002, 0.012] & 0.0785 \\
+At or under the lower limit & spline logit & 0.1173 & 0.1173 & 0.000 [0.000, 0.000] & 1.0000 \\
+Lost 2\% or more & base rate & 0.1640 & 0.1768 & 0.072 [0.057, 0.086] & 0.0000 \\
+Lost 2\% or more & no response & 0.1640 & 0.1848 & 0.112 [0.093, 0.131] & 0.0000 \\
+Lost 2\% or more & distance only & 0.1640 & 0.1719 & 0.046 [0.036, 0.056] & 0.0000 \\
+Lost 2\% or more & gradient boosting & 0.1640 & 0.1640 & 0.000 [0.000, 0.000] & 1.0000 \\
+Lost 2\% or more & behavioural logit & 0.1640 & 0.1664 & 0.014 [0.003, 0.025] & 0.0060 \\
+Lost 2\% or more & spline logit & 0.1640 & 0.1657 & 0.010 [0.000, 0.019] & 0.0215 \\
+Within 1 kg under the lower limit & base rate & 0.0932 & 0.1118 & 0.166 [0.142, 0.191] & 0.0000 \\
+Within 1 kg under the lower limit & no response & 0.0932 & 0.1145 & 0.186 [0.158, 0.212] & 0.0000 \\
+Within 1 kg under the lower limit & distance only & 0.0932 & 0.0987 & 0.055 [0.038, 0.072] & 0.0000 \\
+Within 1 kg under the lower limit & gradient boosting & 0.0932 & 0.0932 & 0.000 [0.000, 0.000] & 1.0000 \\
+Within 1 kg under the lower limit & behavioural logit & 0.0932 & 0.0933 & 0.001 [-0.010, 0.012] & 0.4190 \\
+Within 1 kg under the lower limit & spline logit & 0.0932 & 0.0932 & -0.000 [-0.010, 0.010] & 0.4915 \\
+Over the upper limit & base rate & 0.0827 & 0.0947 & 0.126 [0.099, 0.150] & 0.0000 \\
+Over the upper limit & no response & 0.0827 & 0.0933 & 0.113 [0.089, 0.140] & 0.0000 \\
+Over the upper limit & distance only & 0.0827 & 0.0846 & 0.022 [0.007, 0.038] & 0.0060 \\
+Over the upper limit & gradient boosting & 0.0827 & 0.0823 & -0.006 [-0.018, 0.006] & 0.8410 \\
+Over the upper limit & behavioural logit & 0.0827 & 0.0827 & 0.000 [0.000, 0.000] & 1.0000 \\
+Over the upper limit & spline logit & 0.0827 & 0.0831 & 0.004 [-0.000, 0.009] & 0.0345 \\
+Gained 2\% or more & base rate & 0.1996 & 0.2103 & 0.051 [0.036, 0.067] & 0.0000 \\
+Gained 2\% or more & no response & 0.1996 & 0.2086 & 0.043 [0.028, 0.059] & 0.0000 \\
+Gained 2\% or more & distance only & 0.1996 & 0.2026 & 0.015 [0.002, 0.028] & 0.0145 \\
+Gained 2\% or more & gradient boosting & 0.1996 & 0.1965 & -0.016 [-0.025, -0.006] & 1.0000 \\
+Gained 2\% or more & behavioural logit & 0.1996 & 0.1998 & 0.001 [-0.008, 0.012] & 0.3870 \\
+Gained 2\% or more & spline logit & 0.1996 & 0.1996 & 0.000 [0.000, 0.000] & 1.0000 \\
+Within 1 kg under the upper limit & base rate & 0.1210 & 0.1517 & 0.202 [0.175, 0.227] & 0.0000 \\
+Within 1 kg under the upper limit & no response & 0.1210 & 0.1310 & 0.076 [0.054, 0.096] & 0.0000 \\
+Within 1 kg under the upper limit & distance only & 0.1210 & 0.1305 & 0.073 [0.054, 0.090] & 0.0000 \\
+Within 1 kg under the upper limit & gradient boosting & 0.1210 & 0.1210 & 0.000 [0.000, 0.000] & 1.0000 \\
+Within 1 kg under the upper limit & behavioural logit & 0.1210 & 0.1223 & 0.010 [0.001, 0.019] & 0.0115 \\
+Within 1 kg under the upper limit & spline logit & 0.1210 & 0.1263 & 0.042 [0.027, 0.055] & 0.0000 \\
+\end{longtable}
+\vspace{-6pt}\noindent\parbox{\linewidth}{\scriptsize \emph{Note.} Intervals and $p$-values from 2,000 athlete-level bootstrap draws; $p$ is the share of draws in which the selected model does not beat the reference. A negative skill against a flexible reference means that the reference predicted better.}
+}

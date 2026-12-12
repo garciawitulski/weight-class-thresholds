@@ -1,0 +1,49 @@
+reform,instrument,outcome,est,se,first_stage,n
+R18,reform cohort (near group only),dtot,-1.0553206266748625,2.735997714668495,0.21770406567078207,2999
+R18,reform cohort x near a new limit (near and far groups),dtot,-2.9495438415051503,4.045139169880982,0.20183129663374266,6161
+R18,reform cohort (near group only),dsn,-3.356214507102682,1.1940811002613168,0.21961447015779642,2962
+R18,reform cohort x near a new limit (near and far groups),dsn,0.523376132014425,1.8028519565539494,0.20477029978154326,6074
+R18,reform cohort (near group only),dcj,-1.8892103957621407,1.110130678548168,0.21523280523932356,2931
+R18,reform cohort x near a new limit (near and far groups),dcj,1.8006500515697736,1.682155158363321,0.2022635867619717,6020
+R18,reform cohort (near group only),dsin,-0.6495899834680912,2.695640465168117,0.21770406567078207,2999
+R18,reform cohort x near a new limit (near and far groups),dsin,-2.07900534647081,3.999616789659473,0.20183129663374266,6161
+R18,reform cohort (near group only),dallo,-0.4080778010314685,2.694558743620876,0.21770406567078207,2999
+R18,reform cohort x near a new limit (near and far groups),dallo,-1.9860224829463677,4.000192275353487,0.20183129663374266,6161
+R18,reform cohort (near group only),dsucc,8.077736704597664,4.096468096634651,0.2141492637290258,3051
+R18,reform cohort x near a new limit (near and far groups),dsucc,2.3492323127687906,6.126814155844866,0.19629836739100726,6261
+R18,reform cohort (near group only),dbomb,0.08342247137821168,2.2340525232639794,0.21465167383179778,3054
+R18,reform cohort x near a new limit (near and far groups),dbomb,0.38705588144965297,3.444606724682795,0.19555522699399497,6269
+R18,reform cohort (near group only),dtot_first,-0.5177029147659686,4.192320025960885,0.21993368777924768,2957
+R18,reform cohort x near a new limit (near and far groups),dtot_first,-0.9277319116037748,6.373760188821157,0.2022293358806493,6080
+R25,reform cohort (near group only),dtot,-2.5114728724042834,0.5723509684131884,0.31907488781778925,4418
+R25,reform cohort x near a new limit (near and far groups),dtot,-0.42215183688385727,1.000489841309619,0.2660779697353621,8620
+R25,reform cohort (near group only),dsn,-1.8165719643327716,0.608544297185663,0.3204602051236046,4559
+R25,reform cohort x near a new limit (near and far groups),dsn,-0.21637821093417386,1.1100744505610194,0.26401860001787236,8866
+R25,reform cohort (near group only),dcj,-1.8898999350784293,0.5765704894497065,0.32118219529093645,4503
+R25,reform cohort x near a new limit (near and far groups),dcj,-0.01110962594865339,1.0156371797138013,0.26794411906416676,8764
+R25,reform cohort (near group only),dsin,-1.7028402849922166,0.5817546195277083,0.31907488781778925,4418
+R25,reform cohort x near a new limit (near and far groups),dsin,-0.68018621142181,0.9922370944204917,0.2660779697353621,8620
+R25,reform cohort (near group only),dallo,-1.5815287813806673,0.5882101914658834,0.31907488781778925,4418
+R25,reform cohort x near a new limit (near and far groups),dallo,-0.7110944384937679,1.0047349235783647,0.2660779697353621,8620
+R25,reform cohort (near group only),dsucc,1.765134780418978,2.0682939635921618,0.3231379481401593,4694
+R25,reform cohort x near a new limit (near and far groups),dsucc,-3.4063929699519186,3.481624737373442,0.26583318536048844,9088
+R25,reform cohort (near group only),dbomb,-5.420841149828152,2.162546210300433,0.3230360892914545,4711
+R25,reform cohort x near a new limit (near and far groups),dbomb,1.1931440361737171,3.647840458332019,0.2659359642469085,9126
+R25,reform cohort (near group only),dtot_first,-1.4115557388441893,0.5719704029283668,0.31791617305218095,4156
+R25,reform cohort x near a new limit (near and far groups),dtot_first,0.3519061179010088,0.9966465271313028,0.2650776871518692,8152
+pooled,reform cohort (near group only),dallo,-1.5281538548386306,0.5746770121446491,,7417
+pooled,reform cohort (near group only),dbomb,-2.7582070480233294,1.5538157216289714,,7765
+pooled,reform cohort (near group only),dcj,-1.8897534482918168,0.5116745470217308,,7434
+pooled,reform cohort (near group only),dsin,-1.6559679213399994,0.5686625107979001,,7417
+pooled,reform cohort (near group only),dsn,-2.134010964804929,0.5421931351119424,,7521
+pooled,reform cohort (near group only),dsucc,3.0474578041211897,1.8463077607873926,,7745
+pooled,reform cohort (near group only),dtot,-2.4504210201465937,0.560224064947381,,7417
+pooled,reform cohort (near group only),dtot_first,-1.3952216595384737,0.5667202737242213,,7113
+pooled,reform cohort x near a new limit (near and far groups),dallo,-0.7867529943309293,0.9744668134252913,,14781
+pooled,reform cohort x near a new limit (near and far groups),dbomb,0.7670204921186904,2.5044717691762806,,15395
+pooled,reform cohort x near a new limit (near and far groups),dcj,0.4729060490548118,0.8694517183222324,,14784
+pooled,reform cohort x near a new limit (near and far groups),dsin,-0.7612855342644838,0.9630441877744378,,14781
+pooled,reform cohort x near a new limit (near and far groups),dsn,-0.013017281045598114,0.9452573507937122,,14940
+pooled,reform cohort x near a new limit (near and far groups),dsucc,-2.0014666740008673,3.027019522530471,,15349
+pooled,reform cohort x near a new limit (near and far groups),dtot,-0.5678469297385349,0.9712244934942946,,14781
+pooled,reform cohort x near a new limit (near and far groups),dtot_first,0.32136485707255286,0.9846811654831451,,14232

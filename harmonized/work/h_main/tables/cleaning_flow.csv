@@ -1,0 +1,71 @@
+fed,step,n,removed
+US,Records in the repository,348825,0
+IWF,Records in the repository,72286,0
+AUS,Records in the repository,49285,0
+UK,Records in the repository,39314,0
+FFH,Records in the repository,82141,0
+CH,Records in the repository,1891,0
+IRE,Records in the repository,1544,0
+US,Exact duplicate rows removed,341872,6953
+IWF,Exact duplicate rows removed,72286,0
+AUS,Exact duplicate rows removed,49282,3
+UK,Exact duplicate rows removed,38717,597
+FFH,Exact duplicate rows removed,82141,0
+CH,Exact duplicate rows removed,1891,0
+IRE,Exact duplicate rows removed,1544,0
+US,Sex or date missing,341745,127
+IWF,Sex or date missing,72286,0
+AUS,Sex or date missing,49282,0
+UK,Sex or date missing,38717,0
+FFH,Sex or date missing,82141,0
+CH,Sex or date missing,1891,0
+IRE,Sex or date missing,1544,0
+US,"Youth, age-group or unlabelled divisions (youth scales)",282890,58855
+IWF,"Youth, age-group or unlabelled divisions (youth scales)",59811,12475
+AUS,"Youth, age-group or unlabelled divisions (youth scales)",42705,6577
+UK,"Youth, age-group or unlabelled divisions (youth scales)",31848,6869
+FFH,"Youth, age-group or unlabelled divisions (youth scales)",55467,26674
+CH,"Youth, age-group or unlabelled divisions (youth scales)",1891,0
+IRE,"Youth, age-group or unlabelled divisions (youth scales)",1384,160
+US,"Body mass missing, below 35 kg or above 250 kg",282618,272
+IWF,"Body mass missing, below 35 kg or above 250 kg",59811,0
+AUS,"Body mass missing, below 35 kg or above 250 kg",42508,197
+UK,"Body mass missing, below 35 kg or above 250 kg",31816,32
+FFH,"Body mass missing, below 35 kg or above 250 kg",55467,0
+CH,"Body mass missing, below 35 kg or above 250 kg",1850,41
+IRE,"Body mass missing, below 35 kg or above 250 kg",1384,0
+US,Class label outside the senior scales (federations other than the US),282618,0
+IWF,Class label outside the senior scales (federations other than the US),59811,0
+AUS,Class label outside the senior scales (federations other than the US),42386,122
+UK,Class label outside the senior scales (federations other than the US),31693,123
+FFH,Class label outside the senior scales (federations other than the US),55465,2
+CH,Class label outside the senior scales (federations other than the US),1718,132
+IRE,Class label outside the senior scales (federations other than the US),1354,30
+US,"Same performance published twice (same date, body mass within 0.5 kg)",279600,3018
+IWF,"Same performance published twice (same date, body mass within 0.5 kg)",56951,2860
+AUS,"Same performance published twice (same date, body mass within 0.5 kg)",42382,4
+UK,"Same performance published twice (same date, body mass within 0.5 kg)",31294,399
+FFH,"Same performance published twice (same date, body mass within 0.5 kg)",54557,908
+CH,"Same performance published twice (same date, body mass within 0.5 kg)",1713,5
+IRE,"Same performance published twice (same date, body mass within 0.5 kg)",1354,0
+US,Isolated record discordant with the athlete's trajectory,279289,311
+IWF,Isolated record discordant with the athlete's trajectory,56934,17
+AUS,Isolated record discordant with the athlete's trajectory,42378,4
+UK,Isolated record discordant with the athlete's trajectory,31259,35
+FFH,Isolated record discordant with the athlete's trajectory,54538,19
+CH,Isolated record discordant with the athlete's trajectory,1713,0
+IRE,Isolated record discordant with the athlete's trajectory,1354,0
+US,Name keys excluded as confirmed homonyms,276061,3228
+IWF,Name keys excluded as confirmed homonyms,56932,2
+AUS,Name keys excluded as confirmed homonyms,42337,41
+UK,Name keys excluded as confirmed homonyms,30984,275
+FFH,Name keys excluded as confirmed homonyms,54374,164
+CH,Name keys excluded as confirmed homonyms,1713,0
+IRE,Name keys excluded as confirmed homonyms,1354,0
+US,Athletes (sex and name keys) in the cleaned data,60417,0
+IWF,Athletes (sex and name keys) in the cleaned data,14762,0
+AUS,Athletes (sex and name keys) in the cleaned data,8733,0
+UK,Athletes (sex and name keys) in the cleaned data,6882,0
+FFH,Athletes (sex and name keys) in the cleaned data,8654,0
+CH,Athletes (sex and name keys) in the cleaned data,512,0
+IRE,Athletes (sex and name keys) in the cleaned data,447,0

@@ -1,6 +1,6 @@
 # Weight-class thresholds: replication package
 
-Code and data for *Predicting behavioural adaptation to shifting institutional thresholds in weight-class sports*, by Christian García-Witulski (Facultad de Ciencias Económicas, Pontificia Universidad Católica Argentina).
+Code and data for a study of how athletes adjust their body mass when the weight-class limits of their sport move, by Christian García-Witulski (Facultad de Ciencias Económicas, Pontificia Universidad Católica Argentina). This branch holds the original analysis in Python, the scripts of its extensions and the harmonised analysis; the `main` branch holds a partial reimplementation in R.
 
 The study follows athletes through the reforms that replaced the weight-class limits of Olympic weightlifting in 2018 and 2025 and moved some of them in August 2026, measures how athletes responded when the limits around them moved, tests whether models trained on the first two reforms predict the response to the third, and repeats the analysis for the 2011 reform of powerlifting classes. Every number, table and figure is rebuilt from two public repositories of competition results.
 
@@ -14,6 +14,7 @@ The study follows athletes through the reforms that replaced the weight-class li
 | `thresholds_nhb/figures/` | Main and supplementary figures (PNG and PDF). |
 | `thresholds_nhb/logs/` | Freeze record of the predictions, model selection, blinding check, reproducibility audit and other run records. |
 | `thresholds_nhb/docs/` | The prediction protocol as frozen (`prediction_protocol.md`) and the dates, sets of limits and sources of each reform (`reform_dates.md`). |
+| `harmonized/` | The harmonised analysis: the 2025 weigh-ins put on a common basis (body mass without the competition costume), the analyses of the 2025 reform repeated on that basis, the powerlifting analysis without the athletes next to the kept women's 52 kg limit, the supplementary analyses, and the tables and figures of the manuscript and its supplement. See `harmonized/README.md`. |
 
 ## Data sources
 
@@ -29,7 +30,17 @@ python3 thresholds_nhb/code/run_all.py              # all steps, in order
 python3 thresholds_nhb/code/run_all.py 03 04 16     # selected steps, by the number that opens each script name
 ```
 
+The frozen extension scripts `23_lifts.py`, `24_heterogeneity.py`, `25_performance.py`, `26_weighin_audit.py` and `16c_tables_ext.py` (with the helper `ext_lib.py`) compute lift-level outcomes, heterogeneity, performance, the audit of the weigh-in records and their LaTeX tables; their outputs are the `aud_`, `het_` and `prf_` tables, the corresponding tables in `tables/tex/` and the logs `lifts.json`, `heterogeneity.json`, `performance.json`, `weighin_audit.json` and `tables_ext_index.json`. `run_all.py` does not list them; `harmonized/run_all.py` runs them (its step `ext`) before the harmonised analysis:
+
+```
+python3 harmonized/run_all.py                    # frozen extensions, harmonised analysis, tables and figures
+```
+
 Each step runs in its own Python process. The results were produced with Python 3.13, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, scikit-learn 1.9.1, matplotlib 3.11.2 and Pillow. The bootstrap refits of `07b_freeze_boot.py` take the longest.
+
+## Reproducibility check
+
+A complete rerun of the analysis steps 01 to 12 and 16 from the public data, in a separate folder and together with two checks of the manuscript text that are not part of this package (steps 20 and 21), reproduced byte for byte all 57 comparable result tables of the main analyses. The 58th table, `v8_limit_shift_2026.csv`, was not produced by that rerun, and the figure steps were not rerun. The rerun also rebuilt the frozen 2026 prediction file with the recorded SHA-256 hash. `thresholds_nhb/logs/reproducibility_audit.json` records the comparison of every output. The ported scripts of `harmonized/` were checked by running the table and figure steps and several analysis steps (h07c, h12, h13, h15) on the outputs of the harmonised run: their result files and LaTeX tables are identical to the distributed ones.
 
 ## Blinding and the frozen predictions
 

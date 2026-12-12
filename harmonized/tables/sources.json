@@ -1,0 +1,50 @@
+{
+ "tab1_reforms": [
+  "thresholds_nhb/code/00_config.py",
+  "thresholds_nhb/docs/reform_dates.md",
+  "c1_cohorts.csv (harmonised run)",
+  "v0_cohorts_2026.csv",
+  "harmonized/work/h_main/data/pl/episodes_pl.csv",
+  "aud_labels98.csv"
+ ],
+ "tab2_descriptives": [
+  "harmonized/tables/t2_descriptives.csv",
+  "c8_overlap.csv (harmonised run)"
+ ],
+ "tab3_main": [
+  "c2_ladder.csv",
+  "c3_estimators.csv (harmonised run)"
+ ],
+ "tab4_selection": [
+  "harmonized/results/h05_estimands.csv",
+  "harmonized/results/h05_lee.csv"
+ ],
+ "tab5_choice": [
+  "c5_outcomes.csv (harmonised run)"
+ ],
+ "tab6_heterogeneity": [
+  "m5_incentives.csv",
+  "r8_subgroup_contrasts.csv",
+  "het_subgroups.csv",
+  "het_tests.csv (harmonised run)"
+ ],
+ "tab7_performance": [
+  "prf_nearfar.csv (harmonised run)",
+  "harmonized/results/h07_iv.csv"
+ ],
+ "tab8_robustness": [
+  "c3_estimators.csv",
+  "c2_ladder.csv",
+  "c7_preannouncement.csv",
+  "c8_overlap.csv",
+  "r1_design_inference.csv",
+  "e2_summary.csv",
+  "r6_event_study_reference.csv (harmonised run)",
+  "harmonized/results/h04_tiebreak.csv",
+  "harmonized/results/h14_samemonths_dependence.csv",
+  "harmonized/results/h13_rr_preannouncement.csv",
+  "harmonized/results/h04_inference.csv",
+  "harmonized/results/h03_harmonization_variants.csv",
+  "harmonized/results/h07_cleaning.csv"
+ ]
+}

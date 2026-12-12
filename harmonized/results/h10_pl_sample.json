@@ -1,0 +1,270 @@
+{
+ "revised": [
+  {
+   "id": "PL_IPF11_R2011_h120",
+   "fed": "IPF11",
+   "switch": "2011-01-01",
+   "mode": "real",
+   "H": 120,
+   "cohort": 9208,
+   "interior": 7309,
+   "returners": 1892,
+   "near": 503
+  },
+  {
+   "id": "PL_IPF11_P2009_h120",
+   "fed": "IPF11",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 7773,
+   "interior": 6177,
+   "returners": 1946,
+   "near": 542
+  },
+  {
+   "id": "PL_USAPL_C2011_h120",
+   "fed": "USAPL",
+   "switch": "2011-01-01",
+   "mode": "control",
+   "H": 120,
+   "cohort": 2200,
+   "interior": 1672,
+   "returners": 298,
+   "near": 80
+  },
+  {
+   "id": "PL_USAPL_P2009_h120",
+   "fed": "USAPL",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 2739,
+   "interior": 2120,
+   "returners": 341,
+   "near": 96
+  },
+  {
+   "id": "PL_IPF11_P2008_h120",
+   "fed": "IPF11",
+   "switch": "2008-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 7188,
+   "interior": 5646,
+   "returners": 1744,
+   "near": 509
+  },
+  {
+   "id": "PL_IPF11_P2010_h120",
+   "fed": "IPF11",
+   "switch": "2010-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 8054,
+   "interior": 6491,
+   "returners": 2107,
+   "near": 594
+  },
+  {
+   "id": "PL_IPF11_R2011_h365",
+   "fed": "IPF11",
+   "switch": "2011-01-01",
+   "mode": "real",
+   "H": 365,
+   "cohort": 9208,
+   "interior": 7309,
+   "returners": 3418,
+   "near": 916
+  },
+  {
+   "id": "PL_IPF11_P2009_h365",
+   "fed": "IPF11",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 7773,
+   "interior": 6177,
+   "returners": 2958,
+   "near": 822
+  },
+  {
+   "id": "PL_USAPL_C2011_h365",
+   "fed": "USAPL",
+   "switch": "2011-01-01",
+   "mode": "control",
+   "H": 365,
+   "cohort": 2200,
+   "interior": 1672,
+   "returners": 496,
+   "near": 119
+  },
+  {
+   "id": "PL_USAPL_P2009_h365",
+   "fed": "USAPL",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 2739,
+   "interior": 2120,
+   "returners": 597,
+   "near": 156
+  },
+  {
+   "id": "PL_IPF11_P2008_h365",
+   "fed": "IPF11",
+   "switch": "2008-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 7188,
+   "interior": 5646,
+   "returners": 2646,
+   "near": 785
+  },
+  {
+   "id": "PL_IPF11_P2010_h365",
+   "fed": "IPF11",
+   "switch": "2010-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 8054,
+   "interior": 6491,
+   "returners": 3148,
+   "near": 878
+  }
+ ],
+ "frozen": [
+  {
+   "id": "PL_IPF11_R2011_h120",
+   "fed": "IPF11",
+   "switch": "2011-01-01",
+   "mode": "real",
+   "H": 120,
+   "cohort": 9208,
+   "interior": 7875,
+   "returners": 2078,
+   "near": 549
+  },
+  {
+   "id": "PL_IPF11_P2009_h120",
+   "fed": "IPF11",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 7773,
+   "interior": 6674,
+   "returners": 2109,
+   "near": 576
+  },
+  {
+   "id": "PL_USAPL_C2011_h120",
+   "fed": "USAPL",
+   "switch": "2011-01-01",
+   "mode": "control",
+   "H": 120,
+   "cohort": 2200,
+   "interior": 1826,
+   "returners": 332,
+   "near": 86
+  },
+  {
+   "id": "PL_USAPL_P2009_h120",
+   "fed": "USAPL",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 2739,
+   "interior": 2276,
+   "returners": 393,
+   "near": 109
+  },
+  {
+   "id": "PL_IPF11_P2008_h120",
+   "fed": "IPF11",
+   "switch": "2008-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 7188,
+   "interior": 6151,
+   "returners": 1903,
+   "near": 549
+  },
+  {
+   "id": "PL_IPF11_P2010_h120",
+   "fed": "IPF11",
+   "switch": "2010-01-01",
+   "mode": "pseudo",
+   "H": 120,
+   "cohort": 8054,
+   "interior": 6970,
+   "returners": 2280,
+   "near": 643
+  },
+  {
+   "id": "PL_IPF11_R2011_h365",
+   "fed": "IPF11",
+   "switch": "2011-01-01",
+   "mode": "real",
+   "H": 365,
+   "cohort": 9208,
+   "interior": 7875,
+   "returners": 3718,
+   "near": 995
+  },
+  {
+   "id": "PL_IPF11_P2009_h365",
+   "fed": "IPF11",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 7773,
+   "interior": 6674,
+   "returners": 3213,
+   "near": 877
+  },
+  {
+   "id": "PL_USAPL_C2011_h365",
+   "fed": "USAPL",
+   "switch": "2011-01-01",
+   "mode": "control",
+   "H": 365,
+   "cohort": 2200,
+   "interior": 1826,
+   "returners": 547,
+   "near": 129
+  },
+  {
+   "id": "PL_USAPL_P2009_h365",
+   "fed": "USAPL",
+   "switch": "2009-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 2739,
+   "interior": 2276,
+   "returners": 653,
+   "near": 170
+  },
+  {
+   "id": "PL_IPF11_P2008_h365",
+   "fed": "IPF11",
+   "switch": "2008-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 7188,
+   "interior": 6151,
+   "returners": 2900,
+   "near": 846
+  },
+  {
+   "id": "PL_IPF11_P2010_h365",
+   "fed": "IPF11",
+   "switch": "2010-01-01",
+   "mode": "pseudo",
+   "H": 365,
+   "cohort": 8054,
+   "interior": 6970,
+   "returners": 3407,
+   "near": 953
+  }
+ ]
+}

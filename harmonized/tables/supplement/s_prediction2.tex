@@ -1,0 +1,34 @@
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{6.2cm}rrrrrrr}
+\caption{The held-out 2026 reform: training data, simple benchmarks and unseen athletes and federations}\label{tab:s_prediction2}\\
+\toprule
+Training data, model or subgroup & n & Observed & Predicted & Obs. $-$ pred. & Brier & AUC & Slope \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\emph{(continued)}}\\
+\toprule
+Training data, model or subgroup & n & Observed & Predicted & Obs. $-$ pred. & Brier & AUC & Slope \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{8}{l}{\emph{Selected model (spline logit), all returners, by training data}}\\
+Frozen code, frozen data & 4,081 & 19.4 & 19.1 & 0.3 & 0.1173 & 0.838 & 0.93 \\
+Cleaned before the switch & 4,081 & 19.4 & 19.1 & 0.3 & 0.1173 & 0.839 & 0.93 \\
+Harmonised 2025 & 4,081 & 19.4 & 18.1 & 1.3 & 0.1176 & 0.838 & 0.95 \\
+Cleaned before the switch + harmonised 2025 & 4,081 & 19.4 & 18.1 & 1.3 & 0.1177 & 0.838 & 0.95 \\
+\multicolumn{8}{l}{\emph{Frozen training data: models not shown in Supplementary Table \ref{tab:s_benchmarks2026}, all returners}}\\
+Behavioural logit & 4,081 & 19.4 & 19.2 & 0.2 & 0.1179 & 0.837 & 0.93 \\
+Behavioural logit + federation & 4,081 & 19.4 & 19.5 & $-$0.1 & 0.1184 & 0.836 & 0.91 \\
+Lookup by limit status and distance & 4,081 & 19.4 & 17.0 & 2.4 & 0.1244 & 0.814 & 0.91 \\
+\multicolumn{8}{l}{\emph{Frozen training data, selected model, by subgroup}}\\
+Athletes absent from the training data & 1,933 & 17.5 & 18.1 & $-$0.6 & 0.1091 & 0.843 & 0.95 \\
+Athletes in the training data & 2,148 & 21.1 & 19.9 & 1.2 & 0.1247 & 0.835 & 0.91 \\
+Federations without training data (Switzerland, Ireland) & 197 & 15.2 & 18.9 & $-$3.7 & 0.1027 & 0.852 & 1.03 \\
+Federations with training data & 3,884 & 19.6 & 19.1 & 0.5 & 0.1180 & 0.838 & 0.92 \\
+Lower limit moved & 2,890 & 21.6 & 21.4 & 0.1 & 0.1226 & 0.848 & 0.93 \\
+Lower limit kept & 1,191 & 14.2 & 13.4 & 0.8 & 0.1044 & 0.784 & 0.93 \\
+\end{longtable}
+\vspace{-6pt}\noindent\parbox{\linewidth}{\scriptsize \emph{Note.} Additional, exploratory analyses of the out-of-sample validation on the held-out 2026 reform; the frozen protocol, predictions and confirmatory tests are unchanged (Supplementary Notes 4 and 5). Moving down among returners within 120 days of August 1, 2026. Training data: frozen (records from August 1, 2026 withheld after cleaning); cleaned before the switch (the cleaning rules run only on records dated before August 1, 2026); harmonized 2025 (weigh-ins of the 2025 reform and of the stable years 2023 and 2024 on the body-mass basis). Every model is refitted with the frozen code and hyperparameters. Lookup: training rate by status of the lower limit and distance band. Rate and prediction in percent; observed minus predicted in percentage points.}
+}

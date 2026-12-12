@@ -1,0 +1,72 @@
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{4.4cm}rrrrrrrrrr}
+\caption{Out-of-sample performance of every candidate model on the 2026 reform, all federations}\label{tab:s_metrics2026}\\
+\toprule
+Model & Observed (\%) & Predicted (\%) & Obs. $-$ pred. & Brier & Log-loss & AUC & Slope & ECE & Skill vs base rate & Skill vs no response \\
+\midrule
+\endfirsthead
+\multicolumn{11}{l}{\emph{(continued)}}\\
+\toprule
+Model & Observed (\%) & Predicted (\%) & Obs. $-$ pred. & Brier & Log-loss & AUC & Slope & ECE & Skill vs base rate & Skill vs no response \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{11}{l}{\emph{At or under the lower limit (selected class: spline logit)}}\\
+base rate & 19.4 & 22.9 & -3.5 & 0.1576 & 0.4957 & 0.500 &  &  & 0.000 & -0.044 \\
+no response & 19.4 & 8.8 & 10.6 & 0.1510 & 0.5007 & 0.763 & 0.66 & 10.6 & 0.042 & 0.000 \\
+distance only & 19.4 & 17.0 & 2.4 & 0.1244 & 0.3891 & 0.814 & 0.91 & 2.7 & 0.211 & 0.176 \\
+behavioural logit & 19.4 & 19.2 & 0.2 & 0.1179 & 0.3691 & 0.837 & 0.93 & 2.0 & 0.252 & 0.219 \\
+behavioural logit + federation & 19.4 & 19.5 & -0.1 & 0.1184 & 0.3708 & 0.836 & 0.91 & 2.1 & 0.249 & 0.216 \\
+spline logit & 19.4 & 19.1 & 0.3 & 0.1173 & 0.3694 & 0.838 & 0.93 & 1.5 & 0.256 & 0.223 \\
+gradient boosting & 19.4 & 18.8 & 0.6 & 0.1167 & 0.3658 & 0.840 & 0.99 & 1.3 & 0.260 & 0.227 \\
+selected & 19.4 & 19.1 & 0.3 & 0.1173 & 0.3694 & 0.838 & 0.93 & 1.5 & 0.256 & 0.223 \\
+\multicolumn{11}{l}{\emph{Lost 2\% or more (selected class: gradient boosting)}}\\
+base rate & 22.9 & 23.2 & -0.3 & 0.1768 & 0.5385 & 0.500 &  &  & 0.000 & 0.044 \\
+no response & 22.9 & 16.9 & 6.0 & 0.1848 & 0.5773 & 0.514 & 0.09 & 7.8 & -0.046 & 0.000 \\
+distance only & 22.9 & 19.9 & 3.1 & 0.1719 & 0.5266 & 0.623 & 0.86 & 3.1 & 0.028 & 0.070 \\
+behavioural logit & 22.9 & 23.1 & -0.2 & 0.1664 & 0.5096 & 0.665 & 0.88 & 1.7 & 0.058 & 0.099 \\
+behavioural logit + federation & 22.9 & 22.9 & 0.1 & 0.1663 & 0.5093 & 0.665 & 0.85 & 1.8 & 0.059 & 0.100 \\
+spline logit & 22.9 & 23.2 & -0.3 & 0.1657 & 0.5087 & 0.664 & 0.91 & 2.2 & 0.063 & 0.103 \\
+gradient boosting & 22.9 & 21.5 & 1.4 & 0.1640 & 0.5023 & 0.679 & 1.09 & 1.8 & 0.072 & 0.112 \\
+selected & 22.9 & 21.5 & 1.4 & 0.1640 & 0.5023 & 0.679 & 1.09 & 1.8 & 0.072 & 0.112 \\
+\multicolumn{11}{l}{\emph{Within 1 kg under the lower limit (selected class: gradient boosting)}}\\
+base rate & 12.8 & 14.9 & -2.2 & 0.1118 & 0.3839 & 0.500 &  &  & 0.000 & 0.023 \\
+no response & 12.8 & 4.9 & 7.8 & 0.1145 & 0.4512 & 0.686 & 0.37 & 7.8 & -0.024 & 0.000 \\
+distance only & 12.8 & 11.1 & 1.7 & 0.0987 & 0.3239 & 0.782 & 0.91 & 1.8 & 0.118 & 0.138 \\
+behavioural logit & 12.8 & 12.4 & 0.4 & 0.0933 & 0.3063 & 0.814 & 0.92 & 0.8 & 0.166 & 0.185 \\
+behavioural logit + federation & 12.8 & 12.6 & 0.1 & 0.0944 & 0.3095 & 0.809 & 0.89 & 1.3 & 0.156 & 0.176 \\
+spline logit & 12.8 & 12.2 & 0.6 & 0.0932 & 0.3088 & 0.815 & 0.91 & 0.9 & 0.167 & 0.186 \\
+gradient boosting & 12.8 & 12.3 & 0.5 & 0.0932 & 0.3058 & 0.815 & 1.03 & 1.0 & 0.166 & 0.186 \\
+selected & 12.8 & 12.3 & 0.5 & 0.0932 & 0.3058 & 0.815 & 1.03 & 1.0 & 0.166 & 0.186 \\
+\multicolumn{11}{l}{\emph{Over the upper limit (selected class: behavioural logit)}}\\
+base rate & 10.6 & 10.7 & -0.1 & 0.0947 & 0.3378 & 0.500 &  &  & 0.000 & -0.014 \\
+no response & 10.6 & 15.8 & -5.2 & 0.0933 & 0.3063 & 0.779 & 0.78 & 5.2 & 0.014 & 0.000 \\
+distance only & 10.6 & 12.1 & -1.5 & 0.0846 & 0.2854 & 0.790 & 1.08 & 1.6 & 0.106 & 0.093 \\
+behavioural logit & 10.6 & 11.2 & -0.6 & 0.0827 & 0.2776 & 0.806 & 1.05 & 0.8 & 0.126 & 0.113 \\
+behavioural logit + federation & 10.6 & 11.0 & -0.4 & 0.0826 & 0.2771 & 0.808 & 1.05 & 0.7 & 0.128 & 0.115 \\
+spline logit & 10.6 & 11.3 & -0.7 & 0.0831 & 0.2784 & 0.805 & 1.01 & 1.0 & 0.122 & 0.109 \\
+gradient boosting & 10.6 & 11.7 & -1.1 & 0.0823 & 0.2764 & 0.811 & 1.07 & 1.3 & 0.131 & 0.118 \\
+selected & 10.6 & 11.2 & -0.6 & 0.0827 & 0.2776 & 0.806 & 1.05 & 0.8 & 0.126 & 0.113 \\
+\multicolumn{11}{l}{\emph{Gained 2\% or more (selected class: spline logit)}}\\
+base rate & 29.6 & 33.7 & -4.1 & 0.2103 & 0.6117 &  &  & 4.1 & 0.000 & -0.008 \\
+no response & 29.6 & 27.9 & 1.7 & 0.2086 & 0.6077 & 0.556 & 0.52 & 4.9 & 0.008 & 0.000 \\
+distance only & 29.6 & 31.2 & -1.5 & 0.2026 & 0.5932 & 0.606 & 1.12 & 3.5 & 0.036 & 0.029 \\
+behavioural logit & 29.6 & 29.8 & -0.1 & 0.1998 & 0.5873 & 0.625 & 0.88 & 2.0 & 0.050 & 0.042 \\
+behavioural logit + federation & 29.6 & 30.5 & -0.9 & 0.2006 & 0.5888 & 0.623 & 0.80 & 2.4 & 0.046 & 0.038 \\
+spline logit & 29.6 & 31.1 & -1.4 & 0.1996 & 0.5859 & 0.633 & 0.83 & 2.1 & 0.051 & 0.043 \\
+gradient boosting & 29.6 & 30.1 & -0.5 & 0.1965 & 0.5784 & 0.651 & 1.19 & 1.8 & 0.065 & 0.058 \\
+selected & 29.6 & 31.1 & -1.4 & 0.1996 & 0.5859 & 0.633 & 0.83 & 2.1 & 0.051 & 0.043 \\
+\multicolumn{11}{l}{\emph{Within 1 kg under the upper limit (selected class: gradient boosting)}}\\
+base rate & 18.6 & 18.4 & 0.3 & 0.1517 & 0.4811 & 0.500 &  &  & 0.000 & -0.158 \\
+no response & 18.6 & 16.5 & 2.2 & 0.1310 & 0.4248 & 0.743 & 0.73 & 3.3 & 0.137 & 0.000 \\
+distance only & 18.6 & 20.7 & -2.1 & 0.1305 & 0.4102 & 0.767 & 1.03 & 2.4 & 0.140 & 0.004 \\
+behavioural logit & 18.6 & 20.1 & -1.5 & 0.1223 & 0.3866 & 0.799 & 1.03 & 1.6 & 0.194 & 0.066 \\
+behavioural logit + federation & 18.6 & 20.9 & -2.3 & 0.1226 & 0.3871 & 0.800 & 1.03 & 2.4 & 0.192 & 0.064 \\
+spline logit & 18.6 & 21.2 & -2.6 & 0.1263 & 0.3987 & 0.786 & 0.95 & 2.8 & 0.167 & 0.036 \\
+gradient boosting & 18.6 & 19.4 & -0.7 & 0.1210 & 0.3831 & 0.801 & 1.00 & 1.4 & 0.202 & 0.076 \\
+selected & 18.6 & 19.4 & -0.7 & 0.1210 & 0.3831 & 0.801 & 1.00 & 1.4 & 0.202 & 0.076 \\
+\end{longtable}
+\vspace{-6pt}\noindent\parbox{\linewidth}{\scriptsize \emph{Note.} Slope: calibration slope from a logistic regression of the outcome on the logit of the prediction. ECE: expected calibration error over deciles, in percentage points. Skill: one minus the ratio of Brier scores.}
+}

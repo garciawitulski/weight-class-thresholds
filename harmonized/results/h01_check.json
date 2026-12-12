@@ -1,0 +1,57 @@
+{
+ "records": 463755,
+ "shifted": 77781,
+ "by_rule": {
+  "0": 346171,
+  "1": 77781,
+  "2": 39803
+ },
+ "shifted_by_fed": {
+  "AUS": 3385,
+  "CH": 0,
+  "FFH": 32688,
+  "IRE": 0,
+  "IWF": 4967,
+  "UK": 6714,
+  "US": 30027
+ },
+ "at_limit_2023_rule": 5495,
+ "unchanged_episodes_identical": [
+  [
+   "US_R18",
+   true
+  ],
+  [
+   "IWF_R18",
+   true
+  ],
+  [
+   "AUS_R18",
+   true
+  ],
+  [
+   "US_P2016_S18",
+   true
+  ],
+  [
+   "IWF_P2016_S18",
+   true
+  ],
+  [
+   "AUS_P2016_S18",
+   true
+  ],
+  [
+   "US_P2017_S18",
+   true
+  ],
+  [
+   "AUS_P2023_S25",
+   true
+  ],
+  [
+   "UK_P2022_S25",
+   true
+  ]
+ ]
+}

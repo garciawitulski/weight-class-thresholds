@@ -1,0 +1,17 @@
+reform,method,est,lo,hi,units,tau,I2,fed_min,fed_max
+2018,"influence function, clustered by person (main)",22.14541544971019,19.007215487042266,25.28361541237811,1576+1478 athletes,,,,
+2018,"federation-level estimates, random effects with Hartung-Knapp interval",27.027444058714924,-19.261949178672108,73.31683729610195,3 federations,15.115341412897168,94.82191960308546,12.272183915273184,48.32338748328144
+2018,rank of each federation's reform year among its years without a reform,,,,,,,,
+2018,"linear model with covariates, clustered by federation and cohort (6 clusters, t with 5 df)",21.465167383173934,16.522297218648365,26.408037547699504,6 clusters,,,,
+2018,leave one federation out: without AUS,24.03200530458792,20.67721155621651,27.386799052959333,1407+1310,,,,
+2018,leave one federation out: without IWF,19.326087529482578,15.985140140004884,22.667034918960272,1415+1405,,,,
+2018,leave one federation out: without US,30.345674340351803,24.23102148389413,36.46032719680948,330+241,,,,
+2025,"influence function, clustered by person (main)",25.912771003021355,23.19926954392083,28.62627246212188,1960+2664 athletes,,,,
+2025,"federation-level estimates, random effects with Hartung-Knapp interval",32.18509249464357,11.837878324374843,52.5323066649123,5 federations,15.49556714681941,95.5211557931774,9.261087994251133,54.51926954296865
+2025,rank of each federation's reform year among its years without a reform,,,,,,,,
+2025,"linear model with covariates, clustered by federation and cohort (10 clusters, t with 9 df)",27.1481791040606,17.41784825800505,36.87850995011615,10 clusters,,,,
+2025,leave one federation out: without AUS,26.31812966108327,23.539121730273145,29.097137591893386,1871+2519,,,,
+2025,leave one federation out: without FFH,33.759411173835474,30.58960983117995,36.929212516491,1342+2111,,,,
+2025,leave one federation out: without IWF,23.73021831485275,20.936765366131603,26.5236712635739,1828+2282,,,,
+2025,leave one federation out: without UK,24.953507139678816,21.999078735828057,27.90793554352958,1667+2279,,,,
+2025,leave one federation out: without US,22.208708299558243,18.532079034639377,25.885337564477105,1132+1465,,,,

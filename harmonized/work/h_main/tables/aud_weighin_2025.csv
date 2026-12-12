@@ -1,0 +1,17 @@
+variant,outcome,est,se,n1,n0,est_med5,split_range
+(a) as recorded (main analysis),"moving down, up to 3% above the new lower limit",31.15440618906836,1.3167994958512321,2047,2664,31.02891609997466,0.18753558402722637
+(a) as recorded (main analysis),"moving down, within 1% above the new lower limit",33.55843112809584,2.4932139363615637,647,894,33.37290362045557,0.48750106777140645
+(a) as recorded (main analysis),"over the new upper limit, up to 3% below it",-17.79049213050343,1.69288280289179,1420,1593,-17.87566535629816,0.6758311063042866
+(a) as recorded (main analysis),"mean change of mass (%), all athletes",-0.35338957718669656,0.07645864723849723,4805,5786,-0.3567234801764916,0.0046049319909300945
+(b) reform cohort: the 250 g deduction added back to its follow-up weigh-ins,"moving down, up to 3% above the new lower limit",25.243316789947702,1.296968588882782,2047,2664,25.117826700854,0.18753558402723192
+(b) reform cohort: the 250 g deduction added back to its follow-up weigh-ins,"moving down, within 1% above the new lower limit",27.376050911712536,2.5010446836076525,647,894,27.19052340407227,0.48750106777140645
+(b) reform cohort: the 250 g deduction added back to its follow-up weigh-ins,"over the new upper limit, up to 3% below it",-13.776407623461179,1.7336307131662283,1420,1593,-13.861580849255908,0.6758311063042866
+(b) reform cohort: the 250 g deduction added back to its follow-up weigh-ins,"mean change of mass (%), all athletes",-0.13129090183512912,0.07640045753444069,4805,5786,-0.13462480482492414,0.004604931990930122
+(c) every weigh-in without the costume (national federations adopting the 2023 rule on 1 Oct 2023),"moving down, up to 3% above the new lower limit",25.912771003021334,1.3844395199492412,1960,2664,25.988283650952727,0.21760699922509508
+(c) every weigh-in without the costume (national federations adopting the 2023 rule on 1 Oct 2023),"moving down, within 1% above the new lower limit",27.607759165088886,2.5110623312714377,708,894,28.283620560026577,1.082001706493435
+(c) every weigh-in without the costume (national federations adopting the 2023 rule on 1 Oct 2023),"over the new upper limit, up to 3% below it",-15.143756814070993,1.6897399581802344,1519,1593,-15.490296437566316,0.5203098216020302
+(c) every weigh-in without the costume (national federations adopting the 2023 rule on 1 Oct 2023),"mean change of mass (%), all athletes",-0.02364535779973298,0.07649767312337152,4805,5786,-0.02364535779973298,0.014186315766323926
+(d) every weigh-in without the costume (national federations adopting the 2023 rule on 26 Jul 2023),"moving down, up to 3% above the new lower limit",25.11896608670124,1.390874862696957,1960,2663,25.15594432238897,0.20100575116418495
+(d) every weigh-in without the costume (national federations adopting the 2023 rule on 26 Jul 2023),"moving down, within 1% above the new lower limit",26.23091974540324,2.523216468628403,708,893,26.913008185424157,1.194184901749712
+(d) every weigh-in without the costume (national federations adopting the 2023 rule on 26 Jul 2023),"over the new upper limit, up to 3% below it",-13.789176554725287,1.6642329722866525,1519,1594,-13.961082718952063,0.6402117715906985
+(d) every weigh-in without the costume (national federations adopting the 2023 rule on 26 Jul 2023),"mean change of mass (%), all athletes",0.06263330594707812,0.07644446834664566,4805,5786,0.06263330594707812,0.013900546447330665

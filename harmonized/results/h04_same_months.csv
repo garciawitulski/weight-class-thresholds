@@ -1,0 +1,16 @@
+reform,design,estimator,est,se,n1,n0,n_11_near,n_10_near,n_01_near,n_00_near
+2018,"United States (1 Aug 2018) against IWF events, 92 days",same months: switched against not yet switched (near),26.68658797571729,8.544289258724394,1149,96,1149,1145,96,106
+2018,"United States (1 Aug 2018) against IWF events, 92 days","difference in differences, net of the same federations and months two years earlier (near)",16.257616624819335,3.988228293340584,1149,1347,1149,1145,96,106
+2018,"United States (1 Aug 2018) against IWF events, 92 days","triple difference: difference in differences, near minus far",18.895758669418683,4.949791582356829,2455,2679,1149,1145,96,106
+2018,"Australia (1 Sep 2018) against IWF events, 61 days",same months: switched against not yet switched (near),3.082040445959253,7.305882467239297,111,43,111,126,43,35
+2018,"Australia (1 Sep 2018) against IWF events, 61 days","difference in differences, net of the same federations and months two years earlier (near)",15.306310150589987,12.499113368206205,111,204,111,126,43,35
+2018,"Australia (1 Sep 2018) against IWF events, 61 days","triple difference: difference in differences, near minus far",8.994805239982034,8.822783874246662,211,401,111,126,43,35
+2025,Australia (switch 1 Jan 2025) against the United States and France,same months: switched against not yet switched (near),20.15244797980759,5.208634558248635,89,1974,89,145,1974,2127
+2025,Australia (switch 1 Jan 2025) against the United States and France,"difference in differences, net of the same federations and months two years earlier (near)",21.753064946080826,6.199929291372276,89,4246,89,145,1974,2127
+2025,Australia (switch 1 Jan 2025) against the United States and France,"triple difference: difference in differences, near minus far",12.534904672130061,7.39729877525187,176,8868,89,145,1974,2127
+2025,United Kingdom (14 Apr 2025) against France,same months: switched against not yet switched (near),33.010802936395,3.9238167820238057,293,490,293,385,490,343
+2025,United Kingdom (14 Apr 2025) against France,"difference in differences, net of the same federations and months two years earlier (near)",34.27804117863731,4.300644251024966,293,1218,293,385,490,343
+2025,United Kingdom (14 Apr 2025) against France,"triple difference: difference in differences, near minus far",28.9376199255787,4.613782324642398,571,2373,293,385,490,343
+2025,"United States and IWF (1 Jun 2025) against France, 92 days",same months: switched against not yet switched (near),28.237168539129414,7.197391677560994,852,208,852,1173,208,156
+2025,"United States and IWF (1 Jun 2025) against France, 92 days","difference in differences, net of the same federations and months two years earlier (near)",34.56162714182335,4.256885750904338,852,1537,852,1173,208,156
+2025,"United States and IWF (1 Jun 2025) against France, 92 days","triple difference: difference in differences, near minus far",29.088166368680334,4.539262643758244,1879,2870,852,1173,208,156

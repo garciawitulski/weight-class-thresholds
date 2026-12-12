@@ -1,0 +1,36 @@
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{p{9.6cm}lp{4.2cm}}
+\caption{Inference with few reforms and federations}\label{tab:s_inference}\\
+\toprule
+Method & Estimate [95\% interval] & Units \\
+\midrule
+\endfirsthead
+\multicolumn{3}{l}{\emph{(continued)}}\\
+\toprule
+Method & Estimate [95\% interval] & Units \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{3}{l}{\emph{2018 reform}}\\
+influence function, clustered by person (main) & 22.1 [19.0, 25.3] & 1576+1478 athletes \\
+federation-level estimates, random effects with Hartung-Knapp interval & 27.0 [$-$19.3, 73.3] & 3 federations; $\tau$ = 15.1, $I^2$ = 95\% \\
+rank of each federation's reform year among its years without a reform &  & above every year without a reform in Australia (5 years), IWF (8 years), United States (5 years) \\
+linear model with covariates, clustered by federation and cohort (6 clusters, t with 5 df) & 21.5 [16.5, 26.4] & 6 clusters \\
+leave one federation out: without AUS & 24.0 [20.7, 27.4] & 1407+1310 \\
+leave one federation out: without IWF & 19.3 [16.0, 22.7] & 1415+1405 \\
+leave one federation out: without US & 30.3 [24.2, 36.5] & 330+241 \\
+\multicolumn{3}{l}{\emph{2025 reform}}\\
+influence function, clustered by person (main) & 25.9 [23.2, 28.6] & 1960+2664 athletes \\
+federation-level estimates, random effects with Hartung-Knapp interval & 32.2 [11.8, 52.5] & 5 federations; $\tau$ = 15.5, $I^2$ = 96\% \\
+rank of each federation's reform year among its years without a reform &  & above every year without a reform in Australia (3 years), France (3 years), IWF (4 years), United Kingdom (3 years), United States (4 years) \\
+linear model with covariates, clustered by federation and cohort (10 clusters, t with 9 df) & 27.1 [17.4, 36.9] & 10 clusters \\
+leave one federation out: without AUS & 26.3 [23.5, 29.1] & 1871+2519 \\
+leave one federation out: without FFH & 33.8 [30.6, 36.9] & 1342+2111 \\
+leave one federation out: without IWF & 23.7 [20.9, 26.5] & 1828+2282 \\
+leave one federation out: without UK & 25.0 [22.0, 27.9] & 1667+2279 \\
+leave one federation out: without US & 22.2 [18.5, 25.9] & 1132+1465 \\
+\end{longtable}
+\vspace{-6pt}\noindent\parbox{\linewidth}{\scriptsize \emph{Note.} Effect on moving down among near returners (percentage points) with 95\% intervals under alternative views of the sampling process (Supplementary Note 9). Federation-level random effects treat each federation's reform as one draw of an effect that varies across federations ($\tau$: between-federation standard deviation). Years without a reform treat the reform year as one draw of the year-to-year shocks of the near crossing rate (unadjusted). Cluster-robust inference with six or ten clusters, three or five of them treated, can be unreliable and is shown for transparency only. Leave-one-out rows drop one federation from both cohorts.}
+}

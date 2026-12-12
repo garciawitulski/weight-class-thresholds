@@ -1,0 +1,16 @@
+{
+ "R18": {
+  "returners": 9589,
+  "near": 3054,
+  "with_total_both": 9413,
+  "median_dtot_reform": 2.7397260273972712,
+  "median_dtot_comparison": 3.4138017148089617
+ },
+ "R25": {
+  "returners": 10591,
+  "near": 4711,
+  "with_total_both": 10009,
+  "median_dtot_reform": 2.3809523809523725,
+  "median_dtot_comparison": 2.8089887640449396
+ }
+}
