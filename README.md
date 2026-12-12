@@ -1,7 +1,7 @@
 # Effects of weight-category reforms on athletes’ body mass and competitive performance: natural experiments in weightlifting and powerlifting
 
 Christian García-Witulski  
-Pontificia Universidad Católica Argentina · Universidad Espíritu Santo
+Pontificia Universidad Católica Argentina
 
 When a federation changes its weight categories, how much do athletes adjust their body mass, and what happens to their performance?
 
