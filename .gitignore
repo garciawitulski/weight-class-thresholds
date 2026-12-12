@@ -1,3 +1,15 @@
 .cache/
 __pycache__/
 *.pyc
+thresholds_nhb/code/cache/
+thresholds_nhb/code/results/
+thresholds_nhb/code/*.csv
+thresholds_nhb/data/*.gz
+thresholds_nhb/data/ep/
+thresholds_nhb/data/pl/ep/
+thresholds_nhb/data/panel/
+thresholds_nhb/data/raw_private/
+thresholds_nhb/data/pred_2026_frozen.csv
+thresholds_nhb/data/*.npz
+.Rhistory
+.RData
