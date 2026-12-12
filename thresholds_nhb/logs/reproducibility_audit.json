@@ -1,138 +1,117 @@
 {
- "run": "run_kkvkeeas92edpsp4wc6g4v6h38",
- "steps": "01 to 12, 16, 20, 21 (figure steps not rerun)",
- "audit_folder": "a separate folder outside the project",
- "compared_at": "2026-12-11T15:18:07Z",
- "tables": {
-  "n": 58,
-  "identical bytes": 57,
-  "not produced by the rerun": 1
- },
- "tables_detail": [
-  {
-   "table": "v8_limit_shift_2026.csv",
-   "status": "not produced by the rerun"
-  }
- ],
- "data": {
-  "data/perf.csv.gz": {
-   "main": "63bf5aaf348d67a9",
-   "rerun": "63bf5aaf348d67a9",
-   "identical_content": true,
-   "identical_bytes": false
+  "steps": "01 to 12, 16, 20, 21 (figure steps not rerun)",
+  "compared_at": "2026-12-11T15:18:07Z",
+  "tables": {
+    "n": 58,
+    "identical bytes": 57,
+    "not produced by the rerun": 1
   },
-  "data/episodes.csv": {
-   "main": "828a6f55393814ed",
-   "rerun": "828a6f55393814ed",
-   "identical_content": true,
-   "identical_bytes": true
-  },
-  "data/pred_2026_frozen.csv": {
-   "main": "15dd52ba6917c6ce",
-   "rerun": "15dd52ba6917c6ce",
-   "identical_content": true,
-   "identical_bytes": true
-  },
-  "data/validation_2026.csv.gz": {
-   "main": "0e4090802d062240",
-   "rerun": "0e4090802d062240",
-   "identical_content": true,
-   "identical_bytes": false
-  },
-  "data/events.csv.gz": {
-   "main": "cc3db4ce4c0bdf0e",
-   "rerun": "cc3db4ce4c0bdf0e",
-   "identical_content": true,
-   "identical_bytes": false
-  },
-  "data/pl/perf_pl.csv.gz": {
-   "main": "322469bd0ff7b2ba",
-   "rerun": "322469bd0ff7b2ba",
-   "identical_content": true,
-   "identical_bytes": false
-  },
-  "data/dev_predictions_down.csv.gz": {
-   "main": "b83535b8d6a61888",
-   "rerun": "b83535b8d6a61888",
-   "identical_content": true,
-   "identical_bytes": false
-  },
-  "logs/model_selection.json": {
-   "main": "e620ecd35c28ee50",
-   "rerun": "e620ecd35c28ee50",
-   "identical_content": true,
-   "identical_bytes": true
-  }
- },
- "frozen_predictions": {
-  "recorded": "15dd52ba6917c6ce166ab009abd63f5302f27297ab15bd8d4c2e03072b24c075",
-  "main_file": "15dd52ba6917c6ce166ab009abd63f5302f27297ab15bd8d4c2e03072b24c075",
-  "rerun_file": "15dd52ba6917c6ce166ab009abd63f5302f27297ab15bd8d4c2e03072b24c075",
-  "rerun_freeze_time": "2026-12-11T14:57:37Z",
-  "match": true
- },
- "episodes": {
-  "main": 138,
-  "rerun": 119,
-  "common": 119,
-  "identical_content": 119,
-  "only_main": [
-   "AUS_P2014_S25.csv.gz",
-   "AUS_P2015_S25.csv.gz",
-   "AUS_P2016_S25.csv.gz",
-   "AUS_P2017_S25.csv.gz",
-   "AUS_P2018_S25.csv.gz",
-   "IWF_P2010_S25.csv.gz",
-   "IWF_P2011_S25.csv.gz",
-   "IWF_P2012_S25.csv.gz",
-   "IWF_P2013_S25.csv.gz",
-   "IWF_P2014_S25.csv.gz",
-   "IWF_P2015_S25.csv.gz",
-   "IWF_P2016_S25.csv.gz",
-   "IWF_P2017_S25.csv.gz",
-   "UK_P2018_S25.csv.gz",
-   "US_P2013_S25.csv.gz",
-   "US_P2014_S25.csv.gz",
-   "US_P2015_S25.csv.gz",
-   "US_P2016_S25.csv.gz",
-   "US_P2017_S25.csv.gz"
+  "tables_detail": [
+    {
+      "table": "v8_limit_shift_2026.csv",
+      "status": "not produced by the rerun"
+    }
   ],
-  "only_rerun": []
- },
- "bootstrap_arrays": {
-  "pid": {
-   "equal": true
+  "data": {
+    "data/perf.csv.gz": {
+      "identical_content": true,
+      "identical_bytes": false
+    },
+    "data/episodes.csv": {
+      "identical_content": true,
+      "identical_bytes": true
+    },
+    "data/pred_2026_frozen.csv": {
+      "identical_content": true,
+      "identical_bytes": true
+    },
+    "data/validation_2026.csv.gz": {
+      "identical_content": true,
+      "identical_bytes": false
+    },
+    "data/events.csv.gz": {
+      "identical_content": true,
+      "identical_bytes": false
+    },
+    "data/pl/perf_pl.csv.gz": {
+      "identical_content": true,
+      "identical_bytes": false
+    },
+    "data/dev_predictions_down.csv.gz": {
+      "identical_content": true,
+      "identical_bytes": false
+    },
+    "logs/model_selection.json": {
+      "identical_content": true,
+      "identical_bytes": true
+    }
   },
-  "down": {
-   "shape": "(12571, 100)",
-   "equal": true,
-   "max_abs_diff": 0.0
+  "frozen_predictions": {
+    "rerun_freeze_time": "2026-12-11T14:57:37Z",
+    "match": true
   },
-  "loss2": {
-   "shape": "(12571, 100)",
-   "equal": true,
-   "max_abs_diff": 0.0
+  "episodes": {
+    "main": 138,
+    "rerun": 119,
+    "common": 119,
+    "identical_content": 119,
+    "only_main": [
+      "AUS_P2014_S25.csv.gz",
+      "AUS_P2015_S25.csv.gz",
+      "AUS_P2016_S25.csv.gz",
+      "AUS_P2017_S25.csv.gz",
+      "AUS_P2018_S25.csv.gz",
+      "IWF_P2010_S25.csv.gz",
+      "IWF_P2011_S25.csv.gz",
+      "IWF_P2012_S25.csv.gz",
+      "IWF_P2013_S25.csv.gz",
+      "IWF_P2014_S25.csv.gz",
+      "IWF_P2015_S25.csv.gz",
+      "IWF_P2016_S25.csv.gz",
+      "IWF_P2017_S25.csv.gz",
+      "UK_P2018_S25.csv.gz",
+      "US_P2013_S25.csv.gz",
+      "US_P2014_S25.csv.gz",
+      "US_P2015_S25.csv.gz",
+      "US_P2016_S25.csv.gz",
+      "US_P2017_S25.csv.gz"
+    ],
+    "only_rerun": []
   },
-  "at_lo": {
-   "shape": "(12571, 100)",
-   "equal": true,
-   "max_abs_diff": 0.0
+  "bootstrap_arrays": {
+    "pid": {
+      "equal": true
+    },
+    "down": {
+      "shape": "(12571, 100)",
+      "equal": true,
+      "max_abs_diff": 0
+    },
+    "loss2": {
+      "shape": "(12571, 100)",
+      "equal": true,
+      "max_abs_diff": 0
+    },
+    "at_lo": {
+      "shape": "(12571, 100)",
+      "equal": true,
+      "max_abs_diff": 0
+    },
+    "up_class": {
+      "shape": "(12571, 100)",
+      "equal": true,
+      "max_abs_diff": 0
+    },
+    "gain2": {
+      "shape": "(12571, 100)",
+      "equal": true,
+      "max_abs_diff": 0
+    },
+    "at_up": {
+      "shape": "(12571, 100)",
+      "equal": true,
+      "max_abs_diff": 0
+    }
   },
-  "up_class": {
-   "shape": "(12571, 100)",
-   "equal": true,
-   "max_abs_diff": 0.0
-  },
-  "gain2": {
-   "shape": "(12571, 100)",
-   "equal": true,
-   "max_abs_diff": 0.0
-  },
-  "at_up": {
-   "shape": "(12571, 100)",
-   "equal": true,
-   "max_abs_diff": 0.0
-  }
- },
- "bootstrap_file_identical_bytes": true
+  "bootstrap_file_identical_bytes": true
 }

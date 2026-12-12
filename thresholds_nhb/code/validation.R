@@ -21,8 +21,8 @@ deciles <- function(y,p) {
   g <- data.table(y,p,b=cut(p,q,include.lowest=TRUE,labels=FALSE))[,.(obs=mean(y),pred=mean(p),n=.N),by=b][order(b)]
   g[, `:=`(se=sqrt(obs*(1-obs)/n),decile=.I,b=NULL)]
 }
-# NumPy's pairwise summation can make std(constant)>0. The Python code
-# then reports AUC=0.5 and leaves ECE missing because qcut yields zero bins.
+# Pairwise summation may produce a positive standard deviation for constant
+# scores. In that case the reference AUC is 0.5 and no calibration bins exist.
 constant_sum <- function(x,n){
   if(n<=128L){
     n8 <- n%/%8L

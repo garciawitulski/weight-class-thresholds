@@ -8,8 +8,15 @@ read_chr <- function(file) fread(file,colClasses="character",na.strings=NULL,enc
 if(!file.exists(path)){
   repo <- Sys.getenv("OWL_REPO","cache/OpenWeightlifting")
   stopifnot(dir.exists(file.path(repo,"event_data")))
-  pinned <- "46bff62fcb2ee25e3c6a8446d143feb723d50081"
-  stopifnot(identical(system2("git",c("-C",shQuote(repo),"rev-parse","HEAD"),stdout=TRUE),pinned))
+  # Resolve the study revision in the source checkout before reading any files.
+  revision <- function(id) {
+    value <- system2("git",c("-C",shQuote(repo),"rev-parse","--verify",id),stdout=TRUE)
+    if(length(value)!=1L || !is.null(attr(value,"status")) || !grepl("^[0-9a-f]{40}$",value))
+      stop("Cannot resolve the OpenWeightlifting revision. Use a checkout with the study revision in its history.")
+    value
+  }
+  if(!identical(revision("HEAD"),revision("46bff62fcb2e")))
+    stop("The OpenWeightlifting checkout does not match the study version linked in the README.")
   old <- c("meet","lifter","body_weight_(kg)","age_category",paste0("snatch_lift_",1:3),paste0("c&j_lift_",1:3),"best_c&j")
   new <- c("event","lifter_name","bodyweight","category",paste0("snatch_",1:3),paste0("cj_",1:3),"best_cj")
   raw <- rbindlist(lapply(c("US","IWF","AUS","UK","FFH","CH","IRE"),function(f){

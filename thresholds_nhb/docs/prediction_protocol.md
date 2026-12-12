@@ -1,8 +1,8 @@
-# Prediction protocol for the 2026 reform (frozen before any 2026 outcome was read)
+# Prediction protocol for the 2026 weightlifting reform
 
-Project: *Predicting behavioural adaptation to shifting institutional thresholds* (version for Nature Human Behaviour).
-Data: OpenWeightlifting, commit `46bff62fcb2ee25e3c6a8446d143feb723d50081` (6 December 2026).
-This file was written before the outcomes of the 2026 cohorts were computed. The hashes at the end identify the frozen predictions and the code that produced them.
+This is a reading copy of the [original protocol](https://github.com/garciawitulski/weight-class-thresholds/blob/b4444b95fe77/thresholds_nhb/docs/prediction_protocol.md). The prediction rules and the amendment in Section 10 were recorded before the follow-up outcomes were examined.
+
+The analysis uses [OpenWeightlifting](https://github.com/euanwm/OpenWeightlifting) competition results. The [reform chronology](reform_dates.md) gives the implementation dates for each federation.
 
 ## 1. What is predicted
 
@@ -27,7 +27,7 @@ Participation is not predicted. Whether an athlete returns within 120 days depen
 
 Returners of the reform cohorts of 2018 (United States, IWF, Australia, United Kingdom) and 2025 (the same four and France), in which every limit was new, and returners of cohorts built with the same rules in years with a stable scale (pseudo-switch on 1 August; 2014 to 2017 under the 1998 scale and 2019, 2022, 2023 and 2024 under the 2018 scale), in which no limit moved. Episode construction is identical in the three reforms: baseline of 365 days before the switch at competitions under the outgoing scale, follow-up of 120 days at competitions under the new scale.
 
-No record dated on or after 1 August 2026 enters the training data, the features or the development of the models. The library (`nhb_lib.load_perf`) drops those records unless the flag `UNBLIND` is set, and only the validation script sets it.
+Only records from before 1 August 2026 contributed to the predictors, model development and training. The [cohort script](../code/prepare_wl.R) builds the baseline files before attaching follow-up outcomes.
 
 ## 3. Features (all from records before the switch)
 
@@ -35,7 +35,7 @@ Distance from the baseline mass to the lower and to the upper limit of the new s
 
 **Structure imposed from the choice framework.** Each target is tied to one limit, and the model of that target uses only the status (new or unchanged) of that limit. In the 2018 and 2025 reforms both limits around every athlete were new and in stable years neither was, so the training data cannot separate the two flags; in 2026 many athletes have one limit that moved and one that did not. The side-specific structure settles in advance how the model treats those athletes.
 
-## 4. Model classes and hyperparameters (fixed in `code/pred_lib.py`)
+## 4. Prediction models
 
 * **Base rate**: prevalence of the target in the reform cohorts of the training data.
 * **No response**: the behavioural logit design trained on comparison cohorts (cohorts of 2016 and 2023 with the future limits assigned as lines with no force) and stable years. It states what would be observed if athletes ignored the new limits.
@@ -47,13 +47,13 @@ Distance from the baseline mass to the lower and to the upper limit of the new s
 
 ## 5. Development and selection (2018 and 2025 only)
 
-Leave-one-reform-out validation in both directions (train on 2018 and the stable years of its era, predict 2025; train on 2025 and its era, predict 2018) and leave-one-federation-out validation. Results are in `tables/p1_development.csv`.
+The development analysis held out one reform at a time. Models trained on 2018 and the stable years of that period predicted the 2025 response, and vice versa. A separate analysis held out one federation at a time. The [development results](../tables/p1_development.csv) report both comparisons.
 
-**Selection rule.** For each target, the candidate (behavioural logit, behavioural logit + federation, spline logit, gradient boosting, ordered from simplest) with the lowest mean log-loss over the two leave-one-reform-out directions; a simpler candidate within 1% of the best is preferred. The rule was written into `06_predict_dev.py` before the development results were printed.
+For each outcome, the selection rule used mean log loss across the two held-out reforms. Among models within 1% of the lowest loss, the simplest took precedence. The prespecified order was behavioural logit, behavioural logit with federation effects, spline logit and gradient boosting.
 
-**Selected models.** `down`: spline logit. `loss2`: gradient boosting. `at_lo`: gradient boosting. `up_class`: behavioural logit. `gain2`: spline logit. `at_up`: gradient boosting. Every class is frozen and will be evaluated; the selected class of each target is the primary prediction.
+The primary model for `down` and `gain2` was the spline logit. The behavioural logit was selected for `up_class` and gradient boosting for `loss2`, `at_lo` and `at_up`. The evaluation included predictions from all seven models.
 
-Development record. The candidate set and the structure were revised once during development, before any 2026 outcome existed in the session: a first version carried the status flags of both limits in every model, the flags turned out to be collinear in the training data, and the side-specific structure and the federation variant were introduced. Mean leave-one-reform-out log-loss of `down` in the final development run: base rate 0.541, no response 0.572, distance only 0.440, behavioural logit 0.448, behavioural logit + federation 0.455, spline logit 0.437, gradient boosting 0.435.
+During development, the first specification included indicators for both limits. They were collinear in the training cohorts. Before examining the 2026 outcomes, the analysis switched to the indicator for the relevant limit and added the model with federation effects. For `down`, mean log loss across the two reform tests was 0.541 for the base rate, 0.572 for no response, 0.440 for distance only, 0.448 for behavioural logit, 0.455 for behavioural logit with federation effects, 0.437 for spline logit and 0.435 for gradient boosting.
 
 ## 6. Evaluation metrics (fixed)
 
@@ -75,30 +75,23 @@ All other analyses of the 2026 data are exploratory and will be labelled as such
 
 * The choice framework and its predictions were formulated after the 2018 and 2025 reforms had been analysed in earlier versions of this project. The 2026 reform is the only prospective test.
 * Before this freeze, the only information from 1 August 2026 onwards that was examined consists of category labels and record counts: they were used to date each federation's switch and to classify every competition by the scale its labels fit. The cleaning rules (duplicates, records discordant with an athlete's trajectory, homonym keys) run mechanically over each athlete's full series, including records after the switch, and their output was not inspected by period.
-* No body mass, class change or any other outcome of the 2026 cohorts after the switch was computed, tabulated or plotted before the freeze. The earlier versions of the project (EHB, JSS, SJMSS) end their data on 6 December 2026 but analyse only the 2018 and 2025 reforms; their logs show 2026 records used for label chronology alone.
+* Earlier analyses covered the 2018 and 2025 reforms. Before the predictions were fixed, no follow-up body mass, class change or other outcome for the 2026 cohorts was calculated, tabulated or plotted.
 * Follow-up after the 2026 switch is short (120 days; the IWF contributes one competition, the World Championships of October 2026). The validation is therefore a test of the early response.
 
-## 9. Hashes
+## 9. Prediction sample
 
-See `logs/freeze.json` (SHA-256 of the frozen prediction file, of the bootstrap arrays, of the code and of the cleaned data). The validation script recomputes the hash of `data/pred_2026_frozen.csv` and stops if it differs.
+The training set contained 48,799 observations, of which 10,178 came from reform cohorts and 38,621 from years with stable limits. Predictions were fixed at 13:41:09 UTC on 11 December 2026 for 12,571 athletes.
 
-Frozen on 2026-12-11T13:41:09Z (UTC). Athletes with predictions: 12,571 (US 7,445, UK 1,732, AUS 1,441, IWF 1,315, IRE 333, CH 305). Training rows: 48,799 (10,178 from reform cohorts, 38,621 from stable years).
+| Federation | Athletes |
+|---|---:|
+| United States | 7,445 |
+| United Kingdom | 1,732 |
+| Australia | 1,441 |
+| IWF | 1,315 |
+| Ireland | 333 |
+| Switzerland | 305 |
 
-| File | SHA-256 |
-|---|---|
-| `data/pred_2026_frozen.csv` | `15dd52ba6917c6ce166ab009abd63f5302f27297ab15bd8d4c2e03072b24c075` |
-| `code/pred_lib.py` | `6f328e0417f7bace9e486eedee7d669c91359189906ea070ce7b856450d70f76` |
-| `code/nhb_lib.py` | `3ed2fa8965a80e006a690dc9c0266864556d6e97c5fe5fd30bda55d3e293019c` |
-| `code/00_config.py` | `df447454b57078df8fe3be4f44f2451ab023fbcdb2dd6e3cc78353931feda36f` |
-| `code/02_episodes.py` | `72ab8f0cef195584b38666e389e90f2be829b03a359eb444e7e69ef450839798` |
-| `code/06_predict_dev.py` | `855d01a316cb71f4a235ed5f0c25f4305a49fdeec8616911ab167c97397ff2d0` |
-| `code/07_freeze.py` | `2466a28dc232ebe5a22b1eac8d965bc4803f89c67d9b1f5baa144fada156e585` |
-| `logs/model_selection.json` | `e620ecd35c28ee50664820f8b9ddc3b44195982045a06552b399fa4e54e775b3` |
-| `tables/p1_development.csv` | `c578e47e8608c241f7bb82be7b0f2636fbde9eccbe8156d6277ad67bd5858a2e` |
-| `data/perf.csv.gz` | `63bf5aaf348d67a9b9b0b47b59ea0d270845dc80d8dc5e278a9842ca5cd7fd35` |
-
-The hash of the bootstrap arrays (`data/pred_2026_boot.npz`) is appended to `logs/freeze.json` when the refits finish, also before any 2026 outcome is read.
-
+The [public prediction file](../data/pred_2026_frozen_noname.csv) omits names. The [validation script](../code/validation.R) checks the file before scoring the predictions. The [model fitting script](../code/refit.R) fits the six methods available in R. For gradient boosting, the validation uses the predictions saved before the outcomes were examined.
 
 ## 10. Amendment before unblinding (11 December 2026)
 

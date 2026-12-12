@@ -4,10 +4,9 @@ keys <- list(c1_cohorts="reform fed cohort switch",c4_distance="reform axis grou
  c4_meta="group scope",c5_outcomes="reform sample outcome",pl1_estimates="design horizon group outcome",
  pl2_distance="horizon bin",pl3_federations="federation",prf_effects="reform sample group outcome",prf_tests="reform dimension outcome",
  prf_nearfar="reform outcome",prf_iv="reform instrument outcome",prf_ladder="reform outcome model",aud_weighin_2025="variant outcome",
- c6_participation="reform sample outcome",c7_preannouncement="reform group",c8_overlap="reform item",c2_ladder="reform model",
+ c6_participation="reform sample outcome",c7_preannouncement="reform group",c8_overlap="reform item",c2_ladder="reform spec outcome",
  v1_metrics="target scope model",aud_limit_records="fed quarter",aud_limit_periods="fed period",het_subgroups="reform dimension group outcome",
  v0_cohorts_2026="fed",v2_calibration="target model decile",aud_limit_files="fed file",aud_limit_files_sens="reform sample outcome")
-keys$c2_ladder <- "reform spec outcome"
 if(!dir.exists("results")) stop("Run an analysis first")
 keys$het_age_outcomes <- "reform outcome age_group"
 keys$v4_class_distribution <- "scope sex model"
@@ -41,7 +40,7 @@ compare <- function(file) {
     }
     if(length(bad)) {
       err <- data.table(table=base,record=do.call(paste,c(as.list(x[bad,..key]),sep=" / ")),column=v,
-                        python=as.character(a[bad]),R=as.character(b[bad]),delta=d[bad])
+                        reference_value=as.character(a[bad]),R=as.character(b[bad]),delta=d[bad])
       errors_list[[length(errors_list)+1L]] <<- err
     }
     data.table(n=length(a),failed=length(bad),max_abs=max(d))
@@ -55,7 +54,7 @@ print(report[!status %in% c("pending","pass")])
 print(report[,.(tables=.N,rows=sum(rows),cells=sum(checked)),by=status])
 if(reference=="../tables") {
   fwrite(report,"comparison.csv")
-  fwrite(if(length(errors_list)) rbindlist(errors_list) else data.table(table=character(),record=character(),column=character(),python=character(),R=character(),delta=numeric()),"differences.csv")
+  fwrite(if(length(errors_list)) rbindlist(errors_list) else data.table(table=character(),record=character(),column=character(),reference_value=character(),R=character(),delta=numeric()),"differences.csv")
 }
 if(any(!report$status %in% c("pending","pass")) || !any(report$status=="pass")) quit(status=1)
 if(any(report$status=="pending")) message("Partial verification only. Pending tables have not been checked.")

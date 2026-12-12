@@ -83,7 +83,7 @@ for(side in c("lo","up"))for(model in models){
     x <- round(1e6*pmin(.9999,pmax(.0001,phat)))
     y <- round(1e6*ref[[paste0("p_",tg,"|",model)]])
     rows[[length(rows)+1]] <- data.table(target=tg,model=model,n=length(x),different=sum(x!=y),
-       max_abs=max(abs(x-y))/1e6,mean_R=mean(x)/1e6,mean_python=mean(y)/1e6)
+       max_abs=max(abs(x-y))/1e6,mean_R=mean(x)/1e6,mean_reference=mean(y)/1e6)
   }
   out <- rbindlist(rows)
   message(side," ",model," ",sum(out$different))
