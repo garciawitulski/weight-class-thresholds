@@ -1,0 +1,8 @@
+{
+  "tab2_descriptives": ["harmonized/results/t2_descriptives.csv"],
+  "tab3_main": ["harmonized/results/c2_ladder.csv", "harmonized/results/c3_estimators.csv"],
+  "tab4_selection": ["harmonized/results/h05_estimands.csv", "harmonized/results/h05_lee.csv"],
+  "tab5_choice": ["harmonized/results/c5_outcomes.csv"],
+  "tab6_heterogeneity": ["harmonized/results/m5_incentives.csv", "harmonized/results/r8_subgroup_contrasts.csv", "harmonized/results/het_subgroups.csv", "harmonized/results/het_tests.csv"],
+  "tab8_robustness": ["harmonized/results/c3_estimators.csv", "harmonized/results/c2_ladder.csv", "harmonized/results/c7_preannouncement.csv", "harmonized/results/c8_overlap.csv", "harmonized/results/r1_design_inference.csv", "harmonized/results/r6_event_study_reference.csv", "harmonized/results/h04_tiebreak.csv", "harmonized/results/h14_samemonths_dependence.csv", "harmonized/results/h13_rr_preannouncement.csv", "harmonized/results/h04_inference.csv", "harmonized/results/h03_harmonization_variants.csv", "harmonized/results/h07_cleaning.csv"]
+}

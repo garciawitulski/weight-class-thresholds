@@ -1,0 +1,9 @@
+reform,sample,outcome,est,se,n1,n0,flagged_reform,flagged_comparison
+R18,all returners (median over five splits),"moving down, up to 3% above the new lower limit",22.1454154497101,1.60838312818473,1576,1478,8,0
+R18,all returners (median over five splits),"mean change of mass (%), all athletes",-0.0361492572688246,0.0907579129758761,5053,4536,34,0
+R18,without athletes with a record from such a file,"moving down, up to 3% above the new lower limit",22.2719184252449,1.61546727397751,1568,1478,8,0
+R18,without athletes with a record from such a file,"mean change of mass (%), all athletes",-0.036027901703053,0.0908662899273108,5019,4536,34,0
+R25,all returners (median over five splits),"moving down, up to 3% above the new lower limit",25.9882836509528,1.38406113087506,1960,2664,40,173
+R25,all returners (median over five splits),"mean change of mass (%), all athletes",-0.0236453577997378,0.0765813689116121,4805,5786,78,302
+R25,without athletes with a record from such a file,"moving down, up to 3% above the new lower limit",25.6441595928648,1.41200703924524,1920,2491,40,173
+R25,without athletes with a record from such a file,"mean change of mass (%), all athletes",-0.023399167773553,0.0775721921582482,4727,5484,78,302

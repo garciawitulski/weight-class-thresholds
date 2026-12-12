@@ -1,0 +1,21 @@
+reform,method,est,lo,hi,units,tau,I2,fed_min,fed_max,p
+2018,"influence function, clustered by person (main)",22.1454154497101,19.0072154870422,25.283615412378,1576+1478 athletes,,,,,
+2018,"federation-level estimates, random effects with Hartung-Knapp interval",27.0274440587158,-19.2619491786761,73.3168372961077,3 federations,15.1153414128985,94.8219196030862,12.2721839152728,48.3233874832847,
+2018,"years without a reform as reference distribution, (i) common years",10.0966361260811,-1.68057708668311,21.8738493388452,5 placebo years,,,,,0.0759682952206167
+2018,"years without a reform as reference distribution, (ii) federation-level years",10.0966361260811,-1.68057708668311,21.8738493388452,5 placebo years,,,,,0.0759682952206167
+2018,rank of each federation's reform year among its years without a reform,,,,"Australia: above all 5 years, p=1/6; IWF international events: above all 8 years, p=1/9; United States: above all 5 years, p=1/6",,,,,
+2018,"linear model with covariates, clustered by federation and cohort (6 clusters, t with 5 df)",21.4651673831879,16.5222972186652,26.4080375477107,6 clusters,,,,,
+2018,leave one federation out: without AUS,24.0320053045879,20.6772115562165,27.3867990529593,1407+1310,,,,,
+2018,leave one federation out: without IWF,19.3260875294825,15.9851401400049,22.6670349189602,1415+1405,,,,,
+2018,leave one federation out: without US,30.3456743403515,24.2310214838939,36.4603271968091,330+241,,,,,
+2025,"influence function, clustered by person (main)",25.9127710030215,23.199269543921,28.626272462122,1960+2664 athletes,,,,,
+2025,"federation-level estimates, random effects with Hartung-Knapp interval",32.1850924946434,11.8378783243747,52.5323066649122,5 federations,15.4955671468194,95.5211557931774,9.26108799425119,54.5192695429687,
+2025,"years without a reform as reference distribution, (i) common years",21.8967456414183,11.5190946010439,32.2743966817926,3 placebo years,,,,,0.0119165091621727
+2025,"years without a reform as reference distribution, (ii) federation-level years",21.8967456414183,11.5190946010439,32.2743966817926,3 placebo years,,,,,0.0119165091621727
+2025,rank of each federation's reform year among its years without a reform,,,,"Australia: above all 3 years, p=1/4; France: above all 3 years, p=1/4; IWF international events: above all 4 years, p=1/5; United Kingdom: above all 3 years, p=1/4; United States: above all 4 years, p=1/5",,,,,
+2025,"linear model with covariates, clustered by federation and cohort (10 clusters, t with 9 df)",27.1481791040656,17.4178482580191,36.878509950112,10 clusters,,,,,
+2025,leave one federation out: without AUS,26.3181296610832,23.5391217302731,29.0971375918934,1871+2519,,,,,
+2025,leave one federation out: without FFH,33.7594111738354,30.5896098311799,36.9292125164909,1342+2111,,,,,
+2025,leave one federation out: without IWF,23.7302183148527,20.9367653661315,26.5236712635739,1828+2282,,,,,
+2025,leave one federation out: without UK,24.9535071396789,21.9990787358281,27.9079355435296,1667+2279,,,,,
+2025,leave one federation out: without US,22.2087082995581,18.5320790346392,25.885337564477,1132+1465,,,,,

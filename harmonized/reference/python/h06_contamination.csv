@@ -1,0 +1,117 @@
+reform,sex,limit,type,other_limits_within_3kg,contaminated
+2018,M,56.0,removed,55,1
+2018,M,62.0,removed,61,1
+2018,M,69.0,removed,67,1
+2018,M,77.0,removed,,0
+2018,M,85.0,removed,,0
+2018,M,94.0,removed,96,1
+2018,M,105.0,removed,102,1
+2018,M,55.0,new,56,1
+2018,M,61.0,new,62,1
+2018,M,67.0,new,69,1
+2018,M,73.0,new,,0
+2018,M,81.0,new,,0
+2018,M,89.0,new,,0
+2018,M,96.0,new,94,1
+2018,M,102.0,new,105,1
+2018,M,109.0,new,,0
+2018,F,48.0,removed,45 49,1
+2018,F,53.0,removed,55,1
+2018,F,58.0,removed,55 59,1
+2018,F,63.0,removed,64,1
+2018,F,69.0,removed,71,1
+2018,F,75.0,removed,76,1
+2018,F,90.0,removed,87,1
+2018,F,45.0,new,48,1
+2018,F,49.0,new,48,1
+2018,F,55.0,new,53 58,1
+2018,F,59.0,new,58,1
+2018,F,64.0,new,63,1
+2018,F,71.0,new,69,1
+2018,F,76.0,new,75,1
+2018,F,81.0,new,,0
+2018,F,87.0,new,90,1
+2025,M,55.0,removed,,0
+2025,M,61.0,removed,60,1
+2025,M,67.0,removed,65,1
+2025,M,73.0,removed,71,1
+2025,M,81.0,removed,79,1
+2025,M,89.0,removed,88,1
+2025,M,96.0,removed,94,1
+2025,M,102.0,removed,,0
+2025,M,109.0,removed,110,1
+2025,M,60.0,new,61,1
+2025,M,65.0,new,67,1
+2025,M,71.0,new,73,1
+2025,M,79.0,new,81,1
+2025,M,88.0,new,89,1
+2025,M,94.0,new,96,1
+2025,M,110.0,new,109,1
+2025,F,45.0,removed,48,1
+2025,F,49.0,removed,48,1
+2025,F,55.0,removed,53 58,1
+2025,F,59.0,removed,58,1
+2025,F,64.0,removed,63,1
+2025,F,71.0,removed,69,1
+2025,F,76.0,removed,77,1
+2025,F,81.0,removed,,0
+2025,F,87.0,removed,86,1
+2025,F,48.0,new,45 49,1
+2025,F,53.0,new,55,1
+2025,F,58.0,new,55 59,1
+2025,F,63.0,new,64,1
+2025,F,69.0,new,71,1
+2025,F,77.0,new,76,1
+2025,F,86.0,new,87,1
+2026,M,71.0,removed,70,1
+2026,M,79.0,removed,,0
+2026,M,88.0,removed,85,1
+2026,M,94.0,removed,95,1
+2026,M,70.0,new,71,1
+2026,M,75.0,new,,0
+2026,M,85.0,new,88,1
+2026,M,95.0,new,94,1
+2026,M,60.0,retained,,0
+2026,M,65.0,retained,,0
+2026,M,110.0,retained,,0
+2026,F,48.0,removed,49,1
+2026,F,58.0,removed,57 61,1
+2026,F,63.0,removed,61,1
+2026,F,49.0,new,48,1
+2026,F,57.0,new,58,1
+2026,F,61.0,new,58 63,1
+2026,F,53.0,retained,,0
+2026,F,69.0,retained,,0
+2026,F,77.0,retained,,0
+2026,F,86.0,retained,,0
+2011 powerlifting,M,52.0,removed,,0
+2011 powerlifting,M,56.0,removed,59,1
+2011 powerlifting,M,60.0,removed,59,1
+2011 powerlifting,M,67.5,removed,66,1
+2011 powerlifting,M,75.0,removed,74,1
+2011 powerlifting,M,82.5,removed,83,1
+2011 powerlifting,M,90.0,removed,93,1
+2011 powerlifting,M,100.0,removed,,0
+2011 powerlifting,M,110.0,removed,,0
+2011 powerlifting,M,125.0,removed,,0
+2011 powerlifting,M,59.0,new,56 60,1
+2011 powerlifting,M,66.0,new,67.5,1
+2011 powerlifting,M,74.0,new,75,1
+2011 powerlifting,M,83.0,new,82.5,1
+2011 powerlifting,M,93.0,new,90,1
+2011 powerlifting,M,105.0,new,,0
+2011 powerlifting,M,120.0,new,,0
+2011 powerlifting,F,44.0,removed,47,1
+2011 powerlifting,F,48.0,removed,47,1
+2011 powerlifting,F,56.0,removed,57,1
+2011 powerlifting,F,60.0,removed,57 63,1
+2011 powerlifting,F,67.5,removed,,0
+2011 powerlifting,F,75.0,removed,72,1
+2011 powerlifting,F,82.5,removed,84,1
+2011 powerlifting,F,90.0,removed,,0
+2011 powerlifting,F,47.0,new,44 48,1
+2011 powerlifting,F,57.0,new,56 60,1
+2011 powerlifting,F,63.0,new,60,1
+2011 powerlifting,F,72.0,new,75,1
+2011 powerlifting,F,84.0,new,82.5,1
+2011 powerlifting,F,52.0,retained,,0

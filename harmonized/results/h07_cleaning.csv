@@ -1,0 +1,23 @@
+reform,sample,est,se,n1,n0,dropped
+R18,all near returners (median over five splits),22.1454154497101,1.60838312818473,1576,1478,0
+R18,without athletes with two weigh-ins within 30 days differing by more than 8%,22.3110467177321,1.62089860263244,1537,1444,73
+R18,without athletes with a record exactly at the class limit (outside the 2023 rule),22.8239357258534,1.93654981484793,1108,1078,868
+R18,without athletes linked to records in another federation,21.6748656278302,1.69367263268605,1444,1374,236
+R25,all near returners (median over five splits),25.9882836509528,1.38406113087506,1960,2664,0
+R25,without athletes with two weigh-ins within 30 days differing by more than 8%,26.014768784325,1.40599693426536,1917,2616,91
+R25,without athletes with a record exactly at the class limit (outside the 2023 rule),22.5420762123183,1.67388726807482,1456,1673,1495
+R25,without athletes linked to records in another federation,24.1384281505375,1.4597300037151,1771,2398,455
+all,name keys,99426,,,,
+all,persons after cross-federation linkage,97323,,,,
+all,largest person cluster (name keys),18,,,,
+all,name keys excluded as homonyms,217,,,,
+all,cleaning: Records in the repository,595286,,,,0
+all,cleaning: Exact duplicate rows removed,587733,,,,7553
+all,cleaning: Sex or date missing,587606,,,,127
+all,"cleaning: Youth, age-group or unlabelled divisions (youth scales)",475996,,,,111610
+all,"cleaning: Body mass missing, below 35 kg or above 250 kg",475454,,,,542
+all,cleaning: Class label outside the senior scales (federations other than the US),475045,,,,409
+all,"cleaning: Same performance published twice (same date, body mass within 0.5 kg)",467851,,,,7194
+all,cleaning: Isolated record discordant with the athlete's trajectory,467465,,,,386
+all,cleaning: Name keys excluded as confirmed homonyms,463755,,,,3710
+all,cleaning: Athletes (sex and name keys) in the cleaned data,100407,,,,0

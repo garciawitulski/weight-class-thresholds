@@ -1,0 +1,117 @@
+reform,sex,limit,type,other_limits_within_3kg,contaminated
+2018,M,56,removed,55,1
+2018,M,62,removed,61,1
+2018,M,69,removed,67,1
+2018,M,77,removed,"",0
+2018,M,85,removed,"",0
+2018,M,94,removed,96,1
+2018,M,105,removed,102,1
+2018,M,55,new,56,1
+2018,M,61,new,62,1
+2018,M,67,new,69,1
+2018,M,73,new,"",0
+2018,M,81,new,"",0
+2018,M,89,new,"",0
+2018,M,96,new,94,1
+2018,M,102,new,105,1
+2018,M,109,new,"",0
+2018,F,48,removed,45 49,1
+2018,F,53,removed,55,1
+2018,F,58,removed,55 59,1
+2018,F,63,removed,64,1
+2018,F,69,removed,71,1
+2018,F,75,removed,76,1
+2018,F,90,removed,87,1
+2018,F,45,new,48,1
+2018,F,49,new,48,1
+2018,F,55,new,53 58,1
+2018,F,59,new,58,1
+2018,F,64,new,63,1
+2018,F,71,new,69,1
+2018,F,76,new,75,1
+2018,F,81,new,"",0
+2018,F,87,new,90,1
+2025,M,55,removed,"",0
+2025,M,61,removed,60,1
+2025,M,67,removed,65,1
+2025,M,73,removed,71,1
+2025,M,81,removed,79,1
+2025,M,89,removed,88,1
+2025,M,96,removed,94,1
+2025,M,102,removed,"",0
+2025,M,109,removed,110,1
+2025,M,60,new,61,1
+2025,M,65,new,67,1
+2025,M,71,new,73,1
+2025,M,79,new,81,1
+2025,M,88,new,89,1
+2025,M,94,new,96,1
+2025,M,110,new,109,1
+2025,F,45,removed,48,1
+2025,F,49,removed,48,1
+2025,F,55,removed,53 58,1
+2025,F,59,removed,58,1
+2025,F,64,removed,63,1
+2025,F,71,removed,69,1
+2025,F,76,removed,77,1
+2025,F,81,removed,"",0
+2025,F,87,removed,86,1
+2025,F,48,new,45 49,1
+2025,F,53,new,55,1
+2025,F,58,new,55 59,1
+2025,F,63,new,64,1
+2025,F,69,new,71,1
+2025,F,77,new,76,1
+2025,F,86,new,87,1
+2026,M,71,removed,70,1
+2026,M,79,removed,"",0
+2026,M,88,removed,85,1
+2026,M,94,removed,95,1
+2026,M,70,new,71,1
+2026,M,75,new,"",0
+2026,M,85,new,88,1
+2026,M,95,new,94,1
+2026,M,60,retained,"",0
+2026,M,65,retained,"",0
+2026,M,110,retained,"",0
+2026,F,48,removed,49,1
+2026,F,58,removed,57 61,1
+2026,F,63,removed,61,1
+2026,F,49,new,48,1
+2026,F,57,new,58,1
+2026,F,61,new,58 63,1
+2026,F,53,retained,"",0
+2026,F,69,retained,"",0
+2026,F,77,retained,"",0
+2026,F,86,retained,"",0
+2011 powerlifting,M,52,removed,"",0
+2011 powerlifting,M,56,removed,59,1
+2011 powerlifting,M,60,removed,59,1
+2011 powerlifting,M,67.5,removed,66,1
+2011 powerlifting,M,75,removed,74,1
+2011 powerlifting,M,82.5,removed,83,1
+2011 powerlifting,M,90,removed,93,1
+2011 powerlifting,M,100,removed,"",0
+2011 powerlifting,M,110,removed,"",0
+2011 powerlifting,M,125,removed,"",0
+2011 powerlifting,M,59,new,56 60,1
+2011 powerlifting,M,66,new,67.5,1
+2011 powerlifting,M,74,new,75,1
+2011 powerlifting,M,83,new,82.5,1
+2011 powerlifting,M,93,new,90,1
+2011 powerlifting,M,105,new,"",0
+2011 powerlifting,M,120,new,"",0
+2011 powerlifting,F,44,removed,47,1
+2011 powerlifting,F,48,removed,47,1
+2011 powerlifting,F,56,removed,57,1
+2011 powerlifting,F,60,removed,57 63,1
+2011 powerlifting,F,67.5,removed,"",0
+2011 powerlifting,F,75,removed,72,1
+2011 powerlifting,F,82.5,removed,84,1
+2011 powerlifting,F,90,removed,"",0
+2011 powerlifting,F,47,new,44 48,1
+2011 powerlifting,F,57,new,56 60,1
+2011 powerlifting,F,63,new,60,1
+2011 powerlifting,F,72,new,75,1
+2011 powerlifting,F,84,new,82.5,1
+2011 powerlifting,F,52,retained,"",0

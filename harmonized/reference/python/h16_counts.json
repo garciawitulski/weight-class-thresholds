@@ -1,0 +1,16 @@
+{
+ "weightlifting": {
+  "source": "thresholds_nhb/logs/build.json",
+  "performances": 463755,
+  "athletes_federation_sex_name_key": 100407,
+  "name_keys": 99426,
+  "persons_after_linkage": 97323
+ },
+ "powerlifting": {
+  "source": "thresholds_nhb/data/pl/perf_pl.csv.gz",
+  "performances": 129823,
+  "athletes_federation_group_sex_name_key": 50361,
+  "persons_sex_name_key": 49737,
+  "persons_in_both_federation_groups": 624
+ }
+}

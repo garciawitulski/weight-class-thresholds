@@ -1,0 +1,56 @@
+{
+  "raw_rows": 595286,
+  "person_key": {
+    "name_keys": 99426,
+    "persons": 97323,
+    "largest_cluster": 18,
+    "clusters_with_3_or_more_keys": 139
+  },
+  "performances": 463755,
+  "athletes": 100407,
+  "homonym_keys": 217,
+  "by_fed": {
+    "US": {
+      "performances": 276061,
+      "athletes": 60417,
+      "first": "1963-04-30",
+      "last": "2026-11-28"
+    },
+    "IWF": {
+      "performances": 56932,
+      "athletes": 14762,
+      "first": "1998-04-24",
+      "last": "2026-10-27"
+    },
+    "AUS": {
+      "performances": 42337,
+      "athletes": 8733,
+      "first": "2012-01-21",
+      "last": "2026-11-26"
+    },
+    "UK": {
+      "performances": 30984,
+      "athletes": 6882,
+      "first": "2005-06-28",
+      "last": "2026-11-21"
+    },
+    "FFH": {
+      "performances": 54374,
+      "athletes": 8654,
+      "first": "2018-05-19",
+      "last": "2026-08-08"
+    },
+    "CH": {
+      "performances": 1713,
+      "athletes": 512,
+      "first": "2024-05-11",
+      "last": "2026-11-15"
+    },
+    "IRE": {
+      "performances": 1354,
+      "athletes": 447,
+      "first": "2025-02-08",
+      "last": "2026-11-22"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+reform,sample,est,se,n1,n0,dropped
+R18,all near returners (median over five splits),22.14541544971019,1.6083831281847898,1576.0,1478.0,0.0
+R18,without athletes with two weigh-ins within 30 days differing by more than 8%,22.311046717731983,1.6208986026324292,1537.0,1444.0,73.0
+R18,without athletes with a record exactly at the class limit (outside the 2023 rule),22.823935725853953,1.9365498148479714,1108.0,1078.0,868.0
+R18,without athletes linked to records in another federation,21.67486562783017,1.6936726326861427,1444.0,1374.0,236.0
+R25,all near returners (median over five splits),25.988283650952727,1.3840611308750648,1960.0,2664.0,0.0
+R25,without athletes with two weigh-ins within 30 days differing by more than 8%,26.01476878432492,1.4059969342653595,1917.0,2616.0,91.0
+R25,without athletes with a record exactly at the class limit (outside the 2023 rule),22.54207621231829,1.6738872680748114,1456.0,1673.0,1495.0
+R25,without athletes linked to records in another federation,24.138428150537482,1.4597300037150918,1771.0,2398.0,455.0
+all,name keys,99426.0,,,,
+all,persons after cross-federation linkage,97323.0,,,,
+all,largest person cluster (name keys),18.0,,,,
+all,name keys excluded as homonyms,217.0,,,,
+all,cleaning: Records in the repository,595286.0,,,,0.0
+all,cleaning: Exact duplicate rows removed,587733.0,,,,7553.0
+all,cleaning: Sex or date missing,587606.0,,,,127.0
+all,"cleaning: Youth, age-group or unlabelled divisions (youth scales)",475996.0,,,,111610.0
+all,"cleaning: Body mass missing, below 35 kg or above 250 kg",475454.0,,,,542.0
+all,cleaning: Class label outside the senior scales (federations other than the US),475045.0,,,,409.0
+all,"cleaning: Same performance published twice (same date, body mass within 0.5 kg)",467851.0,,,,7194.0
+all,cleaning: Isolated record discordant with the athlete's trajectory,467465.0,,,,386.0
+all,cleaning: Name keys excluded as confirmed homonyms,463755.0,,,,3710.0
+all,cleaning: Athletes (sex and name keys) in the cleaned data,100407.0,,,,0.0

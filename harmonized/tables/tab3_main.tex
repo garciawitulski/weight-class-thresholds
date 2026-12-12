@@ -1,0 +1,31 @@
+\begin{table}[!htbp]\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{threeparttable}
+\caption{Effect of the reforms on moving down to a new limit}\label{tab:main}
+\begin{tabular}{lcccc}
+\toprule
+& (1) & (2) & (3) & (4) \\
+& Difference & Linear & Linear & Doubly \\
+& in means & probability & probability & robust \\
+& & model & model & (AIPW) \\
+\midrule
+\multicolumn{5}{l}{\textit{A. 2018 weightlifting reform}} \\
+Reform cohort & $22.07^{***}$ & $21.47^{***}$ & $21.35^{***}$ & $22.15^{***}$ \\
+ & $(1.62)$ & $(1.57)$ & $(1.58)$ & $(1.60)$ \\
+Observations & 3,054 & 3,054 & 3,054 & 3,054 \\
+Athletes & 2,886 & 2,886 & 2,886 & 2,886 \\
+New-class fixed effects & No & No & Yes & No \\
+\addlinespace
+\multicolumn{5}{l}{\textit{B. 2025 weightlifting reform (harmonized body mass)}} \\
+Reform cohort & $27.05^{***}$ & $27.15^{***}$ & $27.12^{***}$ & $25.91^{***}$ \\
+ & $(1.35)$ & $(1.35)$ & $(1.35)$ & $(1.38)$ \\
+Observations & 4,624 & 4,624 & 4,624 & 4,624 \\
+Athletes & 4,188 & 4,188 & 4,188 & 4,188 \\
+New-class fixed effects & No & No & Yes & No \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item \textit{Notes:} The dependent variable equals 100 when the athlete's follow-up body mass is at or below the new lower limit and 0 otherwise. The sample holds athletes up to 3\% of body mass above a new lower limit at baseline who competed again within 120 days, in the reform and comparison cohorts. Column (1) regresses the outcome on the reform-cohort indicator alone. Column (2) adds sex, log baseline mass and its interaction with sex, masters and junior divisions, the percentile of the best baseline total within sex and old class, its square and a missing indicator, log baseline competitions, the distances to the new lower and upper limits and federation indicators. Column (3) adds fixed effects for the new class (federation $\times$ sex $\times$ new lower limit). Column (4), the main estimate, is the augmented inverse-probability-weighted estimate of the average effect on the reform cohort, with the covariates of column (2), logistic outcome and cohort models and five-fold cross-fitting by person. In Panel B the 2025 weigh-ins are body mass without the costume (Section~\ref{sec:measure}); the estimates on the masses as recorded are in Table~\ref{tab:robustness}. Standard errors clustered by person in parentheses. $^{*}$ $p<0.10$, $^{**}$ $p<0.05$, $^{***}$ $p<0.01$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

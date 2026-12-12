@@ -1,0 +1,7 @@
+reform,estimator,designs,pooled,se_independent,se_bootstrap_dependent,se_bootstrap_design,se_analytic_design,mean_corr_across_designs,draws_used
+2018,same months: switched against not yet switched (near),2,13.051232225384792,5.552749451996206,25.17741514042866,11.75 39.74,8.54 7.31,0.36110138871389624,200
+2018,"difference in differences, net of the same federations and months two years earlier (near)",2,16.16971147536647,3.7994972918027954,4.108232032518458,3.94 12.54,3.99 12.50,0.3291056001859812,200
+2018,"triple difference: difference in differences, near minus far",2,16.525492340578676,4.316837547124198,4.628960792010918,4.51 8.92,4.95 8.82,0.34724207761463577,200
+2025,same months: switched against not yet switched (near),3,28.336655644538823,2.8734404005929446,3.375413938136815,5.80 4.21 7.10,5.21 3.92 7.20,0.10919148138598533,200
+2025,"difference in differences, net of the same federations and months two years earlier (near)",3,31.984867896659118,2.7189717864361316,3.259910986746968,6.46 4.53 4.52,6.20 4.30 4.26,0.1330717594757349,200
+2025,"triple difference: difference in differences, near minus far",3,26.36739354143876,2.964553816890383,3.4692526930979617,7.44 4.68 4.86,7.40 4.61 4.54,0.11798025926880096,200

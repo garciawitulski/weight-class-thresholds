@@ -13,3 +13,4 @@ thresholds_nhb/data/pred_2026_frozen.csv
 thresholds_nhb/data/*.npz
 .Rhistory
 .RData
+harmonized/cache/

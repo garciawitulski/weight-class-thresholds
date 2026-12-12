@@ -1,0 +1,21 @@
+reform,estimand,est,se,y1,cf,n1,n0
+R18,"effect on competing again within the follow-up, P(R(1)=1) - P(R(0)=1)",2.951231439632483,0.9291059058665327,34.024179620034545,31.07294818040206,4632.0,4753.0
+R18,"effect on competing again at or below the new lower limit, P(R(1)Y(1)=1) - P(R(0)Y(0)=1)",7.913804465717907,0.6243937053837387,14.507772020725387,6.593967555007481,4632.0,4753.0
+R18,"contrast among returners, E[Y | R=1] (main analysis)",22.14541544971019,1.601122429932613,42.63959390862944,20.494178458919254,1576.0,1478.0
+R18,decomposition of the joint effect: return rate of the reform cohort times the contrast among returners,7.534795930212275,,,,,
+R18,decomposition of the joint effect: counterfactual share at or below among returners times the effect on returning,0.626278660372767,,,,,
+R25,"effect on competing again within the follow-up, P(R(1)=1) - P(R(0)=1)",-5.934242183411183,0.7781115766139923,32.22624136797106,38.16048355138225,6082.0,7176.0
+R25,"effect on competing again at or below the new lower limit, P(R(1)Y(1)=1) - P(R(0)Y(0)=1)",7.493638974561005,0.5406674882364749,14.041433738901677,6.547794764340671,6082.0,7176.0
+R25,"contrast among returners, E[Y | R=1] (main analysis)",25.912771003021355,1.3844395199492459,43.57142857142857,17.658657568407214,1960.0,2664.0
+R25,decomposition of the joint effect: return rate of the reform cohort times the contrast among returners,8.350712128563279,,,,,
+R25,decomposition of the joint effect: counterfactual share at or below among returners times the effect on returning,-1.0182313294471306,,,,,
+PL120,"effect on competing again within the follow-up, P(R(1)=1) - P(R(0)=1)",-5.696519483783582,1.3900140489824755,25.23833416959358,30.93485365337716,1993.0,1790.0
+PL120,"effect on competing again at or below the new lower limit, P(R(1)Y(1)=1) - P(R(0)Y(0)=1)",6.556230925411698,0.8349544903439035,10.787757150025087,4.23152622461339,1993.0,1790.0
+PL120,"contrast among returners, E[Y | R=1] (main analysis)",29.98526638627207,2.705744602028699,42.74353876739563,12.75827238112356,503.0,542.0
+PL120,decomposition of the joint effect: return rate of the reform cohort times the contrast among returners,7.567781732210161,,,,,
+PL120,decomposition of the joint effect: counterfactual share at or below among returners times the effect on returning,-0.7792172497321582,,,,,
+PL365,"effect on competing again within the follow-up, P(R(1)=1) - P(R(0)=1)",-0.4582120379106735,1.533882289180322,45.960863020572,46.419075058482676,1993.0,1790.0
+PL365,"effect on competing again at or below the new lower limit, P(R(1)Y(1)=1) - P(R(0)Y(0)=1)",11.81237636440311,1.0427134358065855,18.615153035624687,6.802776671221576,1993.0,1790.0
+PL365,"contrast among returners, E[Y | R=1] (main analysis)",26.68007138419946,2.035397370767822,40.50218340611353,13.822112021914073,916.0,822.0
+PL365,decomposition of the joint effect: return rate of the reform cohort times the contrast among returners,12.262391062682742,,,,,
+PL365,decomposition of the joint effect: counterfactual share at or below among returners times the effect on returning,-0.06715157848458683,,,,,

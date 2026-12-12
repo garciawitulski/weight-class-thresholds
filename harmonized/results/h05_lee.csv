@@ -1,0 +1,17 @@
+reform,version,lo,hi,trimmed_share,trimmed,diff,cells,cells_reform_returns_more
+R18,"pooled, unadjusted",16.670172314265,26.0862249083273,8.60573231333457,reform,22.0712583199962,1,1
+R18,"cells within federation, weighted by reform returners kept after trimming",17.5081205799127,25.2453248791048,5.59379816269365,,21.5328072368022,3,2
+R18,"cells within federation and 1-point distance band, weighted by reform returners kept after trimming",18.1190030694227,25.3973768425164,6.10555055306906,,21.4619632488313,9,7
+R18,"cells within federation, sex and distance band, weighted by reform returners kept after trimming",16.1631922434781,24.3575723555938,6.8638242011009,,19.82160138602,14,11
+R25,"pooled, unadjusted",24.5448547311901,39.7421108911792,13.1923768556455,comparison,27.0549120549121,1,0
+R25,"cells within federation, weighted by reform returners kept after trimming",22.8420385030514,33.1110372525458,13.4506302231393,,26.0928301023957,5,1
+R25,"cells within federation and 1-point distance band, weighted by reform returners kept after trimming",22.2499631678535,33.0934545105943,13.6282561056934,,25.9849310884206,15,3
+R25,"cells within federation, sex and distance band, weighted by reform returners kept after trimming",21.4586442966155,33.5867967878283,14.5905468189599,,25.8388418131482,28,7
+PL120,"pooled, unadjusted",26.8060908293257,42.7435387673956,16.6483059712684,comparison,29.4594059260672,1,0
+PL120,"cells within federation, weighted by reform returners kept after trimming",26.8060908293257,42.7435387673956,16.6483059712684,,29.4594059260672,1,0
+PL120,"cells within federation and 1-point distance band, weighted by reform returners kept after trimming",26.7003067532604,38.9300986533628,15.5905328666969,,29.2536041556194,3,0
+PL120,"cells within federation, sex and distance band, weighted by reform returners kept after trimming",26.0930808055569,38.1344591950598,16.0474538177498,,28.9551743073341,6,2
+PL365,"pooled, unadjusted",26.3396339743848,26.4247249802533,0.0850186626332564,reform,26.3902612649943,1,1
+PL365,"cells within federation, weighted by reform returners kept after trimming",26.3396339743848,26.4247249802533,0.0850186626332564,,26.3902612649943,1,1
+PL365,"cells within federation and 1-point distance band, weighted by reform returners kept after trimming",23.6026048589335,30.8931223213904,6.5812392361257,,26.7468434782144,3,1
+PL365,"cells within federation, sex and distance band, weighted by reform returners kept after trimming",22.3600768476058,32.1156216380815,8.56912730608467,,26.2536135118872,6,4
