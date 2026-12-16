@@ -32,9 +32,9 @@
 | Note | Topic |
 |---|---|
 | A.1 | A framework for body-mass responses to threshold-based incentives |
-| A.2 | [Reform dates, scales and sources](../thresholds_nhb/docs/reform_dates.md) |
+| A.2 | [Reform dates, scales and sources](../thresholds/docs/reform_dates.md) |
 | A.3 | Definitions used in the analyses of mechanisms |
-| A.4 | [Prediction protocol for the 2026 reform](../thresholds_nhb/docs/prediction_protocol.md) |
+| A.4 | [Prediction protocol for the 2026 reform](../thresholds/docs/prediction_protocol.md) |
 | A.5 | Order of the prediction exercise, deviations and exploratory analyses |
 | A.6 | Measurement of body mass and audits of the records |
 | A.7 | Differences between athletes |

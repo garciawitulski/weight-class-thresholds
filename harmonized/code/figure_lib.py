@@ -79,7 +79,7 @@ def setup(root, fonts, family, scratch, analysis_dir=None):
     if fonts:
         for f in FONT_FILES[family]:
             font_manager.fontManager.addfont(os.path.join(fonts, f))
-    src = pathlib.Path("thresholds_nhb/code/15_figures.py").read_text(encoding="utf-8")
+    src = pathlib.Path("thresholds/code/15_figures.py").read_text(encoding="utf-8")
     src = src[:src.index("FUN = {")]                                           # no figure is drawn on loading
     G = {"__name__": "figures_namespace"}
     exec(compile(src, "15_figures.py (read by figure_lib.py)", "exec"), G)
@@ -95,7 +95,7 @@ def setup(root, fonts, family, scratch, analysis_dir=None):
         f3 = f3.replace(old, new)
     exec(compile(f3, "15_figures.py (fig3 as two panels, edited by figure_lib.py)", "exec"), G)
     # earlier supplementary figures: figS1 to figS4 of 15b and the schematic figS5 (FIG_S5), with the labels of US_EDITS
-    s15b = pathlib.Path("thresholds_nhb/code/15b_figures_supp.py").read_text(encoding="utf-8")
+    s15b = pathlib.Path("thresholds/code/15b_figures_supp.py").read_text(encoding="utf-8")
     s15b = s15b[s15b.index("def figS1():"):s15b.index("for fn in (figS1")]
     s15c = FIG_S5
     for key, code in [("15b", s15b), ("15c", s15c)]:
@@ -105,7 +105,7 @@ def setup(root, fonts, family, scratch, analysis_dir=None):
         exec(compile(code, f"{key} (read by figure_lib.py)", "exec"), G)
     G["LOG"] = str(pathlib.Path(scratch, "logs")); os.makedirs(G["LOG"], exist_ok=True)   # fig2 writes a json there
     # fig7 (Supplementary Fig. 9) reads the fitted line of the simulations from the project's logs: copy it into the scratch logs
-    pathlib.Path(G["LOG"], "simulations.json").write_bytes(pathlib.Path("thresholds_nhb/logs/simulations.json").read_bytes())
+    pathlib.Path(G["LOG"], "simulations.json").write_bytes(pathlib.Path("thresholds/logs/simulations.json").read_bytes())
     G["FIG"] = str(pathlib.Path(scratch, "draft")); os.makedirs(G["FIG"], exist_ok=True)
     G["CAPTURED"] = {}
     def finish(fig, name, final_w=7.2):

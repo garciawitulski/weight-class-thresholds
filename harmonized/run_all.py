@@ -1,12 +1,12 @@
 # run_all.py: reproduces the harmonised analysis, its result files, tables and figures. Run from the root of the repository, after the
-# frozen analysis (python3 thresholds_nhb/code/run_all.py), which writes the data and tables that the harmonised analysis reads:
+# frozen analysis (python3 thresholds/code/run_all.py), which writes the data and tables that the harmonised analysis reads:
 #     python3 harmonized/run_all.py                 all steps, in order
 #     python3 harmonized/run_all.py ext h01 h12     selected steps (by the label that opens each line of STEPS)
 # Each step runs in its own Python process, so no state passes between steps. The step "ext" runs the frozen extension scripts
-# 23 to 26 and 16c on the frozen data (they write thresholds_nhb/data/lifts.csv.gz and the aud_, het_ and prf_ tables that the
+# 23 to 26 and 16c on the frozen data (they write thresholds/data/lifts.csv.gz and the aud_, het_ and prf_ tables that the
 # harmonised steps read or copy). The other steps write only under harmonized/.
 import os, subprocess, sys, time
-assert os.path.isdir("thresholds_nhb") and os.path.isdir("harmonized"), "run from the root of the repository"
+assert os.path.isdir("thresholds") and os.path.isdir("harmonized"), "run from the root of the repository"
 EXT = ["23_lifts.py", "24_heterogeneity.py", "25_performance.py", "26_weighin_audit.py", "16c_tables_ext.py"]
 STEPS = [
     ("ext", None, None),
@@ -38,7 +38,7 @@ STEPS = [
 sel = sys.argv[1:]
 for label, script, pre in STEPS:
     if sel and label not in sel: continue
-    jobs = [("thresholds_nhb/code/" + e, None) for e in EXT] if label == "ext" else [("harmonized/code/" + script, pre)]
+    jobs = [("thresholds/code/" + e, None) for e in EXT] if label == "ext" else [("harmonized/code/" + script, pre)]
     for path, pre_ in jobs:
         code = (pre_ + "\n" if pre_ else "") + f"exec(open({path!r}).read())"
         t = time.time(); r = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)

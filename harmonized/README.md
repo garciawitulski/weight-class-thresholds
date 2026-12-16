@@ -9,11 +9,11 @@ python3 harmonized/run_all.py h06
 python3 harmonized/run_all.py tables figures
 ```
 
-The [driver](run_all.py) uses the cohorts prepared by [the first script](../thresholds_nhb/code/run_all.py). The analysis standardizes the 2025 weigh-ins to body mass without the competition costume and excludes athletes near the unchanged 52 kg limit from the main powerlifting estimates.
+The [driver](run_all.py) uses the cohorts prepared by [the first script](../thresholds/code/run_all.py). The analysis standardizes the 2025 weigh-ins to body mass without the competition costume and excludes athletes near the unchanged 52 kg limit from the main powerlifting estimates.
 
 | Step | Script | What it does | Writes |
 |---|---|---|---|
-| `ext` | [Extension scripts](../thresholds_nhb/code) | Build the lift records, subgroup estimates, performance measures and weigh-in checks. | `thresholds_nhb/data/lifts.csv.gz`, `tables/aud_*`, `het_*`, `prf_*`, `tables/tex/s_*` |
+| `ext` | [Extension scripts](../thresholds/code) | Build the lift records, subgroup estimates, performance measures and weigh-in checks. | `thresholds/data/lifts.csv.gz`, `tables/aud_*`, `het_*`, `prf_*`, `tables/tex/s_*` |
 | `h01` | [h01_harmonize.py](code/h01_harmonize.py) | Put weigh-ins on a common basis and rebuild each cohort. | `work/h_main/data/`, `results/h01_check.json` |
 | `h02` | [h02_rerun_frozen.py](code/h02_rerun_frozen.py) | Estimate the main effects, event studies, mechanisms and sensitivity checks. | `work/h_main/tables/` |
 | `h07` | [h07_performance_audit.py](code/h07_performance_audit.py) | Estimate effects on performance and time to the first competition. | `results/h07_iv.csv`, `h07_timing.csv` |
@@ -41,5 +41,5 @@ The [driver](run_all.py) uses the cohorts prepared by [the first script](../thre
 - Use the [index](CORRESPONDENCE.md) to locate each [table](tables) or [figure](figures) by its number in the paper. The files `tab1_reforms.tex` and `tab7_performance.tex` correspond to Tables B.1 and B.67 in the Online Appendix.
 - [Results](results) and [cohort estimates](work/h_main/tables) contain the inputs for the tables and figures. The [source list](tables/sources.json) links tables to estimates.
 - Figures use Liberation Sans when available, then Arial or DejaVu Sans. For the original typography, install Liberation Sans before running the figure scripts.
-- The [2026 prediction protocol](../thresholds_nhb/docs/prediction_protocol.md) describes the validation sample. Rerunning the model updates the timestamp in `freeze.json`. The [original record](../thresholds_nhb/logs/freeze_original_2026-12-11T134109Z.json) preserves the timestamp and file checksum.
+- The [2026 prediction protocol](../thresholds/docs/prediction_protocol.md) describes the validation sample. Rerunning the model updates the timestamp in `freeze.json`. The [prediction record](../thresholds/logs/prediction_record_2026-12-11.json) lists the original timestamp and checksums. The [archived analysis](https://github.com/garciawitulski/weight-class-thresholds/tree/b4444b95fe77a2bdcccf0cb0191aba12d1133717) preserves the files as recorded.
 - Files in `work/h_main/data/` contain athlete identifiers. Keep them private.

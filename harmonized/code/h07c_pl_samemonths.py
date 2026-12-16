@@ -1,6 +1,6 @@
 # h07c_pl_samemonths.py: diagnostic of the same-months powerlifting contrast, the federations that adopted the 2011 classes against
 # USA Powerlifting, which kept the old classes, in the same months. Doubly robust estimate (AIPW, single cross-fitting split of the
-# main analysis), difference in means and counts, on the frozen episode files (thresholds_nhb/data/pl/ep, read only) and on the
+# main analysis), difference in means and counts, on the frozen episode files (thresholds/data/pl/ep, read only) and on the
 # harmonised ones (harmonized/work/h_main/data/pl/ep, written by h10_powerlifting.py), at 120 and 365 days.
 # Output: harmonized/results/h07c_pl_samemonths_diag.csv
 import os

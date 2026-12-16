@@ -1,3 +1,7 @@
 .cache/
 __pycache__/
 *.pyc
+thresholds*/code/cache/
+harmonized/cache/
+thresholds*/data/
+harmonized/work/*/data/

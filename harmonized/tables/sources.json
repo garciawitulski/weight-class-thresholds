@@ -1,7 +1,7 @@
 {
  "tab1_reforms": [
-  "thresholds_nhb/code/00_config.py",
-  "thresholds_nhb/docs/reform_dates.md",
+  "thresholds/code/00_config.py",
+  "thresholds/docs/reform_dates.md",
   "c1_cohorts.csv (harmonised run)",
   "v0_cohorts_2026.csv",
   "harmonized/work/h_main/data/pl/episodes_pl.csv",

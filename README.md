@@ -10,7 +10,7 @@ This branch includes the prediction models and the supplementary analyses. Use P
 
 ```sh
 python3 -m pip install -r requirements.txt
-python3 thresholds_nhb/code/run_all.py
+python3 thresholds/code/run_all.py
 python3 harmonized/run_all.py
 ```
 
@@ -22,4 +22,4 @@ To redraw the figures from the saved estimates, install the packages above and r
 python3 harmonized/run_all.py figures
 ```
 
-The [guide](harmonized/README.md) lists the individual steps. The repository includes the [de-identified OpenPowerlifting extract](thresholds_nhb/data/raw/ipf_2006_2013.csv.gz), [reform dates](thresholds_nhb/docs/reform_dates.md) and [prediction protocol](thresholds_nhb/docs/prediction_protocol.md). Keep locally generated athlete records private.
+The [guide](harmonized/README.md) lists the individual steps. The repository includes the [de-identified OpenPowerlifting extract](thresholds/data/raw/ipf_2006_2013.csv.gz), [reform dates](thresholds/docs/reform_dates.md) and [prediction protocol](thresholds/docs/prediction_protocol.md). Keep locally generated athlete records private.

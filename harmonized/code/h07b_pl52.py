@@ -1,6 +1,6 @@
 # h07b_pl52.py: audit of the women's 52 kg limit, which the IPF kept in 2011, in the published (frozen) powerlifting estimates.
 # h07_performance_audit.py ran this check while h10_powerlifting.py was rewriting the harmonised episode files, so its 52 kg rows
-# read the revised files; this script repeats the check on the frozen episode files (thresholds_nhb/data/pl/ep, read only), which are
+# read the revised files; this script repeats the check on the frozen episode files (thresholds/data/pl/ep, read only), which are
 # the files behind the published estimate. Output: harmonized/results/h07_powerlifting52.csv (replaces the rows written by h07).
 import os
 exec(open("harmonized/code/common.py").read())

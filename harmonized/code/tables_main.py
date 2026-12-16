@@ -97,7 +97,7 @@ t1_notes = ("Upper limits of the classes, in kg, men; women, with an open class 
             "and from 17 March 2025 it deducted 250 g from every athlete; national federations adopted these rules later (Section~\\ref{sec:measure}).")
 write("tab1_reforms", table("tab:reforms", "The weight-class reforms", ">{\\raggedright\\arraybackslash}p{3.0cm}" + 4 * ">{\\raggedright\\arraybackslash}p{2.95cm}",
       ["& Weightlifting 2018 & Weightlifting 2025 & Weightlifting 2026 & Powerlifting 2011 \\\\"], rows, t1_notes, size="\\scriptsize", tabcolsep="3pt"),
-      ["thresholds_nhb/code/00_config.py", "thresholds_nhb/docs/reform_dates.md", "c1_cohorts.csv (harmonised run)", "v0_cohorts_2026.csv",
+      ["thresholds/code/00_config.py", "thresholds/docs/reform_dates.md", "c1_cohorts.csv (harmonised run)", "v0_cohorts_2026.csv",
        "harmonized/work/h_main/data/pl/episodes_pl.csv", "aud_labels98.csv"])
 
 # ---------------------------------------------------------------- Table 2: descriptive statistics
