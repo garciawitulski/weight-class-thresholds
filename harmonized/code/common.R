@@ -4,8 +4,8 @@
 suppressPackageStartupMessages(library(data.table))
 invisible(Sys.setlocale("LC_COLLATE", "C")); setDTthreads(2)
 HROOT <- normalizePath("..")
-FCODE <- normalizePath(file.path(HROOT, "..", "thresholds_nhb", "code"))
-FDATA <- normalizePath(file.path(HROOT, "..", "thresholds_nhb", "data"))
+FCODE <- normalizePath(file.path(HROOT, "..", "thresholds", "code"))
+FDATA <- normalizePath(file.path(HROOT, "..", "thresholds", "data"))
 CACHE <- Sys.getenv("WCT_HCACHE", file.path(HROOT, "cache"))
 RES <- file.path(HROOT, "results")
 dir.create(CACHE, showWarnings = FALSE, recursive = TRUE); dir.create(RES, showWarnings = FALSE)
@@ -28,7 +28,7 @@ save_table <- function(tab, name, dir = RES) {
   message(name, "  ", nrow(tab))
 }
 
-# ---------------------------------------------------------------- scales, reforms and windows (thresholds_nhb/code/00_config.py)
+# ---------------------------------------------------------------- scales, reforms and windows (thresholds/code/00_config.py)
 SCALES <- list(S98pre = list(M = c(56, 62, 69, 77, 85, 94, 105), F = c(48, 53, 58, 63, 69, 75)),
                S98 = list(M = c(56, 62, 69, 77, 85, 94, 105), F = c(48, 53, 58, 63, 69, 75, 90)),
                S18 = list(M = c(55, 61, 67, 73, 81, 89, 96, 102, 109), F = c(45, 49, 55, 59, 64, 71, 76, 81, 87)),
@@ -77,7 +77,7 @@ harmonize <- function(p, c = 0.25, nat2023 = "2023-10-01", ded = DED_MAIN, censo
   if (censor == "drop") out[!drop] else out
 }
 
-# ---------------------------------------------------------------- episodes (thresholds_nhb/code/nhb_lib.py)
+# ---------------------------------------------------------------- episodes (thresholds/code/methods.py)
 episode_windows <- function(perf, fed, S, old, new, mode, H = H_DAYS, base_end = NULL, base_days = BASE_DAYS) {
   S <- as.IDate(S); be <- if (is.null(base_end)) S else as.IDate(base_end)
   fd <- fed; d <- perf[perf$fed == fd]
@@ -172,7 +172,7 @@ panel <- function(a, perf, days_before = 730, days_after = 540) {
   p[, `:=`(days = as.integer(date - S))][, `:=`(q = floor(days / 91.3125), below = 100 * as.numeric(fcoalesce(bw <= L_lo, FALSE)))]
   p
 }
-# episode registry: the definitions of thresholds_nhb/code/02_episodes.py, kept in thresholds_nhb/data/episodes.csv; counts recomputed
+# episode registry: the definitions of thresholds/code/02_episodes.py, kept in thresholds/data/episodes.csv; counts recomputed
 registry <- function() {
   e <- fread(file.path(FDATA, "episodes.csv"))[, .(id, fed, switch = as.IDate(switch), old, new, mode, role, H, outcomes)]
   e[, long := (grepl("_R18$", id) & fed != "UK") | id %in% paste0(c("US", "IWF", "AUS"), rep(c("_P2014_S18", "_P2016_S18"), each = 3))]
@@ -199,7 +199,7 @@ meta <- function(est, se) {
   list(fe = fe, fe_se = sqrt(1 / sum(w)), re = re, re_se = rs, re_lo = re - h, re_hi = re + h, tau = sqrt(t2),
        I2 = if (Q > 0) 100 * max(0, (Q - k + 1) / Q) else 0, Q = Q, k = k, p_re = 2 * pt(-abs(re / rs), if (k > 1) k - 1 else Inf))
 }
-# OLS with cluster-robust covariance (CR1), as cl_ols of nhb_lib.py: pseudo-inverse with NumPy's default tolerance
+# OLS with cluster-robust covariance (CR1), as cl_ols of methods.py: pseudo-inverse with NumPy's default tolerance
 pinv <- function(a) inv(a, max(dim(a)) * .Machine$double.eps)
 cl_ols <- function(y, X, cluster, w = NULL) {
   X <- as.matrix(X); storage.mode(X) <- "double"; y <- as.numeric(y); if (is.null(w)) w <- rep(1, length(y))
@@ -224,7 +224,7 @@ np_quantile <- function(x, q) { x <- sort(x[!is.na(x)]); n <- length(x)
     if (t >= 0.5) b - (b - a) * (1 - t) else a + (b - a) * t }) }
 qcut <- function(x, k, labels) as.character(cut(x, np_quantile(x, seq(0, 1, length.out = k + 1)), include.lowest = TRUE, labels = labels))
 
-# ---------------------------------------------------------------- event study (thresholds_nhb/code/04_eventstudy.py)
+# ---------------------------------------------------------------- event study (thresholds/code/04_eventstudy.py)
 P <- 120
 load_panel <- function(id) {
   p <- read_data(paste0("panel/", id, ".csv.gz")); a <- load_ep(id)
@@ -249,7 +249,7 @@ event_study <- function(p, groups = "near", ddd = FALSE, ref = -1) {
 FED_NAME <- c(US = "United States", IWF = "IWF international events", AUS = "Australia", UK = "United Kingdom", FFH = "France", CH = "Switzerland", IRE = "Ireland")
 scale_in_force <- function(fed, date) { d <- as.IDate(date); g <- function(R, def) { s <- REFORMS[[R]]$switch; as.IDate(if (fed %in% names(s)) s[[fed]] else def) }
   if (d >= g("R26", "2026-08-01")) "S26" else if (d >= g("R25", "2025-06-01")) "S25" else if (d >= g("R18", "2018-11-01")) "S18" else if (d >= as.IDate("2017-01-01")) "S98" else "S98pre" }
-# reform-year value against k years without a reform (thresholds_nhb/code/13_revision.py, design_ci)
+# reform-year value against k years without a reform (thresholds/code/13_revision.py, design_ci)
 design_ci <- function(rv, v) { k <- length(v); m <- mean(v); sdv <- sd(v); se <- sdv * sqrt(1 + 1 / k); t <- qt(.975, k - 1); e <- rv - m
   data.table(reform_year = rv, placebo_mean = m, placebo_sd = sdv, placebo_min = min(v), placebo_max = max(v), k = k, effect = e, se_design = se, lo = e - t * se, hi = e + t * se,
              p_t = 2 * pt(-abs(e / se), k - 1), p_rank = if (rv > max(v) || rv < min(v)) 1 / (k + 1) else NA_real_) }

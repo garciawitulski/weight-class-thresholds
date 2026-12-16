@@ -28,8 +28,8 @@
 The R scripts use the following saved inputs. The [full analysis](https://github.com/garciawitulski/weight-class-thresholds/tree/harmonized-analysis#readme) includes the code to generate them.
 
 - Table 5, row 8 uses the [gradient boosting estimates](reference/c3_estimators.csv).
-- Figure 4, panels b and c use [predictions by distance](../thresholds_nhb/tables/pl4_by_distance.csv), [calibration](../thresholds_nhb/tables/pl4_calibration.csv) and [model transfer results](../thresholds_nhb/tables/pl4_transport.csv) for powerlifting.
-- The 2026 analysis evaluates [predictions made before the outcomes were examined](../thresholds_nhb/data/pred_2026_frozen_noname.csv). Figure 5 uses [aggregate estimates](../thresholds_nhb/tables/v3_aggregates.csv) and [prediction scores](../thresholds_nhb/tables/v1_skill.csv). The [interval across reforms](reference/h08_reform_interval.csv) and [prediction metrics](reference/h08_metrics_down.csv) are also included.
+- Figure 4, panels b and c use [predictions by distance](../thresholds/tables/pl4_by_distance.csv), [calibration](../thresholds/tables/pl4_calibration.csv) and [model transfer results](../thresholds/tables/pl4_transport.csv) for powerlifting.
+- The 2026 analysis evaluates [predictions made before the outcomes were examined](../thresholds/data/pred_2026_frozen_noname.csv). Figure 5 uses [aggregate estimates](../thresholds/tables/v3_aggregates.csv) and [prediction scores](../thresholds/tables/v1_skill.csv). The [interval across reforms](reference/h08_reform_interval.csv) and [prediction metrics](reference/h08_metrics_down.csv) are also included.
 
 The original R run used R 4.6.2. If you already have a local copy of the data, set `OWL_REPO` to the OpenWeightlifting checkout used in the study or `OWL_HARMONIZED` to its harmonized export. The [driver](code/run.R) runs each step in a separate R session. The [last step](code/verify.R) checks the estimates against the included reference files and writes a [summary](results/verification.csv).
 
@@ -42,9 +42,9 @@ The original R run used R 4.6.2. If you already have a local copy of the data, s
 | Note | Topic |
 |---|---|
 | A.1 | A framework for body-mass responses to threshold-based incentives |
-| A.2 | [Reform dates, scales and sources](../thresholds_nhb/docs/reform_dates.md) |
+| A.2 | [Reform dates, scales and sources](../thresholds/docs/reform_dates.md) |
 | A.3 | Definitions used in the analyses of mechanisms |
-| A.4 | [Prediction protocol for the 2026 reform](../thresholds_nhb/docs/prediction_protocol.md) |
+| A.4 | [Prediction protocol for the 2026 reform](../thresholds/docs/prediction_protocol.md) |
 | A.5 | Order of the prediction exercise, deviations and exploratory analyses |
 | A.6 | Measurement of body mass and audits of the records |
 | A.7 | Differences between athletes |

@@ -1,6 +1,6 @@
 # Prediction protocol for the 2026 weightlifting reform
 
-This is a reading copy of the [original protocol](https://github.com/garciawitulski/weight-class-thresholds/blob/b4444b95fe77/thresholds_nhb/docs/prediction_protocol.md). The prediction rules and the amendment in Section 10 were recorded before the follow-up outcomes were examined.
+This reading copy follows the protocol in the [original analysis](https://github.com/garciawitulski/weight-class-thresholds/tree/b4444b95fe77a2bdcccf0cb0191aba12d1133717). The prediction rules and the amendment in Section 10 were recorded before the follow-up outcomes were examined.
 
 The analysis uses [OpenWeightlifting](https://github.com/euanwm/OpenWeightlifting) competition results. The [reform chronology](reform_dates.md) gives the implementation dates for each federation.
 

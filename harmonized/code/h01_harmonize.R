@@ -1,7 +1,7 @@
 # h01_harmonize.R: weigh-in masses on a common basis (body mass without the costume) and every episode rebuilt on it.
 # Main basis: costume of 250 g, the 2023 rule at IWF events from 26 July 2023 and at national events from 1 October 2023, the 2025 rule
 # from the dates in DED_MAIN, records at the limit under the 2023 rule placed at the lower end of their interval.
-# Input: thresholds_nhb/code/cache/perf.csv.gz (import_wl.R). Outputs: harmonized/cache/h_main/{perf.csv.gz, episodes.csv, ep/, panel/},
+# Input: thresholds/code/cache/perf.csv.gz (import_wl.R). Outputs: harmonized/cache/h_main/{perf.csv.gz, episodes.csv, ep/, panel/},
 # harmonized/results/h01_check.json
 source("common.R")
 W0 <- file.path(CACHE, "h_main"); for (s in c("ep", "panel")) dir.create(file.path(W0, s), recursive = TRUE, showWarnings = FALSE)

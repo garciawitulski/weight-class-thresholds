@@ -34,6 +34,6 @@ Figures use Cairo and Liberation Sans. Set `WCT_FONT` to use another installed f
 
 ## Data
 
-The first full run uses Git to download the study version of [OpenWeightlifting](https://github.com/euanwm/OpenWeightlifting). The [de-identified OpenPowerlifting extract](thresholds_nhb/data/raw/ipf_2006_2013.csv.gz) and [2026 predictions](thresholds_nhb/data/pred_2026_frozen_noname.csv) are included.
+The first full run uses Git to download the study version of [OpenWeightlifting](https://github.com/euanwm/OpenWeightlifting). The [de-identified OpenPowerlifting extract](thresholds/data/raw/ipf_2006_2013.csv.gz) and [2026 predictions](thresholds/data/pred_2026_frozen_noname.csv) are included.
 
-Keep `harmonized/cache` and `thresholds_nhb/code/cache` private. Both contain athlete identifiers.
+Keep `harmonized/cache` and `thresholds/code/cache` private. Both contain athlete identifiers.

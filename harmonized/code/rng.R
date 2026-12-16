@@ -1,5 +1,5 @@
 # rng.R: NumPy's default generator (SeedSequence seeding of PCG64) in R, so that cross-fitting folds, bootstrap draws and simulation
-# draws are the same as in the original analysis. Integer draws use the 32-bit halves of each 64-bit output (thresholds_nhb/code/core.R,
+# draws are the same as in the original analysis. Integer draws use the 32-bit halves of each 64-bit output (thresholds/code/core.R,
 # pcg32); uniform doubles come from dqrng's PCG64 set to the same state.
 suppressPackageStartupMessages(library(gmp))
 source("pcg64.R")

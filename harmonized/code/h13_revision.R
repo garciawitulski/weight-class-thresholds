@@ -142,7 +142,7 @@ for (R in c("R18", "R25")) {
 r8 <- rbindlist(rows); r8[, q_bh := p.adjust(p, "BH")]; save_table(r8, "r8_subgroup_contrasts")
 writeLines(jsonlite::toJSON(OUT, auto_unbox = TRUE, pretty = TRUE, digits = NA), file.path(RES, "revision.json"))
 # r1_quoted: for each statistic, the wider of the two intervals that treat the reform year as one draw (common years or federation-level
-# years), as quoted in the text (thresholds_nhb/code/16_tables.py)
+# years), as quoted in the text (thresholds/code/16_tables.py)
 r1 <- fread(file.path(RES, "r1_design_inference.csv"))
 SL <- c("near", "diff", "whole_near", "up_near", "dmass", "changed2", "loss2", "gain2", "at_old", "at_new")
 q <- list()

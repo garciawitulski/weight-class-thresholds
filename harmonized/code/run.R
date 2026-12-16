@@ -13,7 +13,7 @@ steps <- c("import", "h10_powerlifting", "h01_harmonize", "h00_build_log", "h02_
            "h17_descriptives", "h08_validation", "tables_main", "figures_main", "verify")
 if (length(args)) { if (!all(args %in% steps)) stop("Unknown step: ", paste(setdiff(args, steps), collapse = ", ")); steps <- steps[steps %in% args] }
 rscript <- file.path(R.home("bin"), if (.Platform$OS.type == "windows") "Rscript.exe" else "Rscript")
-fcode <- normalizePath(file.path("..", "..", "thresholds_nhb", "code"))
+fcode <- normalizePath(file.path("..", "..", "thresholds", "code"))
 in_fcode <- function(script) { old <- setwd(fcode); on.exit(setwd(old)); system2(rscript, c("--vanilla", script)) }
 import <- function() {
   have <- file.exists(file.path(fcode, "cache", c("perf.csv.gz", "lifts.csv.gz", "owl_harmonized.csv.gz")))

@@ -1,4 +1,4 @@
-# Build the 2011 IPF cohorts from thresholds_nhb/data/raw/ipf_2006_2013.csv.gz.
+# Build the 2011 IPF cohorts from thresholds/data/raw/ipf_2006_2013.csv.gz.
 # The women's 52 kg limit stayed in place. Exclude athletes next to a retained
 # limit from the causal estimates. Save the pl1–pl3 and pl5 results.
 source("common.R")

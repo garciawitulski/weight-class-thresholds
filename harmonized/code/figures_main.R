@@ -1,10 +1,10 @@
 # Draw Figures 1–5 from harmonized/results and save the PDFs in harmonized/figures.
 # Figure 4 (b, c) and Figure 5 (a, c, d) also use the model transfer results,
-# prediction intervals and scores in thresholds_nhb/tables. See the input list in
+# prediction intervals and scores in thresholds/tables. See the input list in
 # harmonized/CORRESPONDENCE.md. Set WCT_FONT to override Liberation Sans.
 source("common.R")
 FIG <- file.path(HROOT, "figures"); dir.create(FIG, showWarnings = FALSE)
-ARCH <- normalizePath(file.path(HROOT, "..", "thresholds_nhb", "tables"))
+ARCH <- normalizePath(file.path(HROOT, "..", "thresholds", "tables"))
 Rt <- function(f) fread(file.path(RES, paste0(f, ".csv"))); At <- function(f) fread(file.path(ARCH, paste0(f, ".csv")))
 FONT <- Sys.getenv("WCT_FONT", "Liberation Sans")
 # a UTF-8 character type, so that the en dashes and minus signs of the labels are drawn as such

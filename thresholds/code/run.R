@@ -1,4 +1,4 @@
-# Run from thresholds_nhb/code. Each module has a fresh R session.
+# Run from thresholds/code. Each module has a fresh R session.
 args <- commandArgs(trailingOnly=TRUE)
 stopifnot(dir.exists("../data"),dir.exists("../tables"))
 deps <- c("data.table","gmp","R.utils","jsonlite","digest")
