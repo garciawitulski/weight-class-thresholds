@@ -1,7 +1,6 @@
-# h10_powerlifting.R: the 2011 reform of the IPF weight classes (thresholds_nhb/code/11_powerlifting.py), with the women's 52 kg limit,
-# which the IPF kept, treated as a kept limit: athletes whose lower or upper limit is a limit of the old set are labelled "kept limit"
-# and leave the causal estimates (harmonized/code/h10_powerlifting.py of the Python branch). Input: the de-identified extract
-# thresholds_nhb/data/raw/ipf_2006_2013.csv.gz. Outputs: harmonized/cache/h_main/pl/, results pl1-pl3, pl5.
+# Build the 2011 IPF cohorts from thresholds_nhb/data/raw/ipf_2006_2013.csv.gz.
+# The women's 52 kg limit stayed in place. Exclude athletes next to a retained
+# limit from the causal estimates. Save the pl1–pl3 and pl5 results.
 source("common.R")
 r <- fread(file.path(FDATA, "raw", "ipf_2006_2013.csv.gz"), na.strings = c("", "NA"))
 r <- r[Event == "SBD"][, `:=`(date = as.IDate(Date), bw = suppressWarnings(as.numeric(BodyweightKg)), tot = fcoalesce(suppressWarnings(as.numeric(TotalKg)), 0), sex = Sex)]

@@ -1,6 +1,7 @@
-# h05_mechanisms.R: tests of the predictions of the choice framework on the harmonized records (thresholds_nhb/code/05_mechanisms.py):
-# asymmetry (m1), path dependence at removed limits (m2), speed (m3), prior position and the two distances (m4), incentive intensity (m5),
-# mean change against individual reorganization (m6) and bunching over time (m7).
+# Test the predictions of the choice model.
+# The analyses cover asymmetry (m1), removed limits (m2), speed of adjustment (m3),
+# prior position and distances (m4), incentives (m5), mean and individual changes (m6)
+# and bunching over time (m7).
 source("common.R")
 fdum <- function(a) grep("^fed_", names(a), value = TRUE)
 eff <- function(d, y, X, scale = 100) { r <- att(d, y, X, pct = character(0))

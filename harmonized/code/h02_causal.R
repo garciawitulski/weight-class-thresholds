@@ -1,7 +1,7 @@
-# h02_causal.R: causal estimates for the 2018 and 2025 reforms on the harmonized records (thresholds_nhb/code/03_causal.py):
-# cohorts (c1), specification ladder (c2), estimators (c3), response by distance and by federation (c4), outcomes (c5),
-# participation and Lee bounds (c6), baseline closed at the announcement (c7) and persons in several federations (c8).
-# The gradient-boosting estimator of c3 is not refitted: its row is read from the archived result (harmonized/reference).
+# Estimate responses to the 2018 and 2025 reforms.
+# The files cover cohorts (c1), specifications (c2), estimators (c3), distance and federation (c4),
+# outcomes (c5), participation and Lee bounds (c6), the announcement cutoff (c7) and athletes
+# in multiple federations (c8). The gradient boosting row in c3 comes from harmonized/reference.
 source("common.R"); source("rng.R")
 reforms <- c("R18", "R25")
 ret_pool <- function(ref) pool(ref)[returned == 1]

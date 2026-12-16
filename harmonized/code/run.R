@@ -1,10 +1,9 @@
-# run.R: runs the R replication of the paper from the public data to the tables, figures and checks. Run from harmonized/code:
-#   Rscript run.R                 every step, in order
-#   Rscript run.R h06_bunching    one or more steps by name
-# Each step runs in a fresh R session. The first step builds the cleaned OpenWeightlifting files in thresholds_nhb/code/cache with
-# thresholds_nhb/code/import_wl.R: from OWL_HARMONIZED (a harmonized export), OWL_REPO (a local checkout at the study revision) or, if
-# neither is set, a clone of https://github.com/euanwm/OpenWeightlifting checked out at revision 46bff62fcb2e. The second step builds the
-# 2026 cohort with thresholds_nhb/code/prepare_wl.R. Files in the two cache folders carry name keys: keep them private.
+# Run from harmonized/code. Each step starts a fresh R session.
+#   Rscript run.R                 Run all steps.
+#   Rscript run.R h06_bunching    Run one step after its inputs are ready.
+# For local data, set OWL_HARMONIZED to the export or OWL_REPO to the study checkout.
+# Otherwise the import downloads the study revision of OpenWeightlifting.
+# Both cache directories contain athlete identifiers. Keep them private.
 args <- commandArgs(trailingOnly = TRUE)
 deps <- c("data.table", "gmp", "R.utils", "jsonlite", "digest", "stringi", "dqrng")
 missing <- deps[!vapply(deps, requireNamespace, logical(1), quietly = TRUE)]

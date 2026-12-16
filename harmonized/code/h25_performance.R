@@ -1,10 +1,9 @@
-# h25_performance.R: competitive performance of athletes near and far from a new lower limit (thresholds_nhb/code/25_performance.py run on
-# the harmonized records, as in harmonized/code/h07_performance_audit.py of the Python branch). Lifts and attempts come from the
-# OpenWeightlifting results files (thresholds_nhb/code/import_wl.R); the Sinclair coefficient and the total over body mass^(2/3) use the
-# harmonized body mass. Performance at baseline and follow-up is the median over an athlete's competitions in each window; percentage
-# changes are winsorized at the 1st and 99th percentiles of each reform.
-# Outputs: harmonized/results/prf_nearfar.csv (AIPW effects near and far from a new limit and their difference, median over five
-# cross-fitting splits) and h07_iv.csv (reduced form, first stage and two-stage least squares, with the AIPW near-far contrasts).
+# Compare performance near and far from a new lower limit using OpenWeightlifting attempts.
+# Use adjusted body mass for the Sinclair coefficient and total divided by body mass^(2/3).
+# Take each athlete's median performance in each window and winsorize percentage changes
+# at the 1st and 99th percentiles within each reform.
+# Save the median AIPW contrasts over five splits in prf_nearfar.csv and the reduced form,
+# first stage and two-stage least squares estimates in h07_iv.csv.
 source("common.R")
 source(file.path(FCODE, "date_order.R"))
 source(file.path(FCODE, "windows.R"))                     # windows(), sinclair() and the dates of the 250 g deduction (episodes: harmonized registry)

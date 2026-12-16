@@ -1,7 +1,7 @@
-# h14_dependence.R: inference for the pooled same-month comparisons when the designs share athletes (harmonized/code/
-# h14_samemonths_dependence.py of the Python branch): 200 bootstrap samples of persons over the union of each reform's designs, every
-# design re-estimated in each draw, and the standard error of the inverse-variance-weighted pooled estimate from the bootstrap covariance.
-# Bootstrap draws follow numpy.random.default_rng(2026).choice. Output: harmonized/results/h14_samemonths_dependence.csv
+# Account for athletes shared across same-month comparisons within each reform.
+# Resample individuals from the union of the samples and refit every design in each
+# of 200 draws (seed 2026). Use the bootstrap covariance to calculate the standard
+# error of the inverse-variance-weighted pooled estimate. Save h14_samemonths_dependence.csv.
 source("common.R"); source("rng.R")
 src <- new.env(); sys.source("h04_identification_lib.R", envir = src)
 designs <- readRDS(file.path(CACHE, "h_main", "h04_designs.rds"))

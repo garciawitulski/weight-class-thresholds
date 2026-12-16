@@ -1,7 +1,7 @@
-# h05_selection.R: selection into competing again (harmonized/code/h05_selection.py, h12_selection_distribution.py and
-# h15_windows_2026announcement.py of the Python branch). Among the whole near cohort the design identifies the effect on competing again
-# and on the joint outcome; among returners, the contrast of the main analysis. Lee bounds, pooled and within cells. Follow-up windows of
-# 60 to 240 days, and the 2025 windows ended before the announcement of the 2026 limits.
+# Estimate participation and the joint outcome for all athletes near a new limit.
+# Compare cohorts among returners and calculate Lee bounds overall and within cells.
+# Use 60–240 day windows and repeat the 2025 analysis with follow-up ending before
+# the announcement of the 2026 limits.
 source("common.R")
 perf <- read_data("perf.csv.gz")[date < BLIND_FROM]
 fdum <- function(a) grep("^fed_", names(a), value = TRUE)

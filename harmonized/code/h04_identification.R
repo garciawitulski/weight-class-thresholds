@@ -1,6 +1,6 @@
-# h04_identification.R: identification checks on the harmonized records (harmonized/code/h04_identification.py of the Python branch):
-# (A) the change of the tie-break rule in 2017, (B) comparisons within the same calendar months, (C) overlap of the cohorts and
-# (D) inference with few reforms. Outputs: harmonized/results/h04_*.csv; the same-month designs go to the cache for h14_dependence.R.
+# Check the 2017 tie-break change, comparisons within calendar months,
+# cohort overlap and inference with few reforms. Save the same-month
+# samples for h14_dependence.R and write estimates to harmonized/results/h04_*.csv.
 source("common.R")
 perf <- read_data("perf.csv.gz")[date < BLIND_FROM]
 adddum <- function(a) { for (f in sort(unique(a$fed))) set(a, j = paste0("fed_", f), value = as.numeric(a$fed == f)); a }

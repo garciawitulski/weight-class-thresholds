@@ -1,6 +1,6 @@
-# h03_variants.R: the 2025 estimates under alternative assumptions on the weigh-in rules (costume mass, dates at which national federations
-# adopted the 2023 and 2025 rules, records at the class limit under the 2023 rule), with the cohorts rebuilt from the adjusted records
-# (harmonized/code/h03_harmonization_variants.py of the Python branch). Output: harmonized/results/h03_harmonization_variants.csv
+# Rebuild the cohorts and re-estimate the 2025 response under alternative assumptions
+# about costume mass, national adoption dates and weigh-ins at the class limit.
+# Write the estimates to harmonized/results/h03_harmonization_variants.csv.
 source("common.R")
 perf0 <- fread(file.path(FCODE, "cache", "perf.csv.gz"), na.strings = c("", "NA"))[date < BLIND_FROM]
 reg <- registry()

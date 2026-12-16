@@ -1,6 +1,7 @@
-# h13_revision.R: analyses added after the internal review (thresholds_nhb/code/13_revision.py), on the harmonized records: design-based
-# inference (r1), three reference situations (r2), the men's 98 kg limit (r3), participation (r4), men's placebo years (r5), event study with
-# the reference period before the announcement (r6), history test (r7) and subgroup contrasts (r8).
+# Additional checks on the harmonized sample.
+# These cover design-based inference (r1), types of limits (r2), the men's 98 kg limit (r3),
+# participation (r4), placebo years for men (r5), a pre-announcement reference period (r6),
+# prior experience with restored limits (r7) and subgroup contrasts (r8).
 source("common.R")
 perf <- read_data("perf.csv.gz")[date < BLIND_FROM]; reg <- registry(); OUT <- list()
 year_stats <- function(a) { i <- a[edge == "interior"]; r <- i[returned == 1]; n <- r[dL < 3]; f <- r[dL >= 5]; u <- r[dU < 3]

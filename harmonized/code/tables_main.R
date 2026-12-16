@@ -1,9 +1,5 @@
-# tables_main.R: Tables 1 to 6 of the main text, written as LaTeX from the result files of the R replication (harmonized/results).
-# No estimate is typed by hand: every number is read from a CSV, and the sources of each table are written to harmonized/tables/sources.json.
-# File names keep the numbering of the Python branch (harmonized/code/tables_main.py): tab2_descriptives (Table 1), tab3_main (Table 2),
-# tab5_choice (Table 3), tab4_selection (Table 4), tab8_robustness (Table 5) and tab6_heterogeneity (Table 6). The layout, notes and
-# rounding are those of the Python tables; two captions and one note describe the estimate among athletes who competed again as a
-# contrast between cohorts, as the main text does.
+# Write Tables 1–6 as LaTeX files in harmonized/tables.
+# sources.json lists the input files. See harmonized/CORRESPONDENCE.md for table numbers.
 source("common.R")
 OUT <- file.path(HROOT, "tables"); dir.create(OUT, showWarnings = FALSE)
 Rt <- function(f) fread(file.path(RES, paste0(f, ".csv")))

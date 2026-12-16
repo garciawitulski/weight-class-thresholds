@@ -1,8 +1,5 @@
-# h00_build_log.R: the record of the cleaning of the OpenWeightlifting records (thresholds_nhb/code/01_build.py): records remaining after
-# each cleaning step, by federation, and the counts of name keys, persons, performances and athletes. It repeats, step by step and in the
-# order of the original build, the cleaning that thresholds_nhb/code/import_wl.R applies, and checks that it ends with the same records.
-# Input: thresholds_nhb/code/cache/owl_harmonized.csv.gz and perf.csv.gz (import_wl.R). Outputs: harmonized/results/cleaning_flow.csv,
-# build.json, h16_counts.json.
+# Count records by federation after each cleaning step and check the final sample against import_wl.R.
+# Write cleaning_flow.csv, build.json and h16_counts.json in harmonized/results.
 source("common.R")
 FEDS <- c("US", "IWF", "AUS", "UK", "FFH", "CH", "IRE")
 raw <- fread(file.path(FCODE, "cache", "owl_harmonized.csv.gz"), colClasses = "character", na.strings = NULL, encoding = "UTF-8")

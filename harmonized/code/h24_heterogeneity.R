@@ -1,7 +1,7 @@
-# h24_heterogeneity.R: differences between athletes in the response to new limits (thresholds_nhb/code/24_heterogeneity.py), on the harmonized
-# records and the revised powerlifting files: subgroup estimates (median over five cross-fitting splits), Wald tests of equality, joint tests
-# of interaction terms, and the Benjamini-Hochberg and Holm corrections over the family of tests.
-# Outputs: harmonized/results/het_subgroups.csv, het_tests.csv, het_age_outcomes.csv, heterogeneity.json
+# Estimate subgroup responses as the median over five cross-fitting splits.
+# Use Wald tests of equality and joint tests of interactions. Adjust for multiple
+# testing with the Benjamini-Hochberg and Holm procedures.
+# Save het_subgroups.csv, het_tests.csv, het_age_outcomes.csv and heterogeneity.json.
 source("common.R")
 fdum <- function(a) sprintf("fed_%s", sort(unique(a$fed))[-1])
 nzfd <- function(d) Filter(function(c) c %in% names(d) && sd(d[[c]]) > 0, fdum(d))

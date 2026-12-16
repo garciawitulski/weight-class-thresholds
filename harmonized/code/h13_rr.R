@@ -1,7 +1,8 @@
-# h13_rr.R: sensitivity of the event study to violations of parallel trends (relative-magnitudes restriction of Rambachan and Roth 2023),
-# with the reference period before the announcement of each reform (harmonized/code/h13_rr_preannouncement.py of the Python branch):
-# identified set beta_0 -/+ k M max|D_j| and a conservative projection confidence limit from a sup-t band (200,000 draws, NumPy seed 11).
-# Output: harmonized/results/h13_rr_preannouncement.csv
+# Assess sensitivity to violations of parallel trends using Rambachan and Roth (2023).
+# Use the pre-announcement reference period and the relative-magnitude restriction.
+# For the set beta_0 +/- k M max|D_j|, derive a conservative confidence limit
+# from a sup-t band with 200,000 draws and seed 11.
+# Save h13_rr_preannouncement.csv in harmonized/results.
 source("common.R"); source("rng.R")
 rr <- function(b, V, ref, Ms = c(0.5, 1.0, 1.5, 2.0), draws = 200000, seed = 11) {
   per <- as.numeric(names(b)); pre <- sort(per[per < ref]); sq <- c(pre, ref); idx <- per

@@ -1,7 +1,6 @@
-# h17_descriptives.R: summary statistics of the reform and comparison cohorts (main Table 1; harmonized/code/descriptives.py of the
-# Python branch), from the cohort files of the harmonized run (2025 masses without the costume; powerlifting without the athletes next
-# to the kept women's 52 kg limit). Population: athletes whose baseline mass has a limit of the new set below and above it ("interior").
-# Output: harmonized/results/t2_descriptives.csv
+# Table 1. Summarize athletes with a new limit above and below their baseline mass.
+# Use adjusted 2025 weigh-ins and exclude powerlifters next to the unchanged women's
+# 52 kg limit. Save the cohort summaries to harmonized/results/t2_descriptives.csv.
 source("common.R")
 PAIRS_T <- c(PAIRS, list(PL11 = list(c("PL_IPF11_R2011_h120", "PL_IPF11_P2009_h120"))))
 rd <- function(id) read_data(paste0(if (startsWith(id, "PL_")) "pl/ep/" else "ep/", id, ".csv.gz"))

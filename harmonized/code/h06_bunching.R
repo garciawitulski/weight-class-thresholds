@@ -1,11 +1,11 @@
-# h06_bunching.R: bunching at removed, new and retained limits estimated against a counterfactual density (harmonized/code/h06_bunching.py
-# of the Python branch). Weigh-ins of each sex are counted in 0.5-kg bins of body mass (bin k covers ((k-1)/2, k/2] kg). The counterfactual
-# density is a cubic spline in mass (knots every 4 kg) fitted to the bins outside every limit's bunching window (L - w, L] and outside the
-# 1 kg above every limit, for all limits of the outgoing and the incoming scale at once. Excess mass at a limit is the observed minus the
-# fitted count in its window; for each type of limit and period, b = sum of excess / sum of fitted counts in the windows. Intervals from
-# Poisson bootstrap draws over athletes (300 draws; 100 for the quarters and the sensitivity checks), one NumPy-compatible stream with
-# seed 20261212 consumed in the order of the Python script, so the draws and the intervals are those of the Python run.
-# Outputs: harmonized/results/h06_bunching.csv, h06_bunching_quarters.csv, h06_bunching_sens.csv, h06_contamination.csv
+# Estimate excess mass at removed, new and retained limits by sex.
+# Count weigh-ins in half-kilogram bins open on the left and closed on the right.
+# Fit a cubic spline with knots every 4 kg, excluding (L - w, L] and the next 1 kg
+# above each old or new limit L. Divide the sum of excess counts by the sum of
+# fitted counts in the windows for each limit type and period.
+# Use a Poisson bootstrap over athletes with seed 20261212 and 300 draws
+# (100 for quarterly estimates and sensitivity checks). Preserve the order of draws.
+# Save h06_bunching.csv, h06_bunching_quarters.csv, h06_bunching_sens.csv and h06_contamination.csv.
 source("common.R")
 source("rng.R")
 library(splines)

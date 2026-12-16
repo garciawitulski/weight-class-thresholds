@@ -1,6 +1,6 @@
-# h07_audits.R: audits of the weigh-in records (thresholds_nhb/code/26_weighin_audit.py, parts 1, 2 and 4, on the recorded masses) and,
-# on the harmonized records, the main effect without athletes whose records suggest a linkage or recording problem (harmonized/code/
-# h07d_cleaning.py) or who have a record from a results file that gives the class limit as body mass (h11_limitfiles.py).
+# Check recorded weigh-ins for possible linkage and recording errors.
+# Re-estimate the main effect after excluding athletes with suspect records
+# or entries in files that report the class limit as body mass.
 source("common.R")
 perf_rec <- fread(file.path(FCODE, "cache", "perf.csv.gz"), na.strings = c("", "NA"))          # recorded masses, every date
 # ---- (1) the men's 98 kg class announced in December 2024 and replaced by 94 kg

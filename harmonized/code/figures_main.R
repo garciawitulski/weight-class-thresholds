@@ -1,11 +1,7 @@
-# figures_main.R: Figures 1 to 5 of the main text, drawn with base R graphics from the result files of the R replication
-# (harmonized/results). The panels, data, labels and colours are those of the figures of the Python branch (harmonized/code/figures.py,
-# figure_lib.py and figure3.py); fonts, tick placement and spacing differ slightly. The transfer of the weightlifting models to powerlifting
-# (Figure 4, panels b and c) and the prediction intervals and skill scores of the 2026 check (Figure 5, panels a, c and d) come from
-# bootstrap refits of the prediction models, which this replication does not repeat: they are read from the archived results of the
-# frozen run in thresholds_nhb/tables (pl4_by_distance, pl4_calibration, pl4_transport, v3_aggregates, v1_skill), which the
-# harmonization does not change. Font: Liberation Sans (the glyph widths of Arial), or the family in the environment variable WCT_FONT.
-# Outputs: harmonized/figures/Figure1.pdf to Figure5.pdf
+# Draw Figures 1–5 from harmonized/results and save the PDFs in harmonized/figures.
+# Figure 4 (b, c) and Figure 5 (a, c, d) also use the model transfer results,
+# prediction intervals and scores in thresholds_nhb/tables. See the input list in
+# harmonized/CORRESPONDENCE.md. Set WCT_FONT to override Liberation Sans.
 source("common.R")
 FIG <- file.path(HROOT, "figures"); dir.create(FIG, showWarnings = FALSE)
 ARCH <- normalizePath(file.path(HROOT, "..", "thresholds_nhb", "tables"))

@@ -1,5 +1,5 @@
-# h04_eventstudy.R: event study with athlete fixed effects and relative-magnitude bounds (e1, e2), staggered adoption in 2025 (e3),
-# limits announced but not in force (e4) and years without a reform (e5), on the harmonized records (thresholds_nhb/code/04_eventstudy.py).
+# Estimate the event study with athlete fixed effects and relative-magnitude bounds (e1, e2).
+# Check staggered adoption in 2025 (e3), announced limits before adoption (e4) and placebo years (e5).
 source("common.R"); source("rng.R")
 rm_bounds <- function(b, V, post = 0, Ms = seq(0, 3, 0.25), draws = 20000, seed = 3) {
   per <- as.numeric(names(b)); pre <- names(b)[per < -1]; ord <- c(pre, as.character(post))
