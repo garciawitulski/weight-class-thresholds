@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
-# figure_lib.py: drawing code of the figures of the manuscript, redrawn from result tables with the drawing code of
-# thresholds_nhb/code/15_figures.py and 15b_figures_supp.py, which are only read; every file this script writes goes to --out and
-# --scratch. harmonized/code/figures.py runs it on the result tables of the harmonised run.
+# Figures for the manuscript and supplement. Run via harmonized/code/figures.py.
 #
 #   Figures drawn by this file (harmonized/code/figures.py gives each its number in the manuscript and supplement)
 #     Figure1  design of the study: (a) schematic of a reform, (b) reforms analyzed, (c) event study of the 2018 and 2025 reforms
@@ -17,17 +15,7 @@
 #     SupplementaryFigure4 to SupplementaryFigure9: figS1 to figS4 of 15b_figures_supp.py, the schematic figS5 (FIG_S5 below) and
 #              fig7 of 15_figures.py, with two labels put in American English (US_EDITS)
 #
-# Every figure is written as <name>.pdf (vector, TrueType fonts embedded), <name>.eps (vector, Type 42 fonts embedded) and
-# <name>.tif (RGB, LZW, 1000 dpi by default), all at the same width (190 mm by default).
-# Partial transparency is flattened against white before saving, because EPS has no transparency, so the three files match.
-#
-# Usage:
-#   python3 figure_lib.py --root <folder that holds thresholds_nhb> --out <figure folder> --fonts <folder with the font files>
-#                         [--family Arial] [--scratch <folder>] [--which main,supp] [--only Figure2,FigureS1] [--supp-out <folder>]
-#                         [--no-tiff] [--manifest <json>]
-# Supplementary figures are written as PDF only, to --supp-out if given.
-# With --family Arial the folder must hold arial.ttf, arialbd.ttf, ariali.ttf and arialbi.ttf; a run may use
-# --family "Liberation Sans", whose glyph widths are those of Arial, with the LiberationSans-*.ttf files.
+# Use --fonts to load a specific copy of Arial or Liberation Sans.
 import argparse, io, json, os, pathlib, sys
 
 
@@ -72,7 +60,14 @@ S2_EDITS = [("def fig3():", "def jfigS2():"),
             ('finish(fig, "Figure3")', 'finish(fig, "FigureS2")')]
 
 
-def setup(root, fonts, family, scratch):
+def default_font():
+    """Choose the first available typeface on this computer."""
+    from matplotlib import font_manager
+    installed = {font.name for font in font_manager.fontManager.ttflist}
+    return next(name for name in ("Liberation Sans", "Arial", "DejaVu Sans") if name in installed)
+
+
+def setup(root, fonts, family, scratch, analysis_dir=None):
     """Run the drawing code of the project in a namespace of its own, with the plain-matplotlib helpers, the given font and
     a finish() that hands the figure back instead of saving it. Returns the namespace."""
     import matplotlib
@@ -81,15 +76,16 @@ def setup(root, fonts, family, scratch):
     from matplotlib import font_manager
     os.chdir(root)
     pathlib.Path(scratch).mkdir(parents=True, exist_ok=True)
-    os.environ["CS_WORKDIR"] = str(pathlib.Path(scratch).absolute())          # 15_figures.py keeps its previews in $CS_WORKDIR/.cache
-    for f in FONT_FILES[family]:
-        font_manager.fontManager.addfont(os.path.join(fonts, f))
+    if fonts:
+        for f in FONT_FILES[family]:
+            font_manager.fontManager.addfont(os.path.join(fonts, f))
     src = pathlib.Path("thresholds_nhb/code/15_figures.py").read_text(encoding="utf-8")
-    i0 = src.index("import glob as _glob"); i1 = src.index('exec(open("thresholds_nhb/code/00_config.py").read())')
-    src = src[:i0] + 'import os, pathlib\nexec(open("thresholds_nhb/code/fig_fallback.py").read())\n' + src[i1:]
     src = src[:src.index("FUN = {")]                                           # no figure is drawn on loading
     G = {"__name__": "figures_namespace"}
     exec(compile(src, "15_figures.py (read by figure_lib.py)", "exec"), G)
+    if analysis_dir:
+        G["TAB"] = os.path.join(analysis_dir, "tables")
+        G["DATA"] = os.path.join(analysis_dir, "data")
     # FigureS2: fig3 of 15 without its panel a (the event study, drawn here as Figure 1c), with the other two panels
     # relettered and laid out again. The drawing code is taken from 15_figures.py and edited as text, so data and labels stay the same.
     i3 = src.index("def fig3():"); j3 = src.find("\ndef ", i3 + 10); f3 = src[i3:j3 if j3 > 0 else len(src)]
@@ -379,20 +375,21 @@ def save(fig, bbox, out, name, tiff_dpi, preview, scratch, tiff=True, eps=True):
     return files, px
 
 
-def main(argv=None):
+def main(argv=None, analysis_dir=None):
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--root", required=True); ap.add_argument("--out", required=True); ap.add_argument("--fonts", required=True)
-    ap.add_argument("--family", default="Arial", choices=sorted(FONT_FILES)); ap.add_argument("--scratch", default=None)
+    ap.add_argument("--root", required=True); ap.add_argument("--out", required=True); ap.add_argument("--fonts")
+    ap.add_argument("--family", choices=sorted(FONT_FILES)); ap.add_argument("--scratch", default=None)
     ap.add_argument("--which", default="main,supp"); ap.add_argument("--width-mm", type=float, default=190.0)
     ap.add_argument("--tiff-dpi", type=int, default=1000); ap.add_argument("--preview-dpi", type=int, default=150)
     ap.add_argument("--no-tiff", action="store_true"); ap.add_argument("--manifest", default=None); ap.add_argument("--supp-out", default=None)
     ap.add_argument("--only", default=None, help="comma-separated figure names, e.g. Figure2,FigureS1")
     a = ap.parse_args(argv)
     out = str(pathlib.Path(a.out).absolute()); scratch = str(pathlib.Path(a.scratch or os.path.join(a.out, "..", "_figure_scratch")).absolute())
-    fonts = str(pathlib.Path(a.fonts).absolute())
+    fonts = str(pathlib.Path(a.fonts).absolute()) if a.fonts else None
+    family = a.family or ("Arial" if fonts else default_font())
     supp_out = str(pathlib.Path(a.supp_out).absolute()) if a.supp_out else None      # resolved before setup() changes folder
     manifest = str(pathlib.Path(a.manifest).absolute()) if a.manifest else None
-    G = setup(a.root, fonts, a.family, scratch)
+    G = setup(a.root, fonts, family, scratch, analysis_dir)
     import matplotlib.pyplot as plt
     names = (MAIN if "main" in a.which else []) + (SUPP if "supp" in a.which else [])
     if a.only: names = [n for n in a.only.split(",") if n in MAIN + SUPP]

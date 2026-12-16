@@ -1,20 +1,10 @@
-# 15_figures.py: main figures (Figure1 to Figure7) from the result tables. Usage inside a cell:
-#   FIGS = ["1", "2", ...]  (optional; default all)   then exec this file.
-# Conventions: one vocabulary with the text ("moved down", "set of limits", "excess
-# ratio", "percentage points"), separate colours for the reform years and for losing or gaining mass, the event study referred to a
-# period before the announcement, open markers wherever the weighted comparison group is small, and simple benchmarks in Fig. 5.
-import glob as _glob, os, pathlib
-_plugins = os.environ.get("CS_PLUGINS") or (os.environ["CS_WORKDIR"].rpartition("/claude-science-work/")[0] if os.environ.get("CS_WORKDIR") else os.environ.get("HOME", "")) + "/.claude/plugins/synced/*"
-try:
-    _helper_files = [f for g in ("", "~g*") for f in _glob.glob(_plugins + "/claude-science" + g + "/skills/sci-core-figure-style/kernel.py") if os.path.isfile(f) and os.access(f, os.R_OK) and (_plugins == os.environ.get("CS_PLUGINS") or os.name == "posix" and all(not s.st_mode & (0o22 if s.st_gid else 2) and s.st_uid in (0, os.getuid()) for s in map(os.stat, [f, *list(pathlib.Path(f).parents)[:8]])))]
-    exec(pathlib.Path(max(_helper_files, key=os.path.getctime) if len({f.rpartition("/claude-science")[0] for f in _helper_files}) == 1 else "/helpers-not-found").read_text(encoding="utf-8"))
-except OSError:
-    exec(open("thresholds_nhb/code/fig_fallback.py").read())          # same sizes and frame with plain matplotlib; no layout checks
+# Figures 1–7 from the original analysis. Set FIGS to select specific figures.
+import os
+exec(open("thresholds_nhb/code/fig_fallback.py", encoding="utf-8").read())
 exec(open("thresholds_nhb/code/00_config.py").read())
 import json, matplotlib.pyplot as plt, matplotlib as mpl
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
-from PIL import Image
 apply_figure_style(sizes=(8, 7.5, 7))
 C18, C25, C26, CPL, GREY, LGREY, INK = "#0072B2", "#D55E00", "#009E73", "#AA4499", "#7a7a7a", "#c9c9c9", "#222222"
 LOSE, GAIN = "#7B4A12", "#C9A66B"            # losing and gaining mass: dark and light of one hue that no reform year uses
@@ -22,15 +12,7 @@ RLAB = {"R18": "2018 reform", "R25": "2025 reform"}; RCOL = {"R18": C18, "R25": 
 BL = ["0-1", "1-2", "2-3", "3-4", "4-5", "5-6", "6-8", "8+"]; BX = np.arange(len(BL)); BTICK = ["0–1", "1–2", "2–3", "3–4", "4–5", "5–6", "6–8", "8+"]
 PP = "percentage points"
 T = lambda f: pd.read_csv(os.path.join(TAB, f))
-scratch = pathlib.Path(os.environ.get("CS_WORKDIR", ".")).absolute() / ".cache"; scratch.mkdir(parents=True, exist_ok=True)
-CHECKS = {}
-def finish(fig, name, final_w=7.2):
-    path = os.path.join(FIG, name + ".png"); fig.savefig(path); fig.savefig(os.path.join(FIG, name + ".pdf"))
-    found = render_check(fig, final_width_in=final_w, min_pt=6.5); findings = {k: [str(x) for x in v] for k, v in found.items() if v}
-    saved_dpi = round(Image.open(path).info.get("dpi", (0,))[0], 1) or 400; saved_w = round(Image.open(path).size[0] / saved_dpi, 2)
-    print(f"{name}: layout check: {saved_w} in wide (target {final_w} in);", f"found {findings}" if findings else "nothing found")
-    CHECKS[name] = dict(width_in=saved_w, findings=findings)
-    im = Image.open(path); w = round(final_w * 100); im.resize((w, round(im.height * w / im.width))).save(scratch / f"{name}_whole.png"); plt.close(fig)
+
 def eb(ax, x, y, se, color, label=None, marker="o", ls="-", off=0.0, ms=3.5, lw=1.1, alpha=1.0, z=3):
     x = np.asarray(x, float) + off; ax.errorbar(x, y, yerr=1.96 * np.asarray(se, float), color=color, marker=marker, ms=ms, lw=lw, ls=ls, capsize=0, elinewidth=0.9, label=label, alpha=alpha, zorder=z)
 

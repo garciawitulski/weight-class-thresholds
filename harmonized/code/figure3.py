@@ -8,9 +8,10 @@ import os
 import numpy as np, pandas as pd
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib import font_manager
-for f in ["Regular", "Bold", "Italic", "BoldItalic"]: font_manager.fontManager.addfont(f"/usr/share/fonts/truetype/liberation/LiberationSans-{f}.ttf")
-plt.rcParams.update({"font.family": "Liberation Sans", "font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8, "xtick.labelsize": 7, "ytick.labelsize": 7,
+import sys
+sys.path.insert(0, os.path.join(os.getcwd(), "harmonized", "code"))
+from figure_lib import default_font
+plt.rcParams.update({"font.family": default_font(), "font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8, "xtick.labelsize": 7, "ytick.labelsize": 7,
                      "legend.fontsize": 7, "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42, "savefig.dpi": 400,
                      "xtick.direction": "out", "ytick.direction": "out"})
 Q = pd.read_csv("harmonized/results/h06_bunching_quarters.csv"); B = pd.read_csv("harmonized/results/h06_bunching.csv")

@@ -40,6 +40,6 @@ The [driver](run_all.py) uses the cohorts prepared by [the first script](../thre
 
 - Use the [index](CORRESPONDENCE.md) to locate each [table](tables) or [figure](figures) by its number in the paper. The files `tab1_reforms.tex` and `tab7_performance.tex` correspond to Tables B.1 and B.67 in the Online Appendix.
 - [Results](results) and [cohort estimates](work/h_main/tables) contain the inputs for the tables and figures. The [source list](tables/sources.json) links tables to estimates.
-- The figure scripts look for Liberation Sans in `/usr/share/fonts/truetype/liberation`. To specify a different font directory, run `python3 harmonized/code/figures.py /path/to/fonts` from the repository root.
+- Figures use Liberation Sans when available, then Arial or DejaVu Sans. For the original typography, install Liberation Sans before running the figure scripts.
 - The [2026 prediction protocol](../thresholds_nhb/docs/prediction_protocol.md) describes the validation sample. Rerunning the model updates the timestamp in `freeze.json`. The [original record](../thresholds_nhb/logs/freeze_original_2026-12-11T134109Z.json) preserves the timestamp and file checksum.
 - Files in `work/h_main/data/` contain athlete identifiers. Keep them private.

@@ -1,24 +1,10 @@
-# 15b_figures_supp.py: supplementary figures (FigureS1 to FigureS4) from the result tables.
-import glob as _glob, os, pathlib
-_plugins = os.environ.get("CS_PLUGINS") or (os.environ["CS_WORKDIR"].rpartition("/claude-science-work/")[0] if os.environ.get("CS_WORKDIR") else os.environ.get("HOME", "")) + "/.claude/plugins/synced/*"
-try:
-    _helper_files = [f for g in ("", "~g*") for f in _glob.glob(_plugins + "/claude-science" + g + "/skills/sci-core-figure-style/kernel.py") if os.path.isfile(f) and os.access(f, os.R_OK) and (_plugins == os.environ.get("CS_PLUGINS") or os.name == "posix" and all(not s.st_mode & (0o22 if s.st_gid else 2) and s.st_uid in (0, os.getuid()) for s in map(os.stat, [f, *list(pathlib.Path(f).parents)[:8]])))]
-    exec(pathlib.Path(max(_helper_files, key=os.path.getctime) if len({f.rpartition("/claude-science")[0] for f in _helper_files}) == 1 else "/helpers-not-found").read_text(encoding="utf-8"))
-except OSError:
-    exec(open("thresholds_nhb/code/fig_fallback.py").read())          # same sizes and frame with plain matplotlib; no layout checks
+# Supplementary figures S1–S4 from the original analysis.
+import os
+exec(open("thresholds_nhb/code/fig_fallback.py", encoding="utf-8").read())
 exec(open("thresholds_nhb/code/00_config.py").read())
-import json, matplotlib.pyplot as plt
-from PIL import Image
 apply_figure_style(sizes=(8, 7.5, 7))
 C18, C25, C26, CPL, GREY, LGREY, INK = "#0072B2", "#D55E00", "#009E73", "#AA4499", "#7a7a7a", "#c9c9c9", "#222222"
 T = lambda f: pd.read_csv(os.path.join(TAB, f))
-scratch = pathlib.Path(os.environ.get("CS_WORKDIR", ".")).absolute() / ".cache"; scratch.mkdir(parents=True, exist_ok=True)
-def finish(fig, name, final_w=7.2):
-    path = os.path.join(FIG, name + ".png"); fig.savefig(path); fig.savefig(os.path.join(FIG, name + ".pdf"))
-    found = render_check(fig, final_width_in=final_w, min_pt=6.5); findings = {k: [str(x) for x in v] for k, v in found.items() if v}
-    saved_dpi = round(Image.open(path).info.get("dpi", (0,))[0], 1) or 400; saved_w = round(Image.open(path).size[0] / saved_dpi, 2)
-    print(f"{name}: layout check: {saved_w} in wide (target {final_w} in);", f"found {findings}" if findings else "nothing found")
-    im = Image.open(path); w = round(final_w * 100); im.resize((w, round(im.height * w / im.width))).save(scratch / f"{name}_whole.png"); plt.close(fig)
 
 # Methods:
 # 1. Weigh-ins of reform and comparison cohorts in 120-day periods around the switch; outcome: at or under the new lower limit.
